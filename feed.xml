@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Frontier Watch for Peeyush</title>
+    <link>https://wordpress.com/read</link>
+    <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 01 Dec 2026 16:55:21 -0800</lastBuildDate>
+    <ttl>720</ttl>
+    <item>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 1, 2026)</title>
+      <link>https://www.quantamagazine.org/archive/</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Open problems map</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-01&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Cosmos: what is 95% of the universe?&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The standard model of cosmology (Lambda-CDM) may be incomplete. A 20-year galaxy survey plus other data prefer a dark energy that is weakening over time, but only at about 3 sigma, short of the 5 sigma needed to claim a discovery. Separately, dark matter has still never been detected directly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dark Energy Survey and DESI collaborations, the Vera C. Rubin Observatory, and axion and &amp;#x27;ultralight dark matter&amp;#x27; hunters at Yale, DESY, TU Wien, Imperial College, Leiden and Kyoto (see the DES and ultralight dark matter items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Every dataset only constrains the answer indirectly, and no single dataset can be thrown out to make the tension disappear. For dark matter, each possible particle mass needs a differently built detector.&lt;/p&gt;
+&lt;h4&gt;AI and math: checking is easy, nature is not&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI systems are reported to be racing through hard math, and a new quantum algorithm weakens confidence in the structured-lattice cryptography meant to protect us from quantum computers. But progress that can be checked by a computer does not automatically carry over to medicine or other real-world experiments. And nobody agrees on whether language models can truly introspect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Math results can be verified in seconds; drugs take years of human trials. Cryptography needs both small, practical keys and strong security, and those pull in opposite directions.&lt;/p&gt;
+&lt;h4&gt;Quantum computing: from demonstrations to error-resistant qubits&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Qubits are fragile, and protecting them while still controlling them is the core tension of the field.&lt;/p&gt;
+&lt;h4&gt;Biology: editing and repairing the genome safely, and the origin of life&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA is a working molecule that is damaged constantly, and fixing one problem can create another.&lt;/p&gt;
+&lt;h4&gt;Brain: how language, seizures and thought are wired&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Studying the living human brain requires rare patients, and anything injected into the brain has to be proven safe over years.&lt;/p&gt;
+&lt;h4&gt;Energy and materials: efficiency is up, durability and scale are the gap&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Lab records are measured over hours or hundreds of cycles; real products must last for years and be manufacturable at scale.&lt;/p&gt;
+&lt;h4&gt;Space and rockets: reliability, power and who can launch&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Starship&amp;#x27;s upper stage was caught by its tower on Nov 14, while ULA&amp;#x27;s Vulcan failed the next day, and the Planetary Society warns that US launch is becoming dependent on one company. NASA is also betting on nuclear power for the Moon and Mars.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; SpaceX, ULA, Blue Origin, Rocket Lab (Neutron), Relativity Space, and NASA&amp;#x27;s SR-1 Freedom team (see the Starship and SR-1 items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Rockets are unforgiving: one fuel-supply problem ends a mission, and rebuilding a launch industry takes years.&lt;/p&gt;
+&lt;h3&gt;Math aside&lt;/h3&gt;
+&lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine - Archive, November 2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Anthropic's new quantum algorithm targets 'post-quantum' encryption, but the Internet is safe for now</title>
+      <link>https://www.nature.com/articles/d41586-026-03913-3</link>
+      <guid isPermaLink="false">frontier-feed-lattice-crypto-anthropic</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <category>AI &amp; computing</category>
+      <dc:creator>Nature</dc:creator>
+      <description>After days of rumors that AI had broken RSA encryption (the prime-factoring lock behind much of the internet), Anthropic published on Nov 30 an algorithm that attacks something different: two 'structured lattice' encryption standards, ML-KEM and ML-DSA. These were designed to resist quantum computers. Nature and MIT Technology Review both report the algorithm needs a quantum computer far larger than any that exists and is 'galactically' inefficient, so researchers say today's security is unchanged.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-03913-3"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-12-01&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;After days of rumors that AI had broken RSA encryption (the prime-factoring lock behind much of the internet), Anthropic published on Nov 30 an algorithm that attacks something different: two &amp;#x27;structured lattice&amp;#x27; encryption standards, ML-KEM and ML-DSA. These were designed to resist quantum computers. Nature and MIT Technology Review both report the algorithm needs a quantum computer far larger than any that exists and is &amp;#x27;galactically&amp;#x27; inefficient, so researchers say today&amp;#x27;s security is unchanged.&lt;/p&gt;
+&lt;p&gt;Lattice encryption hides secrets inside high-dimensional grids of points: easy to navigate with a secret key, very hard without it.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Are structured lattices, which trade some security for shorter, practical keys, actually safe for the long term? Anthropic says its result &amp;#x27;lowers our long-term confidence in structured lattices&amp;#x27;, and the expert panel says it is reasonable to expect the attack to be improved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Anthropic; the Cryptography Incident Review Group (a new panel of 21 experts); Oded Regev (NYU), who proposed the original lattice idea in 2005; Yael Kalai (MIT); Cloudflare&amp;#x27;s researchers; and companies migrating to post-quantum cryptography such as PQShield.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Practical systems need small keys, but the extra structure that makes keys small may also give attackers something to exploit. Nobody knows yet whether improvements to the attack will cut the cost of breaking the actual NIST standards. Both Anthropic and the expert group say the world should continue switching to post-quantum cryptography.&lt;/p&gt;
+&lt;h3&gt;Math aside&lt;/h3&gt;
+&lt;p&gt;The attack&amp;#x27;s cost grows enormously with the size of the numbers involved. A useful habit from contest math: always ask how fast something grows (linearly, polynomially, exponentially) before deciding whether it is &amp;#x27;practical&amp;#x27;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03913-3"&gt;Nature - Anthropic releases quantum code-breaking algorithm, but the Internet is safe for now&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"&gt;MIT Technology Review - Anthropic&amp;#x27;s bombshell cryptography breakthrough is kind of fine, actually&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"&gt;MIT Technology Review - Here&amp;#x27;s what you need to know about AI&amp;#x27;s potential threat to encryption&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>AI has helped crack the No. 1 problem in math. What now?</title>
+      <link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link>
+      <guid isPermaLink="false">frontier-feed-ai-math-verification-gap</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <category>AI &amp; computing</category>
+      <dc:creator>MIT Technology Review</dc:creator>
+      <description>MIT Technology Review reports that Levent Alpöge, a mathematician at the AI company Anthropic, used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. Cambridge mathematician Timothy Gowers called it 'an amazing moment in the history of mathematics' but said he feels 'a little numb' after a summer of surprises.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review&lt;/a&gt; &amp;middot; published 2026-11-30&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;MIT Technology Review reports that Levent Alpöge, a mathematician at the AI company Anthropic, used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. Cambridge mathematician Timothy Gowers called it &amp;#x27;an amazing moment in the history of mathematics&amp;#x27; but said he feels &amp;#x27;a little numb&amp;#x27; after a summer of surprises.&lt;/p&gt;
+&lt;p&gt;The article&amp;#x27;s main point is what comes next: top labs say they will move on to medicine, with Anthropic&amp;#x27;s CEO predicting cancer and Alzheimer&amp;#x27;s will be &amp;#x27;relics of the past&amp;#x27; in under a decade, while skeptics argue that math is a special case.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is MIT Technology Review&amp;#x27;s reporting. I did not find or check the proof itself, so treat the headline claim as reported, not independently verified.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Can the speed of AI progress in math, coding and games (where answers can be checked automatically) carry over to biology and medicine, where checking an answer means running real experiments and clinical trials?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs buying biotech startups and building wet labs (Anthropic has its own lab; OpenAI bought Orchestra Bio in October), DeepMind spinout Isomorphic, and skeptics such as Yann LeCun and Novartis CEO Vas Narasimhan, who says we understand only about 5% of what goes on in the human body and expects AI to shorten drug development from about 12 years to maybe 8, not erase it.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A math proof can be verified by a computer quickly. A drug has to be tested in human bodies over years, and there is far less training data in biology to let a model jump straight to the answer. AlphaFold, the article notes, is an everyday tool but has not by itself cured any disease.&lt;/p&gt;
+&lt;h3&gt;Math aside&lt;/h3&gt;
+&lt;p&gt;Why this matters for contest math: a proof is exactly the kind of answer that can be checked step by step. That property, &amp;#x27;cheap verification&amp;#x27;, is what makes a field easy for AI to learn, and it is the same reason checking your own work with a CHECK routine pays off.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>First direct measurement of the shortest high-energy X-ray pulses: 170 attoseconds</title>
+      <link>https://phys.org/news/2026-11-team-shortest-high-energy-ray.html</link>
+      <guid isPermaLink="false">frontier-feed-slac-attosecond-xray</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Physics &amp; space</category>
+      <dc:creator>phys.org (SLAC)</dc:creator>
+      <description>SLAC scientists built a 'stopwatch' for hard X-ray pulses from a free-electron laser. Mirrors split each pulse in two, delay one copy by a tiny precisely controlled amount, and recombine them in a zirconium sample; counting the photons the sample emits when it absorbs two X-ray photons in quick succession reveals how long the pulse lasts: about 170 attoseconds (billionths of a billionth of a second). Published in Nature; a collaboration with Japan's SACLA XFEL.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://phys.org/news/2026-11-team-shortest-high-energy-ray.html"&gt;phys.org (SLAC)&lt;/a&gt; &amp;middot; published 2026-11-30&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;SLAC scientists built a &amp;#x27;stopwatch&amp;#x27; for hard X-ray pulses from a free-electron laser. Mirrors split each pulse in two, delay one copy by a tiny precisely controlled amount, and recombine them in a zirconium sample; counting the photons the sample emits when it absorbs two X-ray photons in quick succession reveals how long the pulse lasts: about 170 attoseconds (billionths of a billionth of a second). Published in Nature; a collaboration with Japan&amp;#x27;s SACLA XFEL.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Track electrons moving inside matter at their natural speed. With a pump pulse and a probe pulse, the same instrument gives a stopwatch for electron motion, which could eventually help with faster low-power electronics, fusion, solar cells, superconductors and &amp;#x27;petahertz&amp;#x27; light-based electronics.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Diling Zhu, Yanwen Sun, Agostino Marinelli (SLAC) and Matthias Kling (Stanford PULSE Institute), who hope every XFEL in the world adopts the design.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The processes involved happen on timescales of attoseconds, and the physics of free-electron lasers is a complex interplay of effects on very different time and length scales. The team says the measurement now lets them make pulses sharper, since you can only optimize what you can measure.&lt;/p&gt;
+&lt;h3&gt;Math aside&lt;/h3&gt;
+&lt;p&gt;Scale check: light travels about 51 nanometres in 170 attoseconds (3x10^8 m/s times 1.7x10^-16 s). That is a couple of hundred atoms wide, so these pulses are short enough to follow electrons as they move.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-team-shortest-high-energy-ray.html"&gt;phys.org (SLAC) - Team reports first direct measurement of shortest-ever high-energy X-ray pulses&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Engineered chromosome 'glue' stabilizes ageing eggs in mice</title>
+      <link>https://www.nature.com/articles/d41586-026-03874-7</link>
+      <guid isPermaLink="false">frontier-feed-talhesin-chromosome-glue</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Biology &amp; medicine</category>
+      <dc:creator>Nature</dc:creator>
+      <description>Chromosomes in egg cells are held together by cohesin, a protein structure that declines with age. When cohesin weakens, chromosomes can separate early and eggs end up with too many or too few chromosomes (aneuploidy), a cause of infertility, failed IVF and early pregnancy loss, particularly in women over 35. Melina Schuh's team (Max Planck Institute, Göttingen) built an artificial system called TALhesin from engineered proteins that attach to chromosome regions where cohesin usually sits and then bind to each other. In 17-month-old mice, the share of eggs with no premature-separation errors rose from 46.7% to 74.1%, similar to young mice. Published in Science (394, 982-989).</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;amp; medicine &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-03874-7"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-11-26&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Chromosomes in egg cells are held together by cohesin, a protein structure that declines with age. When cohesin weakens, chromosomes can separate early and eggs end up with too many or too few chromosomes (aneuploidy), a cause of infertility, failed IVF and early pregnancy loss, particularly in women over 35. Melina Schuh&amp;#x27;s team (Max Planck Institute, Göttingen) built an artificial system called TALhesin from engineered proteins that attach to chromosome regions where cohesin usually sits and then bind to each other. In 17-month-old mice, the share of eggs with no premature-separation errors rose from 46.7% to 74.1%, similar to young mice. Published in Science (394, 982-989).&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Restore the cohesion that eggs lose with age, so that fertility treatments for older women work better. In human eggs, the team so far showed that the engineered proteins accumulate in the right chromosome regions and that chromosomes with more of them had smaller distances between chromatids, not that fertility outcomes improve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Melina Schuh&amp;#x27;s lab at the Max Planck Institute for Multidisciplinary Sciences. Bettina Mihalas (UNSW Sydney) says many groups try to understand cohesin loss but this is the first approach to replace its function with an engineered system.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The glue has to switch off at exactly the right moment so chromatids can separate (the team added a &amp;#x27;molecular scissor&amp;#x27; for this), and the mouse results still need to be shown to work safely in human eggs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03874-7"&gt;Nature - Chromosome &amp;#x27;glue&amp;#x27; could boost fertility by stabilizing ageing eggs&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>QuTech demonstrates a qubit built from Majorana quasiparticles</title>
+      <link>https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/</link>
+      <guid isPermaLink="false">frontier-feed-majorana-qubit-qutech</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 -0800</pubDate>
+      <category>AI &amp; computing</category>
+      <dc:creator>QuTech</dc:creator>
+      <description>Twenty-five years after the first proposals and fifteen years of experiments, QuTech researchers report coherent control of a qubit based on Majorana quasiparticles, published in Nature. They built two minimal Kitaev chains, each with just two quantum dots and two Majorana modes; the four modes together form one qubit. Switching on a brief interaction between the chains made the probability of the starting state rise and fall in regular 'coherent oscillations', which shows deliberate control.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/"&gt;QuTech&lt;/a&gt; &amp;middot; published 2026-11-25&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Twenty-five years after the first proposals and fifteen years of experiments, QuTech researchers report coherent control of a qubit based on Majorana quasiparticles, published in Nature. They built two minimal Kitaev chains, each with just two quantum dots and two Majorana modes; the four modes together form one qubit. Switching on a brief interaction between the chains made the probability of the starting state rise and fall in regular &amp;#x27;coherent oscillations&amp;#x27;, which shows deliberate control.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Make a Majorana qubit that actually protects quantum information. These two-site chains are called &amp;#x27;poor man&amp;#x27;s Majoranas&amp;#x27; because they offer only limited protection against disturbances, and the oscillations decay within tens of nanoseconds.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (first authors Francesco Zatelli, Bart Roovers and Nick van Loo and colleagues), which now wants to test whether longer chains protect information better.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Quantum states are fragile, and the useful protection of Majoranas depends on building longer, cleaner chains of quantum dots, which is still an open engineering step.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/"&gt;QuTech - QuTech demonstrates a qubit based on Majorana quasiparticles&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - Related: New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Novel experiments expand the hunt for 'ultralight' dark matter</title>
+      <link>https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/</link>
+      <guid isPermaLink="false">frontier-feed-ultralight-dark-matter</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Physics &amp; space</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>After years of null results for the old favorite, heavy WIMP particles, physicists are searching for far lighter candidates that would behave like huge waves. The favorite is the axion, a hypothetical particle that would also solve the 'strong CP problem' about the neutron. New approaches include haloscopes (metal cavities in strong magnetic fields) tuned to different axion masses, a 300-meter laser 'light shining through a wall' experiment (ALPS II at DESY), a nuclear clock using thorium-229 in Vienna, atom interferometers (a 100-meter one is being built at Fermilab and another awaits approval at CERN), a tiny levitating magnet at Leiden, and even Earth's magnetic field read through 10 years of magnetometer data.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-25&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;After years of null results for the old favorite, heavy WIMP particles, physicists are searching for far lighter candidates that would behave like huge waves. The favorite is the axion, a hypothetical particle that would also solve the &amp;#x27;strong CP problem&amp;#x27; about the neutron. New approaches include haloscopes (metal cavities in strong magnetic fields) tuned to different axion masses, a 300-meter laser &amp;#x27;light shining through a wall&amp;#x27; experiment (ALPS II at DESY), a nuclear clock using thorium-229 in Vienna, atom interferometers (a 100-meter one is being built at Fermilab and another awaits approval at CERN), a tiny levitating magnet at Leiden, and even Earth&amp;#x27;s magnetic field read through 10 years of magnetometer data.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Find any sign of dark matter. More than 90% of the universe&amp;#x27;s matter-energy is unknown, and the particle might be one thing or dozens or hundreds of axion-like particles. The Japanese team found 65 signals matching what ultralight dark matter might produce, but they need global data to rule out local effects.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Reina Maruyama (Yale), Axel Lindner (DESY), Thorsten Schumm (TU Wien), Oliver Buchmueller (Imperial College London), Dorian Amaral (who works on the Leiden experiment), Atsushi Taruya (Kyoto) and the ADMX team at the University of Washington.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each axion mass needs a different detector size (lighter axions need a beer-keg-sized cavity), and axions are expected to have masses about a trillionth to a billionth of an electron&amp;#x27;s mass, so only a tiny fraction of possibilities has been explored.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"&gt;Quanta Magazine - Novel Experiments Expand the Hunt for &amp;#x27;Ultralight&amp;#x27; Dark Matter&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>NASA locks in the design for SR-1 Freedom, its first nuclear electric spacecraft</title>
+      <link>https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/</link>
+      <guid isPermaLink="false">frontier-feed-nasa-sr1-freedom</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Physics &amp; space</category>
+      <dc:creator>NASA</dc:creator>
+      <description>NASA finished a major design review for Space Reactor-1 (SR-1) Freedom at Glenn Research Center. Targeted for late 2028, it will demonstrate nuclear electric propulsion in deep space for the first time and carry a capsule called SkyFall with three Ingenuity-class helicopters to Mars to study geology and climate history and search for subsurface ice.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"&gt;NASA&lt;/a&gt; &amp;middot; published 2026-11-24&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;NASA finished a major design review for Space Reactor-1 (SR-1) Freedom at Glenn Research Center. Targeted for late 2028, it will demonstrate nuclear electric propulsion in deep space for the first time and carry a capsule called SkyFall with three Ingenuity-class helicopters to Mars to study geology and climate history and search for subsurface ice.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Future missions need far more power than current systems provide, especially where sunlight is limited or absent. SR-1 is meant to show that fission power can enable long missions and support surface power on the Moon.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; NASA, the Department of Energy and industry partners; program director Steve Sinacore.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; No one has flown a nuclear electric propulsion system in deep space before, so everything from the reactor integration to the spacecraft design is a first, and the mission is still a design with a 2028 target date, not a built machine.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"&gt;NASA - Teams Lock in Mission Architecture for NASA&amp;#x27;s SR-1 Freedom&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>The elegant DNA repair system that makes gene editing work</title>
+      <link>https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/</link>
+      <guid isPermaLink="false">frontier-feed-dna-repair-gene-editing</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Biology &amp; medicine</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>Quanta's explainer: DNA is a 'working document', so cells fix damage constantly (one researcher estimates up to 100,000 damage events per cell per day). Single-base damage is handled by base excision repair; bulky damage by nucleotide excision repair; and the worst injury, a double-strand break, by two main pathways: simple, error-prone end joining, or accurate homologous recombination, which is only available during cell division when a sister chromatid can serve as a template. CRISPR-Cas cuts DNA and then relies on these same repair pathways to edit genes, while base editing changes single letters without a double-strand break.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;amp; medicine &amp;middot; &lt;a href="https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-23&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Quanta&amp;#x27;s explainer: DNA is a &amp;#x27;working document&amp;#x27;, so cells fix damage constantly (one researcher estimates up to 100,000 damage events per cell per day). Single-base damage is handled by base excision repair; bulky damage by nucleotide excision repair; and the worst injury, a double-strand break, by two main pathways: simple, error-prone end joining, or accurate homologous recombination, which is only available during cell division when a sister chromatid can serve as a template. CRISPR-Cas cuts DNA and then relies on these same repair pathways to edit genes, while base editing changes single letters without a double-strand break.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Make gene editing precise and safe. The article notes that base editing was used in 2025 to treat a baby with a rare genetic disease using a personalized editing cocktail, but a 2026 study reported that base editing is not precise enough to be used safely in human embryos.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), whose team showed in 1994 that breaking DNA made gene insertion far more efficient; Penny Jeggo (Sussex) and Björn Schumacher (Cologne), who study repair.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Editing tools depend on repair machinery that sometimes loses letters or introduces mutations, and because DNA must stay chemically accessible to be used, it is always exposed to damage. As the article puts it, as with surgery, &amp;#x27;there will always be some risk involved&amp;#x27;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"&gt;Quanta Magazine - The Incredible, Elegant DNA Repair System Makes Gene Editing Work&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Computer scientists prove exactly when a network can be 'perfectly resilient'</title>
+      <link>https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/</link>
+      <guid isPermaLink="false">frontier-feed-network-perfect-resilience</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0800</pubDate>
+      <category>AI &amp; computing</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>When a link in a computer network fails, each router has to decide where to send packets using only local information. 'Perfect resilience' means the network survives any pattern of link failures short of fully cutting two points apart. Stefan Schmid and Matthias Bentert (TU Berlin) proved there are exactly four minimal 'forbidden' graph structures (graph minors) that block perfect resilience. Networks without them can always be given routing rules that work, based on the maze trick of taking a right turn at every intersection, and the proof yields a fast algorithm to find those rules. The result was presented at the Symposium on Theory of Computing in June 2026.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-20&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;When a link in a computer network fails, each router has to decide where to send packets using only local information. &amp;#x27;Perfect resilience&amp;#x27; means the network survives any pattern of link failures short of fully cutting two points apart. Stefan Schmid and Matthias Bentert (TU Berlin) proved there are exactly four minimal &amp;#x27;forbidden&amp;#x27; graph structures (graph minors) that block perfect resilience. Networks without them can always be given routing rules that work, based on the maze trick of taking a right turn at every intersection, and the proof yields a fast algorithm to find those rules. The result was presented at the Symposium on Theory of Computing in June 2026.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Real networks are often dense, and the result shows dense networks are the most likely to contain a forbidden structure, which means adding more links can make perfect resilience impossible under these rules. What if packets could carry a short memory of the last few nodes they visited?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Schmid and Bentert, who plan to study that &amp;#x27;short memory&amp;#x27; variant; the original 2012 problem was posed by Michael Schapira, Brighten Godfrey and colleagues.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Routers have to act in a fraction of a millisecond, so they cannot compute global shortest paths; and real networks also care about speed and congestion, which these rules ignore.&lt;/p&gt;
+&lt;h3&gt;Math aside&lt;/h3&gt;
+&lt;p&gt;This is graph theory in action: nodes, edges, and &amp;#x27;minors&amp;#x27; (delete a node, delete an edge, or merge two connected nodes). The Robertson-Seymour theorem guarantees a finite list of forbidden minors exists but does not say how long the list is; here the answer turned out to be four.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"&gt;Quanta Magazine - Network Researchers Nail Down Theory of &amp;#x27;Perfect Resilience&amp;#x27;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>All-solid-state lithium-sulfur battery design is projected above 500 Wh/kg</title>
+      <link>https://www.nature.com/articles/s41563-026-02813-1</link>
+      <guid isPermaLink="false">frontier-feed-solid-state-lithium-sulfur</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Materials &amp; energy</category>
+      <dc:creator>Nature Materials</dc:creator>
+      <description>A Nature Materials paper reports high-loading all-solid-state lithium-sulfur cathodes with near 15 mAh/cm2 capacity and over 90% sulfur utilization at 15-25 MPa stack pressure. Two interface fixes did the work: partial lithiation where sulfur meets the sulfide electrolyte, and removing an oxidation layer that blocked electrons at the sulfur-carbon interface. Cells kept 82.1% of capacity after 500 fast (1C) cycles. The 500 Wh/kg figure is a projection for pouch cells, not a built pouch cell.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://www.nature.com/articles/s41563-026-02813-1"&gt;Nature Materials&lt;/a&gt; &amp;middot; published 2026-11-20&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A Nature Materials paper reports high-loading all-solid-state lithium-sulfur cathodes with near 15 mAh/cm2 capacity and over 90% sulfur utilization at 15-25 MPa stack pressure. Two interface fixes did the work: partial lithiation where sulfur meets the sulfide electrolyte, and removing an oxidation layer that blocked electrons at the sulfur-carbon interface. Cells kept 82.1% of capacity after 500 fast (1C) cycles. The 500 Wh/kg figure is a projection for pouch cells, not a built pouch cell.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Build solid-state batteries with much higher energy density. The authors argue the key bottleneck is not the winding path ions take through thick cathodes but how ions and electrons cross the interfaces inside them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; A team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda; the group posted its design-space analysis tool publicly on GitHub (slaclab).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; An oxidation layer on sulfur impedes electrons and the sulfur-sulfide interface limits ion transport (the paper&amp;#x27;s two fixes), and the cells still need a stack pressure of 15-25 MPa (10 MPa with a lithium-metal anode), which is tough to engineer in real products.&lt;/p&gt;
+&lt;h3&gt;Maker aside&lt;/h3&gt;
+&lt;p&gt;Wh/kg is energy per mass: 500 Wh/kg means a 1 kg pack stores 500 watt-hours, enough to run a 5-watt device for 100 hours. Compare that with the cells you use on your Pico projects.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41563-026-02813-1"&gt;Nature Materials - High-loading all-solid-state lithium-sulfur batteries enabled by tailored sulfur-sulfide and sulfur-carbon interfaces&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Fusion roundup: new funding, a 100-million-degree goal and 2027 to 2030 milestones</title>
+      <link>https://thefusionreport.com/this-weeks-fusion-news-november-20-2026/</link>
+      <guid isPermaLink="false">frontier-feed-fusion-roundup-nov-20</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Materials &amp; energy</category>
+      <dc:creator>The Fusion Report</dc:creator>
+      <description>The Fusion Report's weekly roundup lists several announcements (these are company announcements and targets, not results). Helical Fusion won up to about $126 million from Japan to build its HARUKA demonstrator, with superconducting coil energization tests in 2027. TAE is upgrading its Norm reactor from 70 to 100 million degrees Celsius, aiming for 2027. Pacific Fusion received New Mexico's first radioactive-materials license for a private fusion company, targeting net facility gain by 2030. Commonwealth Fusion Systems' SPARC is scheduled to begin operations in 2027 with the goal of releasing more energy than it takes in. First Light Fusion is partnering with the UK's Central Laser Facility on fast ignition.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://thefusionreport.com/this-weeks-fusion-news-november-20-2026/"&gt;The Fusion Report&lt;/a&gt; &amp;middot; published 2026-11-20&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;The Fusion Report&amp;#x27;s weekly roundup lists several announcements (these are company announcements and targets, not results). Helical Fusion won up to about $126 million from Japan to build its HARUKA demonstrator, with superconducting coil energization tests in 2027. TAE is upgrading its Norm reactor from 70 to 100 million degrees Celsius, aiming for 2027. Pacific Fusion received New Mexico&amp;#x27;s first radioactive-materials license for a private fusion company, targeting net facility gain by 2030. Commonwealth Fusion Systems&amp;#x27; SPARC is scheduled to begin operations in 2027 with the goal of releasing more energy than it takes in. First Light Fusion is partnering with the UK&amp;#x27;s Central Laser Facility on fast ignition.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Get more energy out of a fusion system than goes in, at the level of the whole facility and continuously. For one supporting technology, diode-pumped lasers for inertial fusion, the report says the evidence does not yet establish an affordable, power-plant-scale driver that operates continuously.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Helical Fusion, TAE Technologies, Pacific Fusion, Commonwealth Fusion Systems, First Light Fusion, and France&amp;#x27;s new 10-year fusion strategy built around ITER, WEST and the Laser Megajoule.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Plasmas must be heated to around 100 million degrees and confined; laser drivers must fire 1 to 10 or more times per second at at least 10% electrical efficiency; and timelines depend on first machines coming online in 2027.&lt;/p&gt;
+&lt;h3&gt;Math aside (context, not from the report)&lt;/h3&gt;
+&lt;p&gt;Think of a fusion energy &amp;#x27;scorecard&amp;#x27;: fusion gain Q = energy out / energy in. Q &amp;gt; 1 at the plasma is &amp;#x27;scientific breakeven&amp;#x27;; the harder bar is net energy for the whole facility, which counts the electricity used to run everything.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://thefusionreport.com/this-weeks-fusion-news-november-20-2026/"&gt;The Fusion Report - This Week&amp;#x27;s Fusion News: November 20, 2026&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Starship's upper stage is caught by its tower, Vulcan fails: a tale of two rockets</title>
+      <link>https://www.planetary.org/articles/starships-triumph-and-vulcans-failure</link>
+      <guid isPermaLink="false">frontier-feed-starship-catch-vulcan-failure</guid>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Physics &amp; space</category>
+      <dc:creator>The Planetary Society</dc:creator>
+      <description>On Nov 14, SpaceX's Starship reached orbit, deployed Starlink satellites and returned to its launch site, where it was caught by the tower's 'chopsticks' arms: the first time a fully reusable second stage has come home. The next day, ULA's single-use Vulcan, flying a return-to-flight attempt with 40 Amazon Leo satellites, failed to reach orbit. Casey Dreier of the Planetary Society argues the contrast shows how lopsided US launch has become.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.planetary.org/articles/starships-triumph-and-vulcans-failure"&gt;The Planetary Society&lt;/a&gt; &amp;middot; published 2026-11-19&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;On Nov 14, SpaceX&amp;#x27;s Starship reached orbit, deployed Starlink satellites and returned to its launch site, where it was caught by the tower&amp;#x27;s &amp;#x27;chopsticks&amp;#x27; arms: the first time a fully reusable second stage has come home. The next day, ULA&amp;#x27;s single-use Vulcan, flying a return-to-flight attempt with 40 Amazon Leo satellites, failed to reach orbit. Casey Dreier of the Planetary Society argues the contrast shows how lopsided US launch has become.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Who can launch if one company dominates? Since 2020 seven of every ten NASA launches have been on SpaceX rockets. The article says Musk has stated Falcon 9 and Heavy will be wound down once Starship flies reliably, and that Starship&amp;#x27;s Starlink-style &amp;#x27;Pez dispenser&amp;#x27; cannot yet deploy most NASA or military payloads.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Rocket Lab (Neutron, delayed to 2027), ULA (Vulcan), Blue Origin (New Glenn, which suffered a pad explosion), Relativity Space (Terran R, no public date), and NASA, which has eight science missions including Dragonfly planned on SpaceX rockets.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Reliability and launch cadence are earned over many flights, and none of the replacements can match the Falcon 9 soon. The article warns private companies are not obliged to serve outside customers.&lt;/p&gt;
+&lt;h3&gt;Maker aside&lt;/h3&gt;
+&lt;p&gt;Rocketry connection: TARC rewards the same discipline, since a rocket that fails to recover its payload safely counts against you. Reliable recovery is the heart of reusability.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.planetary.org/articles/starships-triumph-and-vulcans-failure"&gt;The Planetary Society - Starship&amp;#x27;s triumph and Vulcan&amp;#x27;s failure&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Brain recordings reveal Wernicke's area helps you produce speech, not just understand it</title>
+      <link>https://www.science.org/doi/10.1126/science.aef8963</link>
+      <guid isPermaLink="false">frontier-feed-wernicke-speech-production</guid>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience</category>
+      <dc:creator>Science</dc:creator>
+      <description>For over a century Wernicke's area has been known for understanding speech, yet damage there also disrupts speaking. Using direct recordings from inside the human brain, electrical stimulation and lesion analysis, a UCSF team led by Edward Chang found a subregion in the left posterior superior temporal gyrus that becomes active before speech starts, not just as feedback from hearing your own voice, and showed that disrupting it causes speech errors. In a proof-of-concept with a person who is paralyzed, activity there was used to decode speech through a brain-machine interface. Published in Science (Nov 19); Nature highlighted it on Nov 27.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://www.science.org/doi/10.1126/science.aef8963"&gt;Science&lt;/a&gt; &amp;middot; published 2026-11-19&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;For over a century Wernicke&amp;#x27;s area has been known for understanding speech, yet damage there also disrupts speaking. Using direct recordings from inside the human brain, electrical stimulation and lesion analysis, a UCSF team led by Edward Chang found a subregion in the left posterior superior temporal gyrus that becomes active before speech starts, not just as feedback from hearing your own voice, and showed that disrupting it causes speech errors. In a proof-of-concept with a person who is paralyzed, activity there was used to decode speech through a brain-machine interface. Published in Science (Nov 19); Nature highlighted it on Nov 27.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How does the brain build a sentence before you say it? Is this region representing sounds, mouth movements or properties of whole words, and can that knowledge restore speech to people who have lost it?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF (Alexander Silva, Matthew Leonard and colleagues), with a Perspective by Flinker in the same issue.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Answering requires rare direct recordings from human brains plus causal tests, and the speech-decoding demonstration was with one person with paralysis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/doi/10.1126/science.aef8963"&gt;Science - A neural code for generative speech production in human Wernicke&amp;#x27;s area&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03800-x"&gt;Nature - Brain area&amp;#x27;s mysterious role in speech decoded at last&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Perovskite solar cells hit a certified 34.71% in tandem with silicon</title>
+      <link>https://www.nature.com/articles/s41586-026-11427-1</link>
+      <guid isPermaLink="false">frontier-feed-perovskite-tandem-nature</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Materials &amp; energy</category>
+      <dc:creator>Nature</dc:creator>
+      <description>A Nature paper from Xi'an Jiaotong University and collaborators (including EPFL's Michael Grätzel) introduces 'band-edge-extended' interfaces between the perovskite and the electron-transport layer. Inverted perovskite cells reached a certified 27.96% efficiency and kept more than 95% of their performance after 2000 hours of continuous operation under 1-sun light; perovskite-silicon tandem cells reached a certified stabilized 34.71%. Separately, JinkoSolar announced a 35.24% perovskite/TOPCon tandem record, and a Hong Kong PolyU team reported a hidden cause of ageing in perovskite cells.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://www.nature.com/articles/s41586-026-11427-1"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-11-18&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A Nature paper from Xi&amp;#x27;an Jiaotong University and collaborators (including EPFL&amp;#x27;s Michael Grätzel) introduces &amp;#x27;band-edge-extended&amp;#x27; interfaces between the perovskite and the electron-transport layer. Inverted perovskite cells reached a certified 27.96% efficiency and kept more than 95% of their performance after 2000 hours of continuous operation under 1-sun light; perovskite-silicon tandem cells reached a certified stabilized 34.71%. Separately, JinkoSolar announced a 35.24% perovskite/TOPCon tandem record, and a Hong Kong PolyU team reported a hidden cause of ageing in perovskite cells.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Keep both high efficiency and long life. Losses concentrate at the interface where electrons leave the perovskite, and the usual fix, passivating that interface, tends to hinder electron extraction. This paper aims to remove that trade-off.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Yuhang Liu, Qunping Fan and Wei Ma at Xi&amp;#x27;an Jiaotong; Michael Grätzel and Shaik Zakeeruddin at EPFL; JinkoSolar; and the PolyU team on ageing.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; 2000 hours is a lab milestone; solar panels are expected to last many years outdoors (context, not from the paper), so durability under heat, humidity and light is the remaining test.&lt;/p&gt;
+&lt;h3&gt;Maker aside (context, not from the paper)&lt;/h3&gt;
+&lt;p&gt;Why tandems? A silicon cell wastes energy from high-energy photons; stacking a perovskite on top lets each layer capture a different part of the sunlight spectrum, so the total can exceed what either could alone.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11427-1"&gt;Nature - Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.jinkosolar.com/en/site/newsdetail/3207"&gt;JinkoSolar - JinkoSolar Sets a New World Record for Perovskite/TOPCon Tandem Cell Efficiency&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.polyu.edu.hk/media/media-releases/2026/1104_polyu-research-uncovers-hidden-cause-of-ageing-in-perovskite-solar-cells/"&gt;Hong Kong Polytechnic University - PolyU research uncovers hidden cause of ageing in perovskite solar cells&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A 20-year galaxy survey hints that dark energy may be weakening</title>
+      <link>https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/</link>
+      <guid isPermaLink="false">frontier-feed-des-desi-dark-energy</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Physics &amp; space</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>The Dark Energy Survey (more than 400 scientists, a 570-megapixel camera on the Blanco telescope in Chile) has finished and released final results. Combined with DESI galaxy data, supernovas and an image of the early universe, the data fit the standard Lambda-CDM model (about 30% matter and 70% constant dark energy) 'not very well'. They fit somewhat better if dark energy has weakened over the last few billion years. The preference is about 3 sigma, well short of the 5 sigma needed to claim a discovery, but because every pair of datasets pulls slightly against the model, no single dataset can be discarded to make the tension go away.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-16&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;The Dark Energy Survey (more than 400 scientists, a 570-megapixel camera on the Blanco telescope in Chile) has finished and released final results. Combined with DESI galaxy data, supernovas and an image of the early universe, the data fit the standard Lambda-CDM model (about 30% matter and 70% constant dark energy) &amp;#x27;not very well&amp;#x27;. They fit somewhat better if dark energy has weakened over the last few billion years. The preference is about 3 sigma, well short of the 5 sigma needed to claim a discovery, but because every pair of datasets pulls slightly against the model, no single dataset can be discarded to make the tension go away.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Is dark energy changing, or is something else in Lambda-CDM wrong? One alternative the article mentions is that the first stars cleared the early hydrogen fog about 200 million years earlier than currently assumed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; DES and DESI (DESI will keep collecting data until at least 2028); the Vera C. Rubin Observatory, which started survey operations in 2026 and should find roughly 10 billion galaxies and millions of supernovas; cosmologists such as Simone Ferraro and Joshua Frieman.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Even if dark energy is constant it is unexplained, why it has such a tiny value; if it changes, that adds a second mystery (why it fades so slowly). The timing of the end of the early &amp;#x27;hydrogen fog&amp;#x27; is &amp;#x27;extremely hard to measure&amp;#x27;.&lt;/p&gt;
+&lt;h3&gt;Math aside&lt;/h3&gt;
+&lt;p&gt;Calculus tie-in: &amp;#x27;is dark energy constant?&amp;#x27; is a question about how the expansion rate H(t) changes with time, a derivative of the universe&amp;#x27;s size. A constant dark energy gives one shape of curve; a weakening one bends it differently.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/"&gt;Quanta Magazine - What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>First chemogenetic gene therapy in people: seizures drop 92.6% in three patients</title>
+      <link>https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures</link>
+      <guid isPermaLink="false">frontier-feed-chemogenetic-epilepsy</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience</category>
+      <dc:creator>Science</dc:creator>
+      <description>Researchers in China delivered the gene for a drug-sensitive receptor to the hippocampus of three people with drug-resistant epilepsy, using an engineered virus (AAV) injected under live MRI guidance. The gene was designed to be active only in excitatory neurons. After the patients took the activating drug clozapine alongside their usual medicine, seizures fell by an average of 92.6% in the following weeks with only minor adverse events. Reported in the New England Journal of Medicine, covered by Science and Nature.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures"&gt;Science&lt;/a&gt; &amp;middot; published 2026-11-06&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Researchers in China delivered the gene for a drug-sensitive receptor to the hippocampus of three people with drug-resistant epilepsy, using an engineered virus (AAV) injected under live MRI guidance. The gene was designed to be active only in excitatory neurons. After the patients took the activating drug clozapine alongside their usual medicine, seizures fell by an average of 92.6% in the following weeks with only minor adverse events. Reported in the New England Journal of Medicine, covered by Science and Nature.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Three patients, and the trial was mainly designed to check safety. Experts quoted in Science say larger studies are needed.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Make brain therapies you can switch on and off with a pill. The same chemogenetic approach is being considered for chronic pain and for Parkinson&amp;#x27;s disease, where existing deep brain stimulation acts on all surrounding cells.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Minmin Luo (Chinese Institute for Brain Research, whose company GenAns developed the tools) and neurosurgeon Guoguang Zhao (Xuanwu Hospital); technology developer Bryan Roth (UNC); phase 1 trials have been approved by the FDA and China&amp;#x27;s drug regulator.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Long-term safety is unknown; viral gene delivery can cause harmful immune responses at high doses (a low dose suffices here because the target is local); and larger trials are needed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures"&gt;Science - Novel gene therapy lets drug dampen brain cell activity, reducing seizures&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03566-2"&gt;Nature - Epileptic seizures nearly vanish after people receive experimental gene therapy in their brains&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>New microscope method shows tiny cell structures and their molecular surroundings</title>
+      <link>https://phys.org/news/2026-11-microscopy-method-reveals-tiny-cell.html</link>
+      <guid isPermaLink="false">frontier-feed-flim-sim-microscopy</guid>
+      <pubDate>Thu, 05 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Biology &amp; medicine</category>
+      <dc:creator>phys.org (Bielefeld University)</dc:creator>
+      <description>Researchers from Bielefeld University and the University of Vienna combined two techniques: structured illumination microscopy (SIM), which resolves structures too small for ordinary light microscopes, and fluorescence lifetime imaging (FLIM), which measures how long fluorescent molecules glow. That lifetime changes with the molecule's environment (for example pH), so the picture shows not only where molecules are but what their surroundings are like. The new FLIM-SIM method has high resolution, fast imaging and a large field of view, shown on a human bone cancer cell line (published in Optica). Other new live-cell methods were reported the same month, including a label-free infrared 3D microscope at The University of Tokyo and a 2PE-ISM-SOFI method from Texas A&amp;M.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;amp; medicine &amp;middot; &lt;a href="https://phys.org/news/2026-11-microscopy-method-reveals-tiny-cell.html"&gt;phys.org (Bielefeld University)&lt;/a&gt; &amp;middot; published 2026-11-05&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Researchers from Bielefeld University and the University of Vienna combined two techniques: structured illumination microscopy (SIM), which resolves structures too small for ordinary light microscopes, and fluorescence lifetime imaging (FLIM), which measures how long fluorescent molecules glow. That lifetime changes with the molecule&amp;#x27;s environment (for example pH), so the picture shows not only where molecules are but what their surroundings are like. The new FLIM-SIM method has high resolution, fast imaging and a large field of view, shown on a human bone cancer cell line (published in Optica). Other new live-cell methods were reported the same month, including a label-free infrared 3D microscope at The University of Tokyo and a 2PE-ISM-SOFI method from Texas A&amp;amp;M.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; See cells at super-resolution, quickly, and also know what chemistry surrounds each structure, in living cells, so researchers can watch what cancer drugs actually do inside them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Thomas Huser&amp;#x27;s group at Bielefeld, Henning Ortkraß and colleagues, under the European CHEM-SCAN project, which studies how chemotherapy can be adapted to act on both tumors and metastases.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Until now, the authors say, combining lifetime information with high-resolution microscopy worked only to a limited extent. So far it is demonstrated in one cell line, and the drug applications are still future work.&lt;/p&gt;
+&lt;h3&gt;Maker aside (context, not from the article)&lt;/h3&gt;
+&lt;p&gt;Why SIM exists: ordinary light microscopes cannot resolve details much smaller than about half the wavelength of light (roughly 200 nanometres for visible light), a limit known as the diffraction limit. Super-resolution methods are clever ways around it.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-microscopy-method-reveals-tiny-cell.html"&gt;phys.org (Bielefeld University) - New microscopy method reveals tiny cell structures and their molecular surroundings&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.phys.s.u-tokyo.ac.jp/en/news/5842/"&gt;University of Tokyo - New Microscope Captures 3D Videos of Components Inside Living Cells&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://stories.tamu.edu/news/2026/11/09/new-microscopy-technique-brings-cellular-detail-into-deeper-focus/"&gt;Texas A&amp;amp;M - New microscopy technique brings cellular detail into deeper focus&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>New research tests whether AI models know their own thoughts</title>
+      <link>https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/</link>
+      <guid isPermaLink="false">frontier-feed-llm-introspection</guid>
+      <pubDate>Wed, 04 Nov 2026 12:00:00 -0800</pubDate>
+      <category>AI &amp; computing</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>Quanta explains an experiment from 2025 by Anthropic researcher Jack Lindsey: inject a 'thought' directly into a language model's neural network (a kind of digital neurosurgery) and ask whether the model notices. Sometimes it can detect and describe the injection. In the year since, other researchers have replicated the work. Some parts have simpler explanations unrelated to introspection, while others are harder to explain away, but whether they count as introspection is 'hotly contested'.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-04&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Quanta explains an experiment from 2025 by Anthropic researcher Jack Lindsey: inject a &amp;#x27;thought&amp;#x27; directly into a language model&amp;#x27;s neural network (a kind of digital neurosurgery) and ask whether the model notices. Sometimes it can detect and describe the injection. In the year since, other researchers have replicated the work. Some parts have simpler explanations unrelated to introspection, while others are harder to explain away, but whether they count as introspection is &amp;#x27;hotly contested&amp;#x27;.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; What does &amp;#x27;introspection&amp;#x27; even mean for a language model, and can we tell real self-knowledge from a model imitating what humans say about their inner life?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Jack Lindsey (Anthropic), Shauli Ravfogel (NYU), researchers Andreas and Lederman quoted in the article, and neuroscientist Steve Fleming (University College London), who studies introspection in humans.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Models are trained on human text, and humans talk about their inner life constantly, so answers may just be mimicry. Tests have to be designed so that outside information cannot game them. And concepts like &amp;#x27;self&amp;#x27; and &amp;#x27;other&amp;#x27; get strange when two copies of the same model are identical. Fleming notes that probing models also makes the human case look fuzzier than scientists assumed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"&gt;Quanta Magazine - New Research Tests Whether AI Models Know Their Own Thoughts&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+  </channel>
+</rss>
