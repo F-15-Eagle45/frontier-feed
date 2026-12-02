@@ -5,18 +5,18 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:12:16 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:22:27 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 1, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 2, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-01&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
@@ -24,25 +24,29 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The standard model of cosmology (Lambda-CDM) may be incomplete. A 20-year galaxy survey plus other data prefer a dark energy that is weakening over time, but only at about 3 sigma, short of the 5 sigma needed to claim a discovery. Separately, dark matter has still never been detected directly.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dark Energy Survey and DESI collaborations, the Vera C. Rubin Observatory, and axion and &amp;#x27;ultralight dark matter&amp;#x27; hunters at Yale, DESY, TU Wien, Imperial College, Leiden and Kyoto (see the DES and ultralight dark matter items).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Every dataset only constrains the answer indirectly, and no single dataset can be thrown out to make the tension disappear. For dark matter, each possible particle mass needs a differently built detector.&lt;/p&gt;
+&lt;h4&gt;Is gravity quantum?&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; No experiment has shown gravity in a quantum superposition. A Dec. 1 prediction says a superposed mass could appear to repel an object in post-selected outcomes, something classical gravity cannot do, but it has not been observed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Saldanha (UFMG), Marletto and Vedral (Oxford), and groups building tabletop quantum-gravity tests (see the quantum gravity repulsion item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Gravity between lab masses is extremely weak, heavy objects are very hard to keep in superposition, and other forces swamp the signal.&lt;/p&gt;
 &lt;h4&gt;AI and math: checking is easy, nature is not&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI systems are reported to be racing through hard math, and a new quantum algorithm weakens confidence in the structured-lattice cryptography meant to protect us from quantum computers. But progress that can be checked by a computer does not automatically carry over to medicine or other real-world experiments. And nobody agrees on whether language models can truly introspect.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Math results can be verified in seconds; drugs take years of human trials. Cryptography needs both small, practical keys and strong security, and those pull in opposite directions.&lt;/p&gt;
 &lt;h4&gt;Quantum computing: from demonstrations to error-resistant qubits&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123. New: an MIT/Northeastern decoder borrowed from wireless radio (SOGRAND) cut uncorrectable errors more than 100-fold, but only in simulations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item). Also Médard, Rapp, Tang and Duffy (see the SOGRAND decoding item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Qubits are fragile, and protecting them while still controlling them is the core tension of the field.&lt;/p&gt;
 &lt;h4&gt;Biology: editing and repairing the genome safely, and the origin of life&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA is a working molecule that is damaged constantly, and fixing one problem can create another.&lt;/p&gt;
 &lt;h4&gt;Brain: how language, seizures and thought are wired&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. New: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items). Also Grove and colleagues (see the flavour-nutrient learning item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Studying the living human brain requires rare patients, and anything injected into the brain has to be proven safe over years.&lt;/p&gt;
 &lt;h4&gt;Energy and materials: efficiency is up, durability and scale are the gap&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030. New: nanopillars beside a plate cut heat flow tenfold near absolute zero, a tool for quantum detectors that only works where heat behaves as waves.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems. Also Ilari Maasilta&amp;#x27;s group at Jyväskylä (see the phononic pillars item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Lab records are measured over hours or hundreds of cycles; real products must last for years and be manufacturable at scale.&lt;/p&gt;
 &lt;h4&gt;Space and rockets: reliability, power and who can launch&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Starship&amp;#x27;s upper stage was caught by its tower on Nov 14, while ULA&amp;#x27;s Vulcan failed the next day, and the Planetary Society warns that US launch is becoming dependent on one company. NASA is also betting on nuclear power for the Moon and Mars.&lt;/p&gt;
@@ -55,6 +59,76 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Could gravity ever push instead of pull? A quantum prediction says yes, in selected outcomes</title>
+      <link>https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html</link>
+      <guid isPermaLink="false">frontier-feed-quantum-gravity-repulsion-oxford</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics &amp; space</category>
+      <dc:creator>phys.org (University of Oxford)</dc:creator>
+      <description>A paper published Dec. 1 in Physical Review A, by researchers at the University of Oxford and Universidade Federal de Minas Gerais (Brazil), predicts a strange effect. Put a mass in a quantum superposition of two places at once. A nearby object then feels a superposition of two gravitational pulls, one stronger (the closer position) and one weaker.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html"&gt;phys.org (University of Oxford)&lt;/a&gt; &amp;middot; published 2026-12-01&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A paper published Dec. 1 in Physical Review A, by researchers at the University of Oxford and Universidade Federal de Minas Gerais (Brazil), predicts a strange effect. Put a mass in a quantum superposition of two places at once. A nearby object then feels a superposition of two gravitational pulls, one stronger (the closer position) and one weaker.&lt;/p&gt;
+&lt;p&gt;Each pull on its own is attractive. But the two possibilities can interfere like waves. If you then measure the mass and keep only the runs where it ends up in one particular quantum state (called post-selection), the object is predicted to get a net momentum kick AWAY from the mass: an effective repulsion.&lt;/p&gt;
+&lt;p&gt;This is not antigravity. Averaged over all outcomes, gravity stays attractive. The point is that a purely classical gravitational field could not produce this effect, so seeing it would be evidence that gravity itself is quantum. The authors say the setup may be simpler than earlier proposals because only one mass needs to be put into superposition, not two.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is a theoretical prediction; it has not been observed. Co-author Vlatko Vedral says the forces involved are extraordinarily weak and the signal would have to be separated from other forces.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Is gravity quantum? General relativity describes gravity classically, quantum mechanics describes everything else, and no experiment has yet shown gravity in a superposition.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Pablo L. Saldanha (UFMG), Chiara Marletto and Vlatko Vedral (Oxford), plus many groups designing tabletop &amp;#x27;gravity-mediated entanglement&amp;#x27; tests.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Gravity between lab-sized masses is tiny, while putting anything heavy enough to gravitate noticeably into a clean superposition is extremely hard; stray electric and Casimir forces swamp the signal. Vedral bets the community will find a way by 2030.&lt;/p&gt;
+&lt;h3&gt;Math tie-in (general context, not from the source)&lt;/h3&gt;
+&lt;p&gt;Interference is why this can happen: probabilities come from squaring sums of complex amplitudes, |a+b|^2 = |a|^2 + |b|^2 + 2Re(a*b), and that cross term can be negative. Post-selection picks out a slice of outcomes where the cross term dominates, which is related to &amp;#x27;weak values&amp;#x27; that can land outside the normal range.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html"&gt;phys.org (University of Oxford) - Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2602.12266"&gt;arXiv - Repulsive gravitational force as a witness of the quantum nature of gravity (preprint)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A wireless-radio decoding trick cuts uncorrectable quantum errors more than 100-fold in simulations</title>
+      <link>https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html</link>
+      <guid isPermaLink="false">frontier-feed-sogrand-quantum-tanner-decoding</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <category>AI &amp; computing</category>
+      <dc:creator>phys.org (MIT News)</dc:creator>
+      <description>Quantum computers protect fragile qubits by spreading one piece of information across many entangled qubits (an error-correcting code). You can't look at the qubits directly without destroying the information, so you measure indirect clues called 'syndromes', and a decoder algorithm guesses which error most likely happened.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html"&gt;phys.org (MIT News)&lt;/a&gt; &amp;middot; published 2026-12-01&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Quantum computers protect fragile qubits by spreading one piece of information across many entangled qubits (an error-correcting code). You can&amp;#x27;t look at the qubits directly without destroying the information, so you measure indirect clues called &amp;#x27;syndromes&amp;#x27;, and a decoder algorithm guesses which error most likely happened.&lt;/p&gt;
+&lt;p&gt;MIT and Northeastern researchers adapted SOGRAND (Soft-Output Guessing Random Additive Noise Decoding), which they first built for wireless communication, to quantum Tanner codes. Instead of deciding yes/no for each qubit, it ranks possible error patterns by probability (a &amp;#x27;soft output&amp;#x27;) and passes those probabilities back and forth between the smaller component codes, refining its beliefs each round. It can also estimate the chance it hasn&amp;#x27;t found the right pattern yet.&lt;/p&gt;
+&lt;p&gt;In simulations published in Physical Review A, it reduced unfixable errors by more than two orders of magnitude compared with standard decoders, needed fewer iterations, and avoided the &amp;#x27;trapping sets&amp;#x27; (loops) that stall older decoders. Adding the costly cleanup step called ordered statistics decoding cut errors by another factor of 10.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; These are simulations, not results on real quantum hardware.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Decode errors fast enough and accurately enough, on real hardware, to keep up with a large quantum computer as it runs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Lukas Rapp, Muriel Médard (MIT), Eugene Tang and Ken R. Duffy (Northeastern), who next want to build a SOGRAND chip and try other code families; many other groups work on real-time decoders.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Many different error patterns produce nearly identical syndromes, decoders must finish in microseconds, and the best decoder depends on the code and the hardware&amp;#x27;s real noise, which is messier than in simulations.&lt;/p&gt;
+&lt;h3&gt;Maker tie-in (general context, not from the source)&lt;/h3&gt;
+&lt;p&gt;The same idea of &amp;#x27;soft&amp;#x27; versus &amp;#x27;hard&amp;#x27; decisions shows up in classical radio and even in Pico projects that read noisy sensors: keeping a confidence value instead of rounding to 0 or 1 early usually gives better final answers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html"&gt;phys.org (MIT News) - Wireless communications technique improves quantum error correction in simulations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2603.18318"&gt;arXiv - Efficient soft-output guessing for enhanced quantum Tanner code decoding (preprint)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Nanopillars beside the heat path, not in it, cut heat flow up to tenfold</title>
+      <link>https://phys.org/news/2026-12-nanoscale-pillars-tenfold-blocking-path.html</link>
+      <guid isPermaLink="false">frontier-feed-phononic-pillars-heat-jyvaskyla</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Materials &amp; energy</category>
+      <dc:creator>phys.org (University of Jyväskylä)</dc:creator>
+      <description>Normally, to slow heat you put something in its way. A team led by Ilari Maasilta at the University of Jyväskylä (Finland) showed in Communications Physics that adding superconducting aluminum nanopillars on top of a thin plate reduces its thermal conductance by up to an order of magnitude, even though the pillars sit outside the direct path of the heat.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://phys.org/news/2026-12-nanoscale-pillars-tenfold-blocking-path.html"&gt;phys.org (University of Jyväskylä)&lt;/a&gt; &amp;middot; published 2026-12-01&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Normally, to slow heat you put something in its way. A team led by Ilari Maasilta at the University of Jyväskylä (Finland) showed in Communications Physics that adding superconducting aluminum nanopillars on top of a thin plate reduces its thermal conductance by up to an order of magnitude, even though the pillars sit outside the direct path of the heat.&lt;/p&gt;
+&lt;p&gt;The trick works at about one degree above absolute zero, where heat travels as waves of vibration (phonons). The plate&amp;#x27;s vibrations couple to the pillars&amp;#x27; vibrations, which slows the waves down and so reduces how much heat gets through. The structure is a &amp;#x27;phononic crystal&amp;#x27;: a repeating pattern engineered to shape sound and heat waves, like a photonic crystal shapes light.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Control heat precisely at the nanoscale so ultra-sensitive radiation detectors and quantum devices stay cold and isolated.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ilari Maasilta&amp;#x27;s group and Tatu Korkiamäki (whose doctoral thesis includes this work) at Jyväskylä&amp;#x27;s Nanoscience Center, with an international consortium.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The wave-like behavior only dominates at very low temperatures, the effect depends on nanometer-precise fabrication, and at higher temperatures phonons scatter randomly so the coherent trick fades.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-nanoscale-pillars-tenfold-blocking-path.html"&gt;phys.org (University of Jyväskylä) - Nanoscale pillars cut heat conductance up to tenfold without blocking its path&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -79,6 +153,28 @@
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03913-3"&gt;Nature - Anthropic releases quantum code-breaking algorithm, but the Internet is safe for now&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"&gt;MIT Technology Review - Anthropic&amp;#x27;s bombshell cryptography breakthrough is kind of fine, actually&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"&gt;MIT Technology Review - Here&amp;#x27;s what you need to know about AI&amp;#x27;s potential threat to encryption&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>How your gut teaches your brain which flavors to like: a dopamine pathway to the amygdala</title>
+      <link>https://www.nature.com/articles/s41583-026-01116-3</link>
+      <guid isPermaLink="false">frontier-feed-flavour-nutrient-learning-vta-bla</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience</category>
+      <dc:creator>Nature Reviews Neuroscience</dc:creator>
+      <description>We learn to prefer foods by linking a flavor in the mouth with signals that arrive later from the gut, after the nutrients are absorbed. A Nature study by Grove et al., summarized in a Nature Reviews Neuroscience research highlight, traced where that link is made in mice.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://www.nature.com/articles/s41583-026-01116-3"&gt;Nature Reviews Neuroscience&lt;/a&gt; &amp;middot; published 2026-11-30&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;We learn to prefer foods by linking a flavor in the mouth with signals that arrive later from the gut, after the nutrients are absorbed. A Nature study by Grove et al., summarized in a Nature Reviews Neuroscience research highlight, traced where that link is made in mice.&lt;/p&gt;
+&lt;p&gt;Mice got a flavor while glucose or a high-calorie liquid was infused straight into the stomach (controls got water or the non-nutritive sweetener mannitol). Using optogenetic silencing, fiber photometry and two-photon imaging, the team found that nutrients in the gut caused strong, long-lasting dopamine release from a subgroup of dopamine neurons in the ventral tegmental area (VTA) that express cholecystokinin and project to the anterior basolateral amygdala (BLA).&lt;/p&gt;
+&lt;p&gt;Blocking this pathway left mice unable to tell sugar-sweetened from non-nutritive-sweetened drinks; switching it on while they tasted a non-nutritive flavor made them prefer that flavor. D1-receptor neurons in the anterior BLA combined taste and gut signals, and silencing them stopped the learning. In both mice and humans, nutrient-triggered dopamine release was much stronger on the left side of the BLA than the right.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How does the brain bind two signals separated by minutes (taste now, nutrients later) into one memory, and why is it lopsided toward the left amygdala?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Grove and colleagues (the Nature paper&amp;#x27;s authors) and labs studying gut-brain signaling and reward learning.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Gut signals reach the brain through several slow routes (nerves and hormones), the timing gap is long compared with most learning experiments, and the human data are far harder to get than in mice. Linking this circuit to cravings or obesity in people is still untested.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41583-026-01116-3"&gt;Nature Reviews Neuroscience - Food preferences (research highlight)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-026-11229-5"&gt;Nature - Grove et al., The neural basis of flavour–nutrient learning&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -388,48 +484,6 @@
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures"&gt;Science - Novel gene therapy lets drug dampen brain cell activity, reducing seizures&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03566-2"&gt;Nature - Epileptic seizures nearly vanish after people receive experimental gene therapy in their brains&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>New microscope method shows tiny cell structures and their molecular surroundings</title>
-      <link>https://phys.org/news/2026-11-microscopy-method-reveals-tiny-cell.html</link>
-      <guid isPermaLink="false">frontier-feed-flim-sim-microscopy</guid>
-      <pubDate>Thu, 05 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Biology &amp; medicine</category>
-      <dc:creator>phys.org (Bielefeld University)</dc:creator>
-      <description>Researchers from Bielefeld University and the University of Vienna combined two techniques: structured illumination microscopy (SIM), which resolves structures too small for ordinary light microscopes, and fluorescence lifetime imaging (FLIM), which measures how long fluorescent molecules glow. That lifetime changes with the molecule's environment (for example pH), so the picture shows not only where molecules are but what their surroundings are like. The new FLIM-SIM method has high resolution, fast imaging and a large field of view, shown on a human bone cancer cell line (published in Optica). Other new live-cell methods were reported the same month, including a label-free infrared 3D microscope at The University of Tokyo and a 2PE-ISM-SOFI method from Texas A&amp;M.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;amp; medicine &amp;middot; &lt;a href="https://phys.org/news/2026-11-microscopy-method-reveals-tiny-cell.html"&gt;phys.org (Bielefeld University)&lt;/a&gt; &amp;middot; published 2026-11-05&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Researchers from Bielefeld University and the University of Vienna combined two techniques: structured illumination microscopy (SIM), which resolves structures too small for ordinary light microscopes, and fluorescence lifetime imaging (FLIM), which measures how long fluorescent molecules glow. That lifetime changes with the molecule&amp;#x27;s environment (for example pH), so the picture shows not only where molecules are but what their surroundings are like. The new FLIM-SIM method has high resolution, fast imaging and a large field of view, shown on a human bone cancer cell line (published in Optica). Other new live-cell methods were reported the same month, including a label-free infrared 3D microscope at The University of Tokyo and a 2PE-ISM-SOFI method from Texas A&amp;amp;M.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; See cells at super-resolution, quickly, and also know what chemistry surrounds each structure, in living cells, so researchers can watch what cancer drugs actually do inside them.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Thomas Huser&amp;#x27;s group at Bielefeld, Henning Ortkraß and colleagues, under the European CHEM-SCAN project, which studies how chemotherapy can be adapted to act on both tumors and metastases.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Until now, the authors say, combining lifetime information with high-resolution microscopy worked only to a limited extent. So far it is demonstrated in one cell line, and the drug applications are still future work.&lt;/p&gt;
-&lt;h3&gt;Maker aside (context, not from the article)&lt;/h3&gt;
-&lt;p&gt;Why SIM exists: ordinary light microscopes cannot resolve details much smaller than about half the wavelength of light (roughly 200 nanometres for visible light), a limit known as the diffraction limit. Super-resolution methods are clever ways around it.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-microscopy-method-reveals-tiny-cell.html"&gt;phys.org (Bielefeld University) - New microscopy method reveals tiny cell structures and their molecular surroundings&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.phys.s.u-tokyo.ac.jp/en/news/5842/"&gt;University of Tokyo - New Microscope Captures 3D Videos of Components Inside Living Cells&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://stories.tamu.edu/news/2026/11/09/new-microscopy-technique-brings-cellular-detail-into-deeper-focus/"&gt;Texas A&amp;amp;M - New microscopy technique brings cellular detail into deeper focus&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>New research tests whether AI models know their own thoughts</title>
-      <link>https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/</link>
-      <guid isPermaLink="false">frontier-feed-llm-introspection</guid>
-      <pubDate>Wed, 04 Nov 2026 12:00:00 -0800</pubDate>
-      <category>AI &amp; computing</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>Quanta explains an experiment from 2025 by Anthropic researcher Jack Lindsey: inject a 'thought' directly into a language model's neural network (a kind of digital neurosurgery) and ask whether the model notices. Sometimes it can detect and describe the injection. In the year since, other researchers have replicated the work. Some parts have simpler explanations unrelated to introspection, while others are harder to explain away, but whether they count as introspection is 'hotly contested'.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-04&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Quanta explains an experiment from 2025 by Anthropic researcher Jack Lindsey: inject a &amp;#x27;thought&amp;#x27; directly into a language model&amp;#x27;s neural network (a kind of digital neurosurgery) and ask whether the model notices. Sometimes it can detect and describe the injection. In the year since, other researchers have replicated the work. Some parts have simpler explanations unrelated to introspection, while others are harder to explain away, but whether they count as introspection is &amp;#x27;hotly contested&amp;#x27;.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; What does &amp;#x27;introspection&amp;#x27; even mean for a language model, and can we tell real self-knowledge from a model imitating what humans say about their inner life?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Jack Lindsey (Anthropic), Shauli Ravfogel (NYU), researchers Andreas and Lederman quoted in the article, and neuroscientist Steve Fleming (University College London), who studies introspection in humans.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Models are trained on human text, and humans talk about their inner life constantly, so answers may just be mimicry. Tests have to be designed so that outside information cannot game them. And concepts like &amp;#x27;self&amp;#x27; and &amp;#x27;other&amp;#x27; get strange when two copies of the same model are identical. Fleming notes that probing models also makes the human case look fuzzier than scientists assumed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"&gt;Quanta Magazine - New Research Tests Whether AI Models Know Their Own Thoughts&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
