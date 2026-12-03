@@ -5,40 +5,40 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:22:27 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:22:38 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 2, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 3, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-03&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
 &lt;h4&gt;Cosmos: what is 95% of the universe?&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The standard model of cosmology (Lambda-CDM) may be incomplete. A 20-year galaxy survey plus other data prefer a dark energy that is weakening over time, but only at about 3 sigma, short of the 5 sigma needed to claim a discovery. Separately, dark matter has still never been detected directly.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dark Energy Survey and DESI collaborations, the Vera C. Rubin Observatory, and axion and &amp;#x27;ultralight dark matter&amp;#x27; hunters at Yale, DESY, TU Wien, Imperial College, Leiden and Kyoto (see the DES and ultralight dark matter items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The standard model of cosmology (Lambda-CDM) may be incomplete. A 20-year galaxy survey plus other data prefer a dark energy that is weakening over time, but only at about 3 sigma, short of the 5 sigma needed to claim a discovery. Separately, dark matter has still never been detected directly. New: Gaia&amp;#x27;s fourth data release found 23 more dormant black holes, the heaviest at 37 solar masses, which stellar theory struggles to explain.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dark Energy Survey and DESI collaborations, the Vera C. Rubin Observatory, and axion and &amp;#x27;ultralight dark matter&amp;#x27; hunters at Yale, DESY, TU Wien, Imperial College, Leiden and Kyoto (see the DES and ultralight dark matter items). Also the Gaia DPAC consortium (see the Gaia DR4 item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Every dataset only constrains the answer indirectly, and no single dataset can be thrown out to make the tension disappear. For dark matter, each possible particle mass needs a differently built detector.&lt;/p&gt;
 &lt;h4&gt;Is gravity quantum?&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; No experiment has shown gravity in a quantum superposition. A Dec. 1 prediction says a superposed mass could appear to repel an object in post-selected outcomes, something classical gravity cannot do, but it has not been observed.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Saldanha (UFMG), Marletto and Vedral (Oxford), and groups building tabletop quantum-gravity tests (see the quantum gravity repulsion item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Gravity between lab masses is extremely weak, heavy objects are very hard to keep in superposition, and other forces swamp the signal.&lt;/p&gt;
 &lt;h4&gt;AI and math: checking is easy, nature is not&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI systems are reported to be racing through hard math, and a new quantum algorithm weakens confidence in the structured-lattice cryptography meant to protect us from quantum computers. But progress that can be checked by a computer does not automatically carry over to medicine or other real-world experiments. And nobody agrees on whether language models can truly introspect.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI systems are reported to be racing through hard math, and a new quantum algorithm weakens confidence in the structured-lattice cryptography meant to protect us from quantum computers. But progress that can be checked by a computer does not automatically carry over to medicine or other real-world experiments. And nobody agrees on whether language models can truly introspect. New: a SAT solver (and, separately, ChatGPT-assisted search) disproved the decade-old hope that an &amp;#x27;EFX&amp;#x27; fair split always exists; the natural additive case is still open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items). Also Akrami, Mehlhorn, Weidenbach, Suzuki and Mackenzie (see the EFX item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Math results can be verified in seconds; drugs take years of human trials. Cryptography needs both small, practical keys and strong security, and those pull in opposite directions.&lt;/p&gt;
 &lt;h4&gt;Quantum computing: from demonstrations to error-resistant qubits&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123. New: an MIT/Northeastern decoder borrowed from wireless radio (SOGRAND) cut uncorrectable errors more than 100-fold, but only in simulations.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item). Also Médard, Rapp, Tang and Duffy (see the SOGRAND decoding item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Qubits are fragile, and protecting them while still controlling them is the core tension of the field.&lt;/p&gt;
 &lt;h4&gt;Biology: editing and repairing the genome safely, and the origin of life&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month. New: tardigrade cells survive drying by being densely packed and keeping most ribosomes in hibernation, but whether they truly turn glass-like is unproven.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items). Also Alwin Köhler&amp;#x27;s lab at the Max Perutz Labs (see the tardigrade item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA is a working molecule that is damaged constantly, and fixing one problem can create another.&lt;/p&gt;
 &lt;h4&gt;Brain: how language, seizures and thought are wired&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. New: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open.&lt;/p&gt;
@@ -59,6 +59,82 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A computer finds an unfair world: the 'EFX' fairness guarantee can fail</title>
+      <link>https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/</link>
+      <guid isPermaLink="false">frontier-feed-efx-counterexample-fair-division</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Math / computer science</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>How do you split indivisible things (an inheritance, sports draft picks, time slots) so nobody is too jealous? In 2016 researchers proposed EFX, 'envy-freeness up to any one item': you might envy my bundle, but if any single item is removed from it, even the one you value least, your envy disappears. Quanta Magazine reports that hundreds of papers tried to prove an EFX split always exists, and it was shown to exist in special cases: two people, people with identical preferences, and three people with additive valuations (where a bundle's value is just the sum of its items).</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Math / computer science &amp;middot; &lt;a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;How do you split indivisible things (an inheritance, sports draft picks, time slots) so nobody is too jealous? In 2016 researchers proposed EFX, &amp;#x27;envy-freeness up to any one item&amp;#x27;: you might envy my bundle, but if any single item is removed from it, even the one you value least, your envy disappears. Quanta Magazine reports that hundreds of papers tried to prove an EFX split always exists, and it was shown to exist in special cases: two people, people with identical preferences, and three people with additive valuations (where a bundle&amp;#x27;s value is just the sum of its items).&lt;/p&gt;
+&lt;p&gt;Now a team centered at the Max Planck Institute for Informatics in Saarbrücken (Hannaneh Akrami, Kurt Mehlhorn, Christoph Weidenbach and others) has shown EFX need not exist. Mehlhorn turned the question into a giant true/false logic formula and handed it to a SAT (satisfiability) solver. Three people and six items took the solver 30 seconds to confirm EFX always works; seven items took two and a half days. After Weidenbach split the problem into subcases, the eight-item run found, in about half an hour, a set of preferences with no EFX split at all.&lt;/p&gt;
+&lt;p&gt;Their paper, &amp;#x27;EFX Need Not Exist&amp;#x27; (which merged with a simpler counterexample that Mashbat Suzuki and Simon Mackenzie at UNSW Sydney found with ChatGPT&amp;#x27;s help), gives a three-person, eight-item counterexample with a short symmetry-based proof, extends it to any n ≥ 3 people and m ≥ n + 5 items, and proves eight is the minimum for three people: with seven or fewer items an EFX split always exists.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The counterexample uses unusual (non-additive, &amp;#x27;weighted-coverage&amp;#x27; or submodular) valuations; Quanta notes it is still unknown whether EFX always exists in the more natural additive case.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Does an EFX allocation always exist when everyone&amp;#x27;s valuations are additive? And if EFX is too strong in general, which weaker fairness notion should replace it (envy-free up to two items, donating a few items to charity, envy-free in expectation after removing a random item)?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Akrami, Mehlhorn, Weidenbach, Suzuki, Mackenzie and coauthors; fair-division researchers such as Ruta Mehta, Jugal Garg and Bhaskar Chaudhury (Urbana-Champaign), Ioannis Caragiannis (Aarhus) and Ariel Procaccia (Harvard).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The number of possible splits and preference patterns explodes as items are added (seven items already took days of computer time), and the question sat on a knife&amp;#x27;s edge: experts expected either a delicate proof or an intricate counterexample. None of the replacement notions feels as natural as EFX.&lt;/p&gt;
+&lt;h3&gt;Try it yourself (context, not from the source)&lt;/h3&gt;
+&lt;p&gt;EF1 (&amp;#x27;envy-free up to one item&amp;#x27;, removing the item you value MOST) is easy: with additive values, a round robin where people take turns picking guarantees it, as Quanta explains. Try writing a short Python script that brute-forces all 3^n ways to give n items to 3 people with random additive values and checks EFX; it is a neat exercise in counting (3^8 = 6,561 splits) and shows why bigger cases need clever solvers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"&gt;Quanta Magazine - With a Counterexample, Mathematicians Show That It&amp;#x27;s an Unfair World&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2604.18216"&gt;arXiv - Akrami et al., EFX Need Not Exist&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Gaia's biggest data release: 2.8 billion objects, 23 new dormant black holes and thousands of possible planets</title>
+      <link>https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</link>
+      <guid isPermaLink="false">frontier-feed-gaia-dr4-dormant-black-holes</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / space</category>
+      <dc:creator>ESA</dc:creator>
+      <description>On Dec. 2 the European Space Agency released Gaia Data Release 4: 1.5 trillion observations of 2.8 billion stars and other objects, gathered over 66 months and totaling more than 400 terabytes, according to ESA. Gaia launched in 2013 and was switched off in March 2025 after running out of propellant; Nature reports astronomers joked that ESA's servers might not survive the rush for data.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / space &amp;middot; &lt;a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"&gt;ESA&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;On Dec. 2 the European Space Agency released Gaia Data Release 4: 1.5 trillion observations of 2.8 billion stars and other objects, gathered over 66 months and totaling more than 400 terabytes, according to ESA. Gaia launched in 2013 and was switched off in March 2025 after running out of propellant; Nature reports astronomers joked that ESA&amp;#x27;s servers might not survive the rush for data.&lt;/p&gt;
+&lt;p&gt;Gaia measures star positions so precisely (astrometry) that it can see a star wobble back and forth as an unseen companion tugs on it. That is how it found 23 new &amp;#x27;dormant&amp;#x27; black holes, which are not swallowing enough gas to glow in X-rays. Before this release Gaia had found only three (BH1, BH2, BH3). All 23 are more than five times the Sun&amp;#x27;s mass, and the wobble lets astronomers weigh them. Nature reports the heaviest is 37 solar masses, which theorists struggle to explain because massive stars usually shed mass before collapsing, which should limit such black holes to around 20 solar masses.&lt;/p&gt;
+&lt;p&gt;The release also includes thousands of possible exoplanets (found the same wobble way), direct parallax distances showing the 3D shape and warped disc of the Large Magellanic Cloud, motions of tens of thousands of stars in the Andromeda and Triangulum galaxies, asteroid spectra, millions of binary stars and galaxies, and more.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The exoplanets are &amp;#x27;possible&amp;#x27; planets that still need follow-up confirmation; ESA and Nature describe the black-hole and planet results as early analyses.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How can a black hole of 37 solar masses form in our galaxy, when stars should lose too much mass to leave one that big? And how many quiet black holes are there in total, since Gaia only sees those with a star in a suitable orbit?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; The 450-person Gaia Data Processing and Analysis Consortium (including Anthony Brown at Leiden, Antonella Vallenari at INAF and Nicholas Walton at Cambridge), stellar-evolution theorists, and exoplanet groups such as Jessie Christiansen&amp;#x27;s at Caltech.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Dormant black holes give off no light of their own, so each must be weighed indirectly from a companion&amp;#x27;s tiny wobble over years. How much mass a giant star loses depends on poorly understood stellar winds and on its chemical makeup.&lt;/p&gt;
+&lt;h3&gt;Math tie-in (context, not from the source)&lt;/h3&gt;
+&lt;p&gt;The &amp;#x27;weigh the invisible&amp;#x27; trick is Kepler&amp;#x27;s third law: for a two-body orbit, total mass is proportional to (orbit size)^3 / (period)^2. Measure the visible star&amp;#x27;s orbit and period, and you can solve for the dark companion&amp;#x27;s mass.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"&gt;ESA - Gaia unveils two-billion-star map of our galaxy and beyond&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03929-9"&gt;Nature - Most detailed Milky Way map yet reveals hidden black holes and host of new planets&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes"&gt;ESA - Gaia&amp;#x27;s new data release reveals 23 dormant black holes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>How tardigrades survive drying out: cells that are packed tight and 'paused' before the drought</title>
+      <link>https://www.nature.com/articles/d41586-026-03916-0</link>
+      <guid isPermaLink="false">frontier-feed-tardigrade-anhydrobiosis-dense-cytoplasm</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Biology</category>
+      <dc:creator>Nature</dc:creator>
+      <description>Tardigrades ('water bears') can survive without water for up to three decades by curling into a dried ball and entering anhydrobiosis, 'life without water', Nature reports. A team led by Alwin Köhler at the Max Perutz Labs in Vienna studied storage cells from the species Ramazzottius varieornatus, which survives fast drying without any warm-up.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-03916-0"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Tardigrades (&amp;#x27;water bears&amp;#x27;) can survive without water for up to three decades by curling into a dried ball and entering anhydrobiosis, &amp;#x27;life without water&amp;#x27;, Nature reports. A team led by Alwin Köhler at the Max Perutz Labs in Vienna studied storage cells from the species Ramazzottius varieornatus, which survives fast drying without any warm-up.&lt;/p&gt;
+&lt;p&gt;Quantitative proteomics showed protein amounts stay stable through drying and rehydration, so the animal is not swapping in a special set of survival proteins. Instead, optical diffraction tomography showed the cells&amp;#x27; mass density is already unusually high when wet and rises further as they dry, with properties that may match a glass-like state. Cryo-electron tomography (imaging close to atomic resolution) found the crowding comes from packed membrane compartments and a matrix of ribosomes plus many ribosome-sized granules.&lt;/p&gt;
+&lt;p&gt;Most ribosomes, the cell&amp;#x27;s protein factories, are permanently locked in a &amp;#x27;hibernating&amp;#x27; state by a five-factor inhibitor network that includes a cyclophilin. When the cells rehydrate, a small subset of ribosomes briefly switches back on, and that burst of protein-making is required for recovery. The authors suggest the dense, translation-inert cytoplasm is &amp;#x27;primed&amp;#x27; for the change in material state as water leaves.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The study shows properties &amp;#x27;compatible with&amp;#x27; a glass-like state rather than proving the cytoplasm turns to glass, and it used isolated cells (an ex vivo model) rather than whole animals.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; What exactly is the physical state of a dried tardigrade cell (true glass or something else), and how does the cell restart in the right order on rehydration? Could the same tricks keep human cells, vaccines or organs stable without refrigeration?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Alwin Köhler&amp;#x27;s group at the Max Perutz Labs with coauthors including Martin Beck and Takekazu Kunieda; biophysicists such as Martin Blackledge (Institute of Structural Biology, Grenoble); and labs studying tardigrade disordered proteins.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Without water, the usual tools for watching living chemistry stop working, so researchers must infer the state from snapshots of density and structure. Tardigrades use several strategies at once, and other desiccation-tolerant animals need slow drying, so findings may not transfer.&lt;/p&gt;
+&lt;h3&gt;Microscope tie-in (context, not from the source)&lt;/h3&gt;
+&lt;p&gt;Tardigrades live in damp moss and are a classic target for home microscopes at low to medium power. A quantitative experiment: let a moss sample dry, rehydrate it, and time how long individual tardigrades take to start moving again.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03916-0"&gt;Nature - The hack that super-tough tardigrades use to survive total dehydration&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11365-y"&gt;Nature - Nogales Moral et al., Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -419,71 +495,6 @@
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.science.org/doi/10.1126/science.aef8963"&gt;Science - A neural code for generative speech production in human Wernicke&amp;#x27;s area&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03800-x"&gt;Nature - Brain area&amp;#x27;s mysterious role in speech decoded at last&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Perovskite solar cells hit a certified 34.71% in tandem with silicon</title>
-      <link>https://www.nature.com/articles/s41586-026-11427-1</link>
-      <guid isPermaLink="false">frontier-feed-perovskite-tandem-nature</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Materials &amp; energy</category>
-      <dc:creator>Nature</dc:creator>
-      <description>A Nature paper from Xi'an Jiaotong University and collaborators (including EPFL's Michael Grätzel) introduces 'band-edge-extended' interfaces between the perovskite and the electron-transport layer. Inverted perovskite cells reached a certified 27.96% efficiency and kept more than 95% of their performance after 2000 hours of continuous operation under 1-sun light; perovskite-silicon tandem cells reached a certified stabilized 34.71%. Separately, JinkoSolar announced a 35.24% perovskite/TOPCon tandem record, and a Hong Kong PolyU team reported a hidden cause of ageing in perovskite cells.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://www.nature.com/articles/s41586-026-11427-1"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-11-18&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;A Nature paper from Xi&amp;#x27;an Jiaotong University and collaborators (including EPFL&amp;#x27;s Michael Grätzel) introduces &amp;#x27;band-edge-extended&amp;#x27; interfaces between the perovskite and the electron-transport layer. Inverted perovskite cells reached a certified 27.96% efficiency and kept more than 95% of their performance after 2000 hours of continuous operation under 1-sun light; perovskite-silicon tandem cells reached a certified stabilized 34.71%. Separately, JinkoSolar announced a 35.24% perovskite/TOPCon tandem record, and a Hong Kong PolyU team reported a hidden cause of ageing in perovskite cells.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Keep both high efficiency and long life. Losses concentrate at the interface where electrons leave the perovskite, and the usual fix, passivating that interface, tends to hinder electron extraction. This paper aims to remove that trade-off.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Yuhang Liu, Qunping Fan and Wei Ma at Xi&amp;#x27;an Jiaotong; Michael Grätzel and Shaik Zakeeruddin at EPFL; JinkoSolar; and the PolyU team on ageing.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; 2000 hours is a lab milestone; solar panels are expected to last many years outdoors (context, not from the paper), so durability under heat, humidity and light is the remaining test.&lt;/p&gt;
-&lt;h3&gt;Maker aside (context, not from the paper)&lt;/h3&gt;
-&lt;p&gt;Why tandems? A silicon cell wastes energy from high-energy photons; stacking a perovskite on top lets each layer capture a different part of the sunlight spectrum, so the total can exceed what either could alone.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41586-026-11427-1"&gt;Nature - Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.jinkosolar.com/en/site/newsdetail/3207"&gt;JinkoSolar - JinkoSolar Sets a New World Record for Perovskite/TOPCon Tandem Cell Efficiency&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.polyu.edu.hk/media/media-releases/2026/1104_polyu-research-uncovers-hidden-cause-of-ageing-in-perovskite-solar-cells/"&gt;Hong Kong Polytechnic University - PolyU research uncovers hidden cause of ageing in perovskite solar cells&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>A 20-year galaxy survey hints that dark energy may be weakening</title>
-      <link>https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/</link>
-      <guid isPermaLink="false">frontier-feed-des-desi-dark-energy</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Physics &amp; space</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>The Dark Energy Survey (more than 400 scientists, a 570-megapixel camera on the Blanco telescope in Chile) has finished and released final results. Combined with DESI galaxy data, supernovas and an image of the early universe, the data fit the standard Lambda-CDM model (about 30% matter and 70% constant dark energy) 'not very well'. They fit somewhat better if dark energy has weakened over the last few billion years. The preference is about 3 sigma, well short of the 5 sigma needed to claim a discovery, but because every pair of datasets pulls slightly against the model, no single dataset can be discarded to make the tension go away.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-16&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;The Dark Energy Survey (more than 400 scientists, a 570-megapixel camera on the Blanco telescope in Chile) has finished and released final results. Combined with DESI galaxy data, supernovas and an image of the early universe, the data fit the standard Lambda-CDM model (about 30% matter and 70% constant dark energy) &amp;#x27;not very well&amp;#x27;. They fit somewhat better if dark energy has weakened over the last few billion years. The preference is about 3 sigma, well short of the 5 sigma needed to claim a discovery, but because every pair of datasets pulls slightly against the model, no single dataset can be discarded to make the tension go away.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Is dark energy changing, or is something else in Lambda-CDM wrong? One alternative the article mentions is that the first stars cleared the early hydrogen fog about 200 million years earlier than currently assumed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; DES and DESI (DESI will keep collecting data until at least 2028); the Vera C. Rubin Observatory, which started survey operations in 2026 and should find roughly 10 billion galaxies and millions of supernovas; cosmologists such as Simone Ferraro and Joshua Frieman.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Even if dark energy is constant it is unexplained, why it has such a tiny value; if it changes, that adds a second mystery (why it fades so slowly). The timing of the end of the early &amp;#x27;hydrogen fog&amp;#x27; is &amp;#x27;extremely hard to measure&amp;#x27;.&lt;/p&gt;
-&lt;h3&gt;Math aside&lt;/h3&gt;
-&lt;p&gt;Calculus tie-in: &amp;#x27;is dark energy constant?&amp;#x27; is a question about how the expansion rate H(t) changes with time, a derivative of the universe&amp;#x27;s size. A constant dark energy gives one shape of curve; a weakening one bends it differently.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/"&gt;Quanta Magazine - What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>First chemogenetic gene therapy in people: seizures drop 92.6% in three patients</title>
-      <link>https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures</link>
-      <guid isPermaLink="false">frontier-feed-chemogenetic-epilepsy</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Neuroscience</category>
-      <dc:creator>Science</dc:creator>
-      <description>Researchers in China delivered the gene for a drug-sensitive receptor to the hippocampus of three people with drug-resistant epilepsy, using an engineered virus (AAV) injected under live MRI guidance. The gene was designed to be active only in excitatory neurons. After the patients took the activating drug clozapine alongside their usual medicine, seizures fell by an average of 92.6% in the following weeks with only minor adverse events. Reported in the New England Journal of Medicine, covered by Science and Nature.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures"&gt;Science&lt;/a&gt; &amp;middot; published 2026-11-06&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Researchers in China delivered the gene for a drug-sensitive receptor to the hippocampus of three people with drug-resistant epilepsy, using an engineered virus (AAV) injected under live MRI guidance. The gene was designed to be active only in excitatory neurons. After the patients took the activating drug clozapine alongside their usual medicine, seizures fell by an average of 92.6% in the following weeks with only minor adverse events. Reported in the New England Journal of Medicine, covered by Science and Nature.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Three patients, and the trial was mainly designed to check safety. Experts quoted in Science say larger studies are needed.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Make brain therapies you can switch on and off with a pill. The same chemogenetic approach is being considered for chronic pain and for Parkinson&amp;#x27;s disease, where existing deep brain stimulation acts on all surrounding cells.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Minmin Luo (Chinese Institute for Brain Research, whose company GenAns developed the tools) and neurosurgeon Guoguang Zhao (Xuanwu Hospital); technology developer Bryan Roth (UNC); phase 1 trials have been approved by the FDA and China&amp;#x27;s drug regulator.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Long-term safety is unknown; viral gene delivery can cause harmful immune responses at high doses (a low dose suffices here because the target is local); and larger trials are needed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/content/article/novel-gene-therapy-lets-drug-dampen-brain-cell-activity-reducing-seizures"&gt;Science - Novel gene therapy lets drug dampen brain cell activity, reducing seizures&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03566-2"&gt;Nature - Epileptic seizures nearly vanish after people receive experimental gene therapy in their brains&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
