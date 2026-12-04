@@ -5,18 +5,18 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:22:38 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:21:32 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 3, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 4, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-03&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-04&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
@@ -33,20 +33,20 @@
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items). Also Akrami, Mehlhorn, Weidenbach, Suzuki and Mackenzie (see the EFX item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Math results can be verified in seconds; drugs take years of human trials. Cryptography needs both small, practical keys and strong security, and those pull in opposite directions.&lt;/p&gt;
 &lt;h4&gt;Quantum computing: from demonstrations to error-resistant qubits&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123. New: an MIT/Northeastern decoder borrowed from wireless radio (SOGRAND) cut uncorrectable errors more than 100-fold, but only in simulations.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item). Also Médard, Rapp, Tang and Duffy (see the SOGRAND decoding item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123. Also: an MIT/Northeastern decoder borrowed from wireless radio (SOGRAND) cut uncorrectable errors more than 100-fold, but only in simulations. New: USTC ran error-corrected logical gates on 107 superconducting qubits, but the CNOT reached only about 55% fidelity and did not yet improve with larger codes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item). Also Médard, Rapp, Tang and Duffy (see the SOGRAND decoding item). Also Pan Jian-Wei&amp;#x27;s USTC team (see the superconducting logical gates item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Qubits are fragile, and protecting them while still controlling them is the core tension of the field.&lt;/p&gt;
 &lt;h4&gt;Biology: editing and repairing the genome safely, and the origin of life&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month. New: tardigrade cells survive drying by being densely packed and keeping most ribosomes in hibernation, but whether they truly turn glass-like is unproven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items). Also Alwin Köhler&amp;#x27;s lab at the Max Perutz Labs (see the tardigrade item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA is a working molecule that is damaged constantly, and fixing one problem can create another.&lt;/p&gt;
-&lt;h4&gt;Brain: how language, seizures and thought are wired&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. New: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items). Also Grove and colleagues (see the flavour-nutrient learning item).&lt;/p&gt;
+&lt;h4&gt;Brain: how language, seizures and thought are wired, and how big brains are built&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. Also: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open. New: squid neurons are born outside the brain in &amp;#x27;neural fountains&amp;#x27; and migrate in; how they join circuits, and whether octopuses do the same, is open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items). Also Grove and colleagues (see the flavour-nutrient learning item). Also Albertin (MBL/Harvard) and Goff (Johns Hopkins) (see the squid neural fountains item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Studying the living human brain requires rare patients, and anything injected into the brain has to be proven safe over years.&lt;/p&gt;
 &lt;h4&gt;Energy and materials: efficiency is up, durability and scale are the gap&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030. New: nanopillars beside a plate cut heat flow tenfold near absolute zero, a tool for quantum detectors that only works where heat behaves as waves.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems. Also Ilari Maasilta&amp;#x27;s group at Jyväskylä (see the phononic pillars item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030. Also: nanopillars beside a plate cut heat flow tenfold near absolute zero, a tool for quantum detectors that only works where heat behaves as waves. New: bismuth sulfide absorbs strongly but loses charges about 75% more slowly thanks to a &amp;#x27;pseudo-direct&amp;#x27; band structure, a mechanism not yet in a working cell.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems. Also Ilari Maasilta&amp;#x27;s group at Jyväskylä (see the phononic pillars item). Also Laura Herz and Marina Filip at Oxford (see the bismuth sulfide item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Lab records are measured over hours or hundreds of cycles; real products must last for years and be manufacturable at scale.&lt;/p&gt;
 &lt;h4&gt;Space and rockets: reliability, power and who can launch&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Starship&amp;#x27;s upper stage was caught by its tower on Nov 14, while ULA&amp;#x27;s Vulcan failed the next day, and the Planetary Society warns that US launch is becoming dependent on one company. NASA is also betting on nuclear power for the Moon and Mars.&lt;/p&gt;
@@ -59,6 +59,72 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Superconducting qubits run error-corrected logic gates, but the CNOT works only 55% of the time</title>
+      <link>https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone</link>
+      <guid isPermaLink="false">frontier-feed-ustc-logical-gates-superconducting</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Quantum computing</category>
+      <dc:creator>Science</dc:creator>
+      <description>A qubit can hold 0 and 1 at once, but its surroundings scramble that state; Science notes superconducting qubits usually keep their state for less than a millisecond. You cannot just copy a qubit to back it up (quantum theory forbids cloning), so error correction instead spreads one 'logical qubit' across a grid of physical 'data' qubits using entanglement. Extra 'stabilizer' qubits are measured over and over to detect if a data qubit flipped, without measuring the data itself. This grid scheme is called the surface code. Two years ago Google showed a logical qubit's memory got better as the grid grew.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Quantum computing &amp;middot; &lt;a href="https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone"&gt;Science&lt;/a&gt; &amp;middot; published 2026-12-03&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A qubit can hold 0 and 1 at once, but its surroundings scramble that state; Science notes superconducting qubits usually keep their state for less than a millisecond. You cannot just copy a qubit to back it up (quantum theory forbids cloning), so error correction instead spreads one &amp;#x27;logical qubit&amp;#x27; across a grid of physical &amp;#x27;data&amp;#x27; qubits using entanglement. Extra &amp;#x27;stabilizer&amp;#x27; qubits are measured over and over to detect if a data qubit flipped, without measuring the data itself. This grid scheme is called the surface code. Two years ago Google showed a logical qubit&amp;#x27;s memory got better as the grid grew.&lt;/p&gt;
+&lt;p&gt;Storing a qubit is only half the job: a computer also has to do operations on logical qubits. Science reports that Pan Jian-Wei&amp;#x27;s team at the University of Science and Technology of China (USTC), on a 107-qubit chip, encoded logical qubits on patches of nine data qubits and performed a set of logical gates, including a controlled-NOT (CNOT) that entangles two logical qubits, while running error correction. Because superconducting qubits are fixed on the chip, they used &amp;#x27;lattice surgery&amp;#x27;: adding new stabilizers along the border between two patches so the patches can interact. With a special starting state, Chen Fusheng says, this set would allow universal computation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The fidelity was low, as low as 55% for the CNOT gate, barely enough to show the gate worked. The team did not show the key goal of error correction for gates: that fidelity improves as the logical qubits get bigger.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Showing that error-corrected logical gates get better, not worse, as each logical qubit is built from more physical qubits, and doing it at fidelities high enough to compute.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; USTC (Pan Jian-Wei, Chen Fusheng, XiaoBo Zhu), Google (which in March said it would also explore neutral atoms), and neutral-atom groups that have shown similar logical operations; Irfan Siddiqi at UC Berkeley commented.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Superconducting qubits sit in fixed places, so logical qubits must talk through lattice surgery, which costs many extra operations, each a chance for error. Neutral atoms can be physically moved by lasers, which is why Siddiqi says they are &amp;#x27;eating everyone&amp;#x27;s lunch&amp;#x27;, though superconducting chips may be easier to scale.&lt;/p&gt;
+&lt;h3&gt;Context: a 3-bit repetition code (general knowledge)&lt;/h3&gt;
+&lt;p&gt;Classical warm-up: store a bit as 000 or 111 and take a majority vote. If each bit flips with probability p, the vote fails only if 2 or 3 flip: 3p²(1−p) + p³. For p = 0.1 that is 0.028, better than 0.1. But if p = 0.6 it makes things worse. That &amp;#x27;threshold&amp;#x27; idea, where adding redundancy only helps if each part is good enough, is exactly why the USTC result needs better physical qubits.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone"&gt;Science - Quantum computers made of superconducting qubits reach milestone (Dec 3, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Squid brains grow from 'neural fountains' outside the brain</title>
+      <link>https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way</link>
+      <guid isPermaLink="false">frontier-feed-squid-neural-fountains-aco</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / biology</category>
+      <dc:creator>Science</dc:creator>
+      <description>Cephalopods (squids, octopuses, cuttlefish) use tools, form complex memories and can recognize individual humans. Their brains keep growing after hatching, in some species multiplying cells 1000-fold within weeks or months, and since the 1960s nobody knew where all those neurons came from. In vertebrates like us, most neurons are made before birth by stem cells inside the developing brain.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / biology &amp;middot; &lt;a href="https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way"&gt;Science&lt;/a&gt; &amp;middot; published 2026-12-03&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Cephalopods (squids, octopuses, cuttlefish) use tools, form complex memories and can recognize individual humans. Their brains keep growing after hatching, in some species multiplying cells 1000-fold within weeks or months, and since the 1960s nobody knew where all those neurons came from. In vertebrates like us, most neurons are made before birth by stem cells inside the developing brain.&lt;/p&gt;
+&lt;p&gt;Science reports that Carrie Albertin (Marine Biological Laboratory and Harvard) and Loyal Goff (Johns Hopkins) used the 3-centimeter hummingbird bobtail squid and a thymidine analog, a chemical that gets built into the DNA of newly dividing cells and can later be made to glow under a microscope (the usual vertebrate tracers can kill cephalopods). After 4 hours they found no dividing cells in the central brain or the optic lobes. Instead, dividing cells were packed into the anterior chamber organ (ACO), tissue between each eye and the brain whose function was unknown since the 1950s. Over 21 days the tagged cells migrated in two streams, one into the central brain and a thicker one into the vision lobes. Removing one end of the ACO left either the brain or the vision lobe without new cells. Gene-activity analysis showed progenitor cells in the ACO core and more mature, neuron-committed cells on the way to the brain. The team proposes calling such regions &amp;#x27;fontes neurales&amp;#x27; (neural fountains).&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How do these migrating neurons wire themselves into working brain circuits, and do other cephalopods build brains the same way?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Albertin&amp;#x27;s and Goff&amp;#x27;s teams (planning to track how the cells integrate, hoping it could inspire ways to replace injured human nerve tissue); Eve Seuntjens (KU Leuven), who found a similar structure in octopus embryos that disappears after hatching; Anna Di Cosmo (University of Naples Federico II).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Few cephalopods can be raised in labs, standard cell-tracking chemicals are toxic to them, and following a cell from birth to a working connection in a growing brain needs both tracking and circuit-level recording.&lt;/p&gt;
+&lt;h3&gt;Microscope tie-in (context, not from the source)&lt;/h3&gt;
+&lt;p&gt;This study is a counting-and-timing experiment, the same kind you can do at home: tag, wait, count where things went. With your microscope, you could time and count cell division in onion root tips (stained), estimating what fraction of cells are dividing in each area.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way"&gt;Science - Cephalopods grow big brains in a totally unexpected way (Dec 3, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A solar material that absorbs strongly yet loses charges about 75% more slowly</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261202080901.htm</link>
+      <guid isPermaLink="false">frontier-feed-bismuth-sulfide-pseudo-direct-solar</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Materials / energy</category>
+      <dc:creator>ScienceDaily (University of Oxford)</dc:creator>
+      <description>When sunlight hits a solar-cell semiconductor it frees an electron and leaves a 'hole'. You must collect them before they recombine, or the energy is lost. The catch: materials that absorb light very well usually recombine fast too, a trade-off that limits efficiency.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials / energy &amp;middot; &lt;a href="https://www.sciencedaily.com/releases/2026/12/261202080901.htm"&gt;ScienceDaily (University of Oxford)&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;When sunlight hits a solar-cell semiconductor it frees an electron and leaves a &amp;#x27;hole&amp;#x27;. You must collect them before they recombine, or the energy is lost. The catch: materials that absorb light very well usually recombine fast too, a trade-off that limits efficiency.&lt;/p&gt;
+&lt;p&gt;A University of Oxford-led team (with Wuhan University), publishing in Nature, reports that bismuth sulfide dodges this trade-off. They hit thin films with ultrashort laser pulses and used ultrafast terahertz spectroscopy to watch charges disappear, from room temperature down to near absolute zero. Calculations from Marina Filip&amp;#x27;s group explain why: the material has two closely spaced energy transitions, a strong one that absorbs light and a slightly lower, weak one that recombines slowly. Charges pile up in the lower states, which act as a &amp;#x27;reservoir&amp;#x27;. A clue that this is right: in most semiconductors cooling speeds up charge loss, but in bismuth sulfide cooling slowed it, because more charges sat in the reservoir. They call it a &amp;#x27;pseudo-direct&amp;#x27; semiconductor and estimate charge loss at room temperature is cut by about 75% compared with materials that absorb equally strongly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The researchers stress this is a physical mechanism, not a finished solar cell; no efficiency for a device was reported. Reported via the University of Oxford press release on ScienceDaily.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Turning the pseudo-direct mechanism into real solar cells and solar-fuel devices, and finding or designing other materials that behave the same way.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Laura Herz and Marina Filip&amp;#x27;s groups at Oxford, with Wuhan University collaborators; the team suggests searching existing materials databases for similar band structures.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A good absorber also needs clean interfaces, few defects and long-term stability to make a working cell, and the right band structure is rare and hard to predict without careful calculations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.sciencedaily.com/releases/2026/12/261202080901.htm"&gt;ScienceDaily (University of Oxford) - Oxford scientists discover a material that breaks a fundamental rule of solar energy (Dec 2, 2026)&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -433,68 +499,6 @@
 &lt;p&gt;Wh/kg is energy per mass: 500 Wh/kg means a 1 kg pack stores 500 watt-hours, enough to run a 5-watt device for 100 hours. Compare that with the cells you use on your Pico projects.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41563-026-02813-1"&gt;Nature Materials - High-loading all-solid-state lithium-sulfur batteries enabled by tailored sulfur-sulfide and sulfur-carbon interfaces&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Fusion roundup: new funding, a 100-million-degree goal and 2027 to 2030 milestones</title>
-      <link>https://thefusionreport.com/this-weeks-fusion-news-november-20-2026/</link>
-      <guid isPermaLink="false">frontier-feed-fusion-roundup-nov-20</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Materials &amp; energy</category>
-      <dc:creator>The Fusion Report</dc:creator>
-      <description>The Fusion Report's weekly roundup lists several announcements (these are company announcements and targets, not results). Helical Fusion won up to about $126 million from Japan to build its HARUKA demonstrator, with superconducting coil energization tests in 2027. TAE is upgrading its Norm reactor from 70 to 100 million degrees Celsius, aiming for 2027. Pacific Fusion received New Mexico's first radioactive-materials license for a private fusion company, targeting net facility gain by 2030. Commonwealth Fusion Systems' SPARC is scheduled to begin operations in 2027 with the goal of releasing more energy than it takes in. First Light Fusion is partnering with the UK's Central Laser Facility on fast ignition.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://thefusionreport.com/this-weeks-fusion-news-november-20-2026/"&gt;The Fusion Report&lt;/a&gt; &amp;middot; published 2026-11-20&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;The Fusion Report&amp;#x27;s weekly roundup lists several announcements (these are company announcements and targets, not results). Helical Fusion won up to about $126 million from Japan to build its HARUKA demonstrator, with superconducting coil energization tests in 2027. TAE is upgrading its Norm reactor from 70 to 100 million degrees Celsius, aiming for 2027. Pacific Fusion received New Mexico&amp;#x27;s first radioactive-materials license for a private fusion company, targeting net facility gain by 2030. Commonwealth Fusion Systems&amp;#x27; SPARC is scheduled to begin operations in 2027 with the goal of releasing more energy than it takes in. First Light Fusion is partnering with the UK&amp;#x27;s Central Laser Facility on fast ignition.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Get more energy out of a fusion system than goes in, at the level of the whole facility and continuously. For one supporting technology, diode-pumped lasers for inertial fusion, the report says the evidence does not yet establish an affordable, power-plant-scale driver that operates continuously.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Helical Fusion, TAE Technologies, Pacific Fusion, Commonwealth Fusion Systems, First Light Fusion, and France&amp;#x27;s new 10-year fusion strategy built around ITER, WEST and the Laser Megajoule.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Plasmas must be heated to around 100 million degrees and confined; laser drivers must fire 1 to 10 or more times per second at at least 10% electrical efficiency; and timelines depend on first machines coming online in 2027.&lt;/p&gt;
-&lt;h3&gt;Math aside (context, not from the report)&lt;/h3&gt;
-&lt;p&gt;Think of a fusion energy &amp;#x27;scorecard&amp;#x27;: fusion gain Q = energy out / energy in. Q &amp;gt; 1 at the plasma is &amp;#x27;scientific breakeven&amp;#x27;; the harder bar is net energy for the whole facility, which counts the electricity used to run everything.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://thefusionreport.com/this-weeks-fusion-news-november-20-2026/"&gt;The Fusion Report - This Week&amp;#x27;s Fusion News: November 20, 2026&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Starship's upper stage is caught by its tower, Vulcan fails: a tale of two rockets</title>
-      <link>https://www.planetary.org/articles/starships-triumph-and-vulcans-failure</link>
-      <guid isPermaLink="false">frontier-feed-starship-catch-vulcan-failure</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Physics &amp; space</category>
-      <dc:creator>The Planetary Society</dc:creator>
-      <description>On Nov 14, SpaceX's Starship reached orbit, deployed Starlink satellites and returned to its launch site, where it was caught by the tower's 'chopsticks' arms: the first time a fully reusable second stage has come home. The next day, ULA's single-use Vulcan, flying a return-to-flight attempt with 40 Amazon Leo satellites, failed to reach orbit. Casey Dreier of the Planetary Society argues the contrast shows how lopsided US launch has become.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.planetary.org/articles/starships-triumph-and-vulcans-failure"&gt;The Planetary Society&lt;/a&gt; &amp;middot; published 2026-11-19&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;On Nov 14, SpaceX&amp;#x27;s Starship reached orbit, deployed Starlink satellites and returned to its launch site, where it was caught by the tower&amp;#x27;s &amp;#x27;chopsticks&amp;#x27; arms: the first time a fully reusable second stage has come home. The next day, ULA&amp;#x27;s single-use Vulcan, flying a return-to-flight attempt with 40 Amazon Leo satellites, failed to reach orbit. Casey Dreier of the Planetary Society argues the contrast shows how lopsided US launch has become.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Who can launch if one company dominates? Since 2020 seven of every ten NASA launches have been on SpaceX rockets. The article says Musk has stated Falcon 9 and Heavy will be wound down once Starship flies reliably, and that Starship&amp;#x27;s Starlink-style &amp;#x27;Pez dispenser&amp;#x27; cannot yet deploy most NASA or military payloads.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Rocket Lab (Neutron, delayed to 2027), ULA (Vulcan), Blue Origin (New Glenn, which suffered a pad explosion), Relativity Space (Terran R, no public date), and NASA, which has eight science missions including Dragonfly planned on SpaceX rockets.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Reliability and launch cadence are earned over many flights, and none of the replacements can match the Falcon 9 soon. The article warns private companies are not obliged to serve outside customers.&lt;/p&gt;
-&lt;h3&gt;Maker aside&lt;/h3&gt;
-&lt;p&gt;Rocketry connection: TARC rewards the same discipline, since a rocket that fails to recover its payload safely counts against you. Reliable recovery is the heart of reusability.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.planetary.org/articles/starships-triumph-and-vulcans-failure"&gt;The Planetary Society - Starship&amp;#x27;s triumph and Vulcan&amp;#x27;s failure&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Brain recordings reveal Wernicke's area helps you produce speech, not just understand it</title>
-      <link>https://www.science.org/doi/10.1126/science.aef8963</link>
-      <guid isPermaLink="false">frontier-feed-wernicke-speech-production</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Neuroscience</category>
-      <dc:creator>Science</dc:creator>
-      <description>For over a century Wernicke's area has been known for understanding speech, yet damage there also disrupts speaking. Using direct recordings from inside the human brain, electrical stimulation and lesion analysis, a UCSF team led by Edward Chang found a subregion in the left posterior superior temporal gyrus that becomes active before speech starts, not just as feedback from hearing your own voice, and showed that disrupting it causes speech errors. In a proof-of-concept with a person who is paralyzed, activity there was used to decode speech through a brain-machine interface. Published in Science (Nov 19); Nature highlighted it on Nov 27.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://www.science.org/doi/10.1126/science.aef8963"&gt;Science&lt;/a&gt; &amp;middot; published 2026-11-19&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;For over a century Wernicke&amp;#x27;s area has been known for understanding speech, yet damage there also disrupts speaking. Using direct recordings from inside the human brain, electrical stimulation and lesion analysis, a UCSF team led by Edward Chang found a subregion in the left posterior superior temporal gyrus that becomes active before speech starts, not just as feedback from hearing your own voice, and showed that disrupting it causes speech errors. In a proof-of-concept with a person who is paralyzed, activity there was used to decode speech through a brain-machine interface. Published in Science (Nov 19); Nature highlighted it on Nov 27.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How does the brain build a sentence before you say it? Is this region representing sounds, mouth movements or properties of whole words, and can that knowledge restore speech to people who have lost it?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF (Alexander Silva, Matthew Leonard and colleagues), with a Perspective by Flinker in the same issue.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Answering requires rare direct recordings from human brains plus causal tests, and the speech-decoding demonstration was with one person with paralysis.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/doi/10.1126/science.aef8963"&gt;Science - A neural code for generative speech production in human Wernicke&amp;#x27;s area&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03800-x"&gt;Nature - Brain area&amp;#x27;s mysterious role in speech decoded at last&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
