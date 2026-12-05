@@ -5,18 +5,18 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:21:32 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:15:30 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 4, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 5, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-04&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-05&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
@@ -29,16 +29,16 @@
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Saldanha (UFMG), Marletto and Vedral (Oxford), and groups building tabletop quantum-gravity tests (see the quantum gravity repulsion item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Gravity between lab masses is extremely weak, heavy objects are very hard to keep in superposition, and other forces swamp the signal.&lt;/p&gt;
 &lt;h4&gt;AI and math: checking is easy, nature is not&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI systems are reported to be racing through hard math, and a new quantum algorithm weakens confidence in the structured-lattice cryptography meant to protect us from quantum computers. But progress that can be checked by a computer does not automatically carry over to medicine or other real-world experiments. And nobody agrees on whether language models can truly introspect. New: a SAT solver (and, separately, ChatGPT-assisted search) disproved the decade-old hope that an &amp;#x27;EFX&amp;#x27; fair split always exists; the natural additive case is still open.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items). Also Akrami, Mehlhorn, Weidenbach, Suzuki and Mackenzie (see the EFX item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI systems are reported to be racing through hard math, and a new quantum algorithm weakens confidence in the structured-lattice cryptography meant to protect us from quantum computers. But progress that can be checked by a computer does not automatically carry over to medicine or other real-world experiments. And nobody agrees on whether language models can truly introspect. New: a SAT solver (and, separately, ChatGPT-assisted search) disproved the decade-old hope that an &amp;#x27;EFX&amp;#x27; fair split always exists; the natural additive case is still open. New: OpenAI says an AI model disproved the smooth 4D Poincaré conjecture by building infinitely many exotic 4-spheres; the six manuscripts are unverified.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs (Anthropic, OpenAI), cryptographers (the Cryptography Incident Review Group, Oded Regev and others), drug developers such as Novartis, and interpretability researchers such as Jack Lindsey (see the AI math, lattice cryptography and introspection items). Also Akrami, Mehlhorn, Weidenbach, Suzuki and Mackenzie (see the EFX item). Also topologists Paul Wedrich and Ciprian Manolescu, who are examining the exotic-sphere claim (see the exotic 4-spheres item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Math results can be verified in seconds; drugs take years of human trials. Cryptography needs both small, practical keys and strong security, and those pull in opposite directions.&lt;/p&gt;
 &lt;h4&gt;Quantum computing: from demonstrations to error-resistant qubits&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Majorana-based qubits have now shown coherent control, but only for tens of nanoseconds, in the simplest &amp;#x27;poor man&amp;#x27;s&amp;#x27; two-site version. A separate lab entangled 123 atom-position qubits in an optical lattice with about 95% average gate fidelity, short of the 99.9% its authors hope to reach, and did not run a computation on all 123. Also: an MIT/Northeastern decoder borrowed from wireless radio (SOGRAND) cut uncorrectable errors more than 100-fold, but only in simulations. New: USTC ran error-corrected logical gates on 107 superconducting qubits, but the CNOT reached only about 55% fidelity and did not yet improve with larger codes.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item). Also Médard, Rapp, Tang and Duffy (see the SOGRAND decoding item). Also Pan Jian-Wei&amp;#x27;s USTC team (see the superconducting logical gates item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Qubits are fragile, and protecting them while still controlling them is the core tension of the field.&lt;/p&gt;
-&lt;h4&gt;Biology: editing and repairing the genome safely, and the origin of life&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month. New: tardigrade cells survive drying by being densely packed and keeping most ribosomes in hibernation, but whether they truly turn glass-like is unproven.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items). Also Alwin Köhler&amp;#x27;s lab at the Max Perutz Labs (see the tardigrade item).&lt;/p&gt;
+&lt;h4&gt;Biology: editing the genome, repairing the heart, and the origin of life&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month. New: tardigrade cells survive drying by being densely packed and keeping most ribosomes in hibernation, but whether they truly turn glass-like is unproven. New: stem-cell heart patches and injections helped in small trials, but whether new cells wire into the heart&amp;#x27;s blood supply and beat in sync without arrhythmias is open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items). Also Alwin Köhler&amp;#x27;s lab at the Max Perutz Labs (see the tardigrade item). Also Porrello (MCRI), Zimmermann (Göttingen), Heartseed and HELP Therapeutics (see the stem-cell heart item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA is a working molecule that is damaged constantly, and fixing one problem can create another.&lt;/p&gt;
 &lt;h4&gt;Brain: how language, seizures and thought are wired, and how big brains are built&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. Also: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open. New: squid neurons are born outside the brain in &amp;#x27;neural fountains&amp;#x27; and migrate in; how they join circuits, and whether octopuses do the same, is open.&lt;/p&gt;
@@ -52,6 +52,10 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Starship&amp;#x27;s upper stage was caught by its tower on Nov 14, while ULA&amp;#x27;s Vulcan failed the next day, and the Planetary Society warns that US launch is becoming dependent on one company. NASA is also betting on nuclear power for the Moon and Mars.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; SpaceX, ULA, Blue Origin, Rocket Lab (Neutron), Relativity Space, and NASA&amp;#x27;s SR-1 Freedom team (see the Starship and SR-1 items).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Rockets are unforgiving: one fuel-supply problem ends a mission, and rebuilding a launch industry takes years.&lt;/p&gt;
+&lt;h4&gt;Everyday physics still surprises: vibrating bubbles&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Shaking a surface a few thousand times per second keeps a bubble from popping for days, but the flow inside its film has never been measured directly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Weikang Lin and Zhengbao Yang&amp;#x27;s groups in Hong Kong (see the unpoppable bubbles item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The film is too thin to measure flow inside it with current methods.&lt;/p&gt;
 &lt;h3&gt;Math aside&lt;/h3&gt;
 &lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
@@ -59,6 +63,73 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>OpenAI claims an AI disproved the smooth 4D Poincaré conjecture: infinitely many 'exotic' 4-spheres</title>
+      <link>https://www.nature.com/articles/d41586-026-03994-0</link>
+      <guid isPermaLink="false">frontier-feed-openai-exotic-4-spheres-poincare</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Math / AI</category>
+      <dc:creator>Nature</dc:creator>
+      <description>Topology studies shapes up to stretching without tearing. In 1904 Henri Poincaré asked whether every finite 3D space in which any loop can be shrunk to a point must be a 3D sphere. Grigori Perelman proved that in the early 2000s. The question can be asked in any dimension (the generalized Poincaré conjecture), and there is a stricter 'smooth' version that asks whether such a space must be the sphere even when you are only allowed smooth stretching, with no kinks. A space that is a sphere topologically but not smoothly is called an exotic sphere. Dimension 4 was, Nature says, the last unresolved case and perhaps the most notorious open problem in topology.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Math / AI &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-03994-0"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-12-05&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Topology studies shapes up to stretching without tearing. In 1904 Henri Poincaré asked whether every finite 3D space in which any loop can be shrunk to a point must be a 3D sphere. Grigori Perelman proved that in the early 2000s. The question can be asked in any dimension (the generalized Poincaré conjecture), and there is a stricter &amp;#x27;smooth&amp;#x27; version that asks whether such a space must be the sphere even when you are only allowed smooth stretching, with no kinks. A space that is a sphere topologically but not smoothly is called an exotic sphere. Dimension 4 was, Nature says, the last unresolved case and perhaps the most notorious open problem in topology.&lt;/p&gt;
+&lt;p&gt;Nature reports that OpenAI announced on Dec. 4 that one of its AI models proved the smooth 4D conjecture false: it constructed infinitely many 4D spaces that are spheres topologically but cannot be smoothly mapped onto one another. The work was posted as six manuscripts with at least two independent constructions. One builds an infinite family of spaces with established techniques, proves each can be mapped (continuously) onto the standard 4-sphere, and then uses Khovanov homology, an invariant invented in the 1990s by Mikhail Khovanov (now at Johns Hopkins), to show each is smoothly different from it. Stanford&amp;#x27;s Ciprian Manolescu says he is excited because the proof has new ideas and builds partly on his own work. Nature counts it, alongside the Riemann Hypothesis and Navier-Stokes, among the biggest problems AI is reported to have solved this year.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is a company announcement and a developing story: the manuscripts have not been independently verified. Paul Wedrich (University of Hamburg) told Nature that mathematicians had &amp;#x27;just started to look at the details&amp;#x27; and that one construction appeared to have been checked by translating it into the proof language Lean. I could not open the preprint itself; everything here comes from Nature&amp;#x27;s report.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Verifying the proofs. If they hold, the next questions are how many exotic 4-spheres there are and how to tell them apart, and what dimension 4, the only dimension where this was unsettled, is hiding.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Topologists checking the manuscripts, including Paul Wedrich (Hamburg) and Ciprian Manolescu (Stanford); formal verification in Lean; OpenAI&amp;#x27;s math team.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Dimension 4 is uniquely strange: tools that work in dimensions 5 and up don&amp;#x27;t fit, and dimension 3 and below is too small for exotic behavior. Smooth invariants that can tell spaces apart are hard to compute, and a long, AI-generated proof needs human experts or full formalization before it is trusted.&lt;/p&gt;
+&lt;h3&gt;Context (general knowledge, not from the source): spheres by dimension&lt;/h3&gt;
+&lt;p&gt;The &amp;#x27;n-sphere&amp;#x27; is all points at distance 1 from the origin in (n+1)-dimensional space: x² + y² = 1 is the 1-sphere (a circle), x² + y² + z² = 1 is the 2-sphere (a ball&amp;#x27;s surface). John Milnor found exotic 7-spheres in 1956 (Nature cites his paper), showing smooth and topological can differ. The 4-sphere lives in 5D: x₁² + … + x₅² = 1.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03994-0"&gt;Nature - OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI (Dec 5, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Growing new heart muscle: stem-cell patches and injections show promise for heart failure</title>
+      <link>https://www.nature.com/articles/d41586-026-03930-2</link>
+      <guid isPermaLink="false">frontier-feed-stem-cell-heart-patches-2026</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Biology / Medicine</category>
+      <dc:creator>Nature</dc:creator>
+      <description>In a heart attack, blood flow to part of the heart is blocked and heart muscle cells (cardiomyocytes) die. They don't regenerate; scar tissue replaces them, and many survivors develop heart failure, where the heart can't pump blood well enough. The idea now being tested is to replace lost muscle with cells grown from stem cells: ordinary human cells are reprogrammed into stem cells, which can become any tissue, then turned into heart cells.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Medicine &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-03930-2"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-12-04&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;In a heart attack, blood flow to part of the heart is blocked and heart muscle cells (cardiomyocytes) die. They don&amp;#x27;t regenerate; scar tissue replaces them, and many survivors develop heart failure, where the heart can&amp;#x27;t pump blood well enough. The idea now being tested is to replace lost muscle with cells grown from stem cells: ordinary human cells are reprogrammed into stem cells, which can become any tissue, then turned into heart cells.&lt;/p&gt;
+&lt;p&gt;Nature reports several approaches: Enzo Porrello&amp;#x27;s team (Murdoch Children&amp;#x27;s Research Institute, Melbourne) built patches mixing cardiomyocytes, fibroblasts, blood-vessel cells and smooth muscle cells in a gel; mice and pigs given the patch had stronger hearts, and the vascular cells formed blood vessels (presented Nov. 9, not peer-reviewed). Wolfram-Hubertus Zimmermann&amp;#x27;s group (Göttingen) reported in May a trial in 20 people with advanced heart failure: of 12 who completed it, eight had improved heart function after a year. Heartseed (Tokyo) injected clusters of cardiomyocytes into 10 people; nine improved and no side effects were reported. HELP Therapeutics (Nanjing) is infusing cells by catheter. And Japan approved the first stem-cell patch for heart failure, from Cuorips (Osaka), earlier this year.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; These are small, early trials (10 to 20 people) and animal studies; the Melbourne results are not peer-reviewed. In the Nanjing trial, higher doses caused fast or irregular heartbeats, and the highest dose was dropped.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Making transplanted heart cells truly join the heart: wiring into its blood supply and beating in electrical sync, safely, at a dose big enough to help, and proving benefit in large trials.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Enzo Porrello (MCRI), Wolfram-Hubertus Zimmermann (University Medical Center Göttingen), Keiichi Fukuda (Heartseed), Eugene Wang (HELP Therapeutics), and Cuorips.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; New cells can trigger dangerous arrhythmias if they fire out of rhythm with the host heart, as the high-dose side effects show. Porrello says it is still unclear whether blood vessels extend from the patch into the heart. Trials are small, and heart function varies a lot between patients.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03930-2"&gt;Nature - &amp;#x27;Exciting times&amp;#x27;: stem-cell treatments for heart failure show promise (Dec 4, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Shake it and it won't pop: vibration keeps a bubble alive for 72 hours</title>
+      <link>https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover</link>
+      <guid isPermaLink="false">frontier-feed-vibrating-unpoppable-bubbles-pnas</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / Soft matter</category>
+      <dc:creator>Science</dc:creator>
+      <description>A bubble sitting on a surface usually pops within seconds: gravity drains liquid down its sides, the top thins, and it ruptures. Science reports that engineers Weikang Lin (City University of Hong Kong), Zhengbao Yang (Hong Kong University of Science and Technology) and colleagues found, by accident, that shaking the surface beneath a millimeter-scale bubble makes it nearly unpoppable. They were studying energy harvesting from raindrops and tried shaking out bubbles; the bubbles got sturdier instead.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Soft matter &amp;middot; &lt;a href="https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover"&gt;Science&lt;/a&gt; &amp;middot; published 2026-12-04&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A bubble sitting on a surface usually pops within seconds: gravity drains liquid down its sides, the top thins, and it ruptures. Science reports that engineers Weikang Lin (City University of Hong Kong), Zhengbao Yang (Hong Kong University of Science and Technology) and colleagues found, by accident, that shaking the surface beneath a millimeter-scale bubble makes it nearly unpoppable. They were studying energy harvesting from raindrops and tried shaking out bubbles; the bubbles got sturdier instead.&lt;/p&gt;
+&lt;p&gt;Their explanation, published in PNAS: when the surface vibrates up and down a few thousand times per second with enough amplitude, the liquid&amp;#x27;s own inertia pushes it toward the top of the bubble, cancelling gravity&amp;#x27;s draining. Using a piezoelectric buzzer like the ones in smoke detectors, they kept a glycerol bubble intact on a 4-centimeter copper disk for 72 hours before switching it off. It worked over a range of frequencies and in water, silicone oil and cornstarch solution, and the bubbles survived being poked with a needle. Science compares it to the old trick of an upside-down pendulum that stays upright when its pivot vibrates fast.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Northwestern physicist Michelle Driscoll suggests the needle resistance may be partly because these bubbles are thick compared with soap bubbles.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Measuring exactly how the liquid flows inside the vibrating bubble&amp;#x27;s film, and turning the effect into uses such as protective domes that keep a sample in a controlled atmosphere.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Weikang Lin and Zhengbao Yang&amp;#x27;s groups in Hong Kong (Yang says students are already working on applications); outside experts commenting include Michelle Driscoll (Northwestern) and James Bird (Boston University).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The film is extremely thin, so measuring flow inside it is very hard, Lin says. The team needed more than 2 years just to work out and confirm why it happens.&lt;/p&gt;
+&lt;h3&gt;Maker tie-in (context, not from the source)&lt;/h3&gt;
+&lt;p&gt;A piezo buzzer is easy to drive from a Raspberry Pi Pico 2 with PWM at a few kHz. The source used &amp;#x27;a few thousand times per second&amp;#x27; with enough amplitude; a small buzzer may not reach that amplitude, so treat any home attempt as an experiment, not a recipe. Why inertia matters: at frequency f and amplitude A, the peak acceleration is (2πf)²·A. At f = 3000 Hz and A = 1 micrometer that is about 355 m/s², roughly 36 g, which is why tiny vibrations can beat gravity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover"&gt;Science - A good shake makes bubbles unpoppable, engineers discover (Dec 4, 2026)&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -438,67 +509,6 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; No one has flown a nuclear electric propulsion system in deep space before, so everything from the reactor integration to the spacecraft design is a first, and the mission is still a design with a 2028 target date, not a built machine.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"&gt;NASA - Teams Lock in Mission Architecture for NASA&amp;#x27;s SR-1 Freedom&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>The elegant DNA repair system that makes gene editing work</title>
-      <link>https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/</link>
-      <guid isPermaLink="false">frontier-feed-dna-repair-gene-editing</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Biology &amp; medicine</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>Quanta's explainer: DNA is a 'working document', so cells fix damage constantly (one researcher estimates up to 100,000 damage events per cell per day). Single-base damage is handled by base excision repair; bulky damage by nucleotide excision repair; and the worst injury, a double-strand break, by two main pathways: simple, error-prone end joining, or accurate homologous recombination, which is only available during cell division when a sister chromatid can serve as a template. CRISPR-Cas cuts DNA and then relies on these same repair pathways to edit genes, while base editing changes single letters without a double-strand break.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;amp; medicine &amp;middot; &lt;a href="https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-23&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Quanta&amp;#x27;s explainer: DNA is a &amp;#x27;working document&amp;#x27;, so cells fix damage constantly (one researcher estimates up to 100,000 damage events per cell per day). Single-base damage is handled by base excision repair; bulky damage by nucleotide excision repair; and the worst injury, a double-strand break, by two main pathways: simple, error-prone end joining, or accurate homologous recombination, which is only available during cell division when a sister chromatid can serve as a template. CRISPR-Cas cuts DNA and then relies on these same repair pathways to edit genes, while base editing changes single letters without a double-strand break.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Make gene editing precise and safe. The article notes that base editing was used in 2025 to treat a baby with a rare genetic disease using a personalized editing cocktail, but a 2026 study reported that base editing is not precise enough to be used safely in human embryos.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), whose team showed in 1994 that breaking DNA made gene insertion far more efficient; Penny Jeggo (Sussex) and Björn Schumacher (Cologne), who study repair.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Editing tools depend on repair machinery that sometimes loses letters or introduces mutations, and because DNA must stay chemically accessible to be used, it is always exposed to damage. As the article puts it, as with surgery, &amp;#x27;there will always be some risk involved&amp;#x27;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"&gt;Quanta Magazine - The Incredible, Elegant DNA Repair System Makes Gene Editing Work&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Computer scientists prove exactly when a network can be 'perfectly resilient'</title>
-      <link>https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/</link>
-      <guid isPermaLink="false">frontier-feed-network-perfect-resilience</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0800</pubDate>
-      <category>AI &amp; computing</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>When a link in a computer network fails, each router has to decide where to send packets using only local information. 'Perfect resilience' means the network survives any pattern of link failures short of fully cutting two points apart. Stefan Schmid and Matthias Bentert (TU Berlin) proved there are exactly four minimal 'forbidden' graph structures (graph minors) that block perfect resilience. Networks without them can always be given routing rules that work, based on the maze trick of taking a right turn at every intersection, and the proof yields a fast algorithm to find those rules. The result was presented at the Symposium on Theory of Computing in June 2026.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-20&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;When a link in a computer network fails, each router has to decide where to send packets using only local information. &amp;#x27;Perfect resilience&amp;#x27; means the network survives any pattern of link failures short of fully cutting two points apart. Stefan Schmid and Matthias Bentert (TU Berlin) proved there are exactly four minimal &amp;#x27;forbidden&amp;#x27; graph structures (graph minors) that block perfect resilience. Networks without them can always be given routing rules that work, based on the maze trick of taking a right turn at every intersection, and the proof yields a fast algorithm to find those rules. The result was presented at the Symposium on Theory of Computing in June 2026.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Real networks are often dense, and the result shows dense networks are the most likely to contain a forbidden structure, which means adding more links can make perfect resilience impossible under these rules. What if packets could carry a short memory of the last few nodes they visited?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Schmid and Bentert, who plan to study that &amp;#x27;short memory&amp;#x27; variant; the original 2012 problem was posed by Michael Schapira, Brighten Godfrey and colleagues.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Routers have to act in a fraction of a millisecond, so they cannot compute global shortest paths; and real networks also care about speed and congestion, which these rules ignore.&lt;/p&gt;
-&lt;h3&gt;Math aside&lt;/h3&gt;
-&lt;p&gt;This is graph theory in action: nodes, edges, and &amp;#x27;minors&amp;#x27; (delete a node, delete an edge, or merge two connected nodes). The Robertson-Seymour theorem guarantees a finite list of forbidden minors exists but does not say how long the list is; here the answer turned out to be four.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"&gt;Quanta Magazine - Network Researchers Nail Down Theory of &amp;#x27;Perfect Resilience&amp;#x27;&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>All-solid-state lithium-sulfur battery design is projected above 500 Wh/kg</title>
-      <link>https://www.nature.com/articles/s41563-026-02813-1</link>
-      <guid isPermaLink="false">frontier-feed-solid-state-lithium-sulfur</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Materials &amp; energy</category>
-      <dc:creator>Nature Materials</dc:creator>
-      <description>A Nature Materials paper reports high-loading all-solid-state lithium-sulfur cathodes with near 15 mAh/cm2 capacity and over 90% sulfur utilization at 15-25 MPa stack pressure. Two interface fixes did the work: partial lithiation where sulfur meets the sulfide electrolyte, and removing an oxidation layer that blocked electrons at the sulfur-carbon interface. Cells kept 82.1% of capacity after 500 fast (1C) cycles. The 500 Wh/kg figure is a projection for pouch cells, not a built pouch cell.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; energy &amp;middot; &lt;a href="https://www.nature.com/articles/s41563-026-02813-1"&gt;Nature Materials&lt;/a&gt; &amp;middot; published 2026-11-20&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;A Nature Materials paper reports high-loading all-solid-state lithium-sulfur cathodes with near 15 mAh/cm2 capacity and over 90% sulfur utilization at 15-25 MPa stack pressure. Two interface fixes did the work: partial lithiation where sulfur meets the sulfide electrolyte, and removing an oxidation layer that blocked electrons at the sulfur-carbon interface. Cells kept 82.1% of capacity after 500 fast (1C) cycles. The 500 Wh/kg figure is a projection for pouch cells, not a built pouch cell.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Build solid-state batteries with much higher energy density. The authors argue the key bottleneck is not the winding path ions take through thick cathodes but how ions and electrons cross the interfaces inside them.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; A team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda; the group posted its design-space analysis tool publicly on GitHub (slaclab).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; An oxidation layer on sulfur impedes electrons and the sulfur-sulfide interface limits ion transport (the paper&amp;#x27;s two fixes), and the cells still need a stack pressure of 15-25 MPa (10 MPa with a lithium-metal anode), which is tough to engineer in real products.&lt;/p&gt;
-&lt;h3&gt;Maker aside&lt;/h3&gt;
-&lt;p&gt;Wh/kg is energy per mass: 500 Wh/kg means a 1 kg pack stores 500 watt-hours, enough to run a 5-watt device for 100 hours. Compare that with the cells you use on your Pico projects.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41563-026-02813-1"&gt;Nature Materials - High-loading all-solid-state lithium-sulfur batteries enabled by tailored sulfur-sulfide and sulfur-carbon interfaces&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
