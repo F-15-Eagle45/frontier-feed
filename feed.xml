@@ -5,18 +5,18 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:15:30 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:21:36 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 5, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 6, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-05&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-06&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
@@ -37,16 +37,16 @@
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (Delft) for Majoranas; the optical-lattice group described by phys.org; many others (see the Majorana item). Also Médard, Rapp, Tang and Duffy (see the SOGRAND decoding item). Also Pan Jian-Wei&amp;#x27;s USTC team (see the superconducting logical gates item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Qubits are fragile, and protecting them while still controlling them is the core tension of the field.&lt;/p&gt;
 &lt;h4&gt;Biology: editing the genome, repairing the heart, and the origin of life&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month. New: tardigrade cells survive drying by being densely packed and keeping most ribosomes in hibernation, but whether they truly turn glass-like is unproven. New: stem-cell heart patches and injections helped in small trials, but whether new cells wire into the heart&amp;#x27;s blood supply and beat in sync without arrhythmias is open.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items). Also Alwin Köhler&amp;#x27;s lab at the Max Perutz Labs (see the tardigrade item). Also Porrello (MCRI), Zimmermann (Göttingen), Heartseed and HELP Therapeutics (see the stem-cell heart item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Gene editing leans on the cell&amp;#x27;s own DNA-repair systems, and a 2026 study reported base editing is not precise enough to use safely in human embryos. Egg cells lose chromosome &amp;#x27;glue&amp;#x27; with age. And how chemistry first became biology is still argued over (RNA first, membranes first, or metabolism first), according to Quanta&amp;#x27;s origins-of-life series this month. New: tardigrade cells survive drying by being densely packed and keeping most ribosomes in hibernation, but whether they truly turn glass-like is unproven. New: stem-cell heart patches and injections helped in small trials, but whether new cells wire into the heart&amp;#x27;s blood supply and beat in sync without arrhythmias is open. New: the snow fly genome hints at fish-like antifreeze proteins and mammal-like heat-making genes that keep it active below freezing; the functions are still unproven hypotheses.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Maria Jasin (Memorial Sloan Kettering), Melina Schuh&amp;#x27;s lab (Max Planck, Göttingen), and the origins-of-life researchers profiled by Quanta (see the DNA repair and chromosome glue items). Also Alwin Köhler&amp;#x27;s lab at the Max Perutz Labs (see the tardigrade item). Also Porrello (MCRI), Zimmermann (Göttingen), Heartseed and HELP Therapeutics (see the stem-cell heart item). Also Gallio (Northwestern), Stensmyr (Lund) and Tuthill (UW) for snow flies (see the snow fly item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA is a working molecule that is damaged constantly, and fixing one problem can create another.&lt;/p&gt;
 &lt;h4&gt;Brain: how language, seizures and thought are wired, and how big brains are built&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. Also: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open. New: squid neurons are born outside the brain in &amp;#x27;neural fountains&amp;#x27; and migrate in; how they join circuits, and whether octopuses do the same, is open.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items). Also Grove and colleagues (see the flavour-nutrient learning item). Also Albertin (MBL/Harvard) and Goff (Johns Hopkins) (see the squid neural fountains item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Direct human recordings are only now settling long-standing questions such as what Wernicke&amp;#x27;s area does during speech, and the first chemogenetic gene therapy for epilepsy was tried in just three patients. Also: a dopamine pathway from the VTA to the left-leaning basolateral amygdala links gut nutrients to flavor preferences in mice, but how the brain bridges the minutes-long delay is open. New: squid neurons are born outside the brain in &amp;#x27;neural fountains&amp;#x27; and migrate in; how they join circuits, and whether octopuses do the same, is open. New: Yale showed people learn an fMRI brain-computer interface in under an hour if it uses their brain&amp;#x27;s natural &amp;#x27;neural manifold&amp;#x27;, but not if it demands off-manifold patterns; making this work outside a scanner is open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edward Chang&amp;#x27;s lab at UCSF, Minmin Luo&amp;#x27;s team in China, and phase 1 trial teams approved in the US and China (see the Wernicke and epilepsy items). Also Grove and colleagues (see the flavour-nutrient learning item). Also Albertin (MBL/Harvard) and Goff (Johns Hopkins) (see the squid neural fountains item). Also Yale&amp;#x27;s Wu Tsai Institute (see the brain-computer interface item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Studying the living human brain requires rare patients, and anything injected into the brain has to be proven safe over years.&lt;/p&gt;
 &lt;h4&gt;Energy and materials: efficiency is up, durability and scale are the gap&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030. Also: nanopillars beside a plate cut heat flow tenfold near absolute zero, a tool for quantum detectors that only works where heat behaves as waves. New: bismuth sulfide absorbs strongly but loses charges about 75% more slowly thanks to a &amp;#x27;pseudo-direct&amp;#x27; band structure, a mechanism not yet in a working cell.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems. Also Ilari Maasilta&amp;#x27;s group at Jyväskylä (see the phononic pillars item). Also Laura Herz and Marina Filip at Oxford (see the bismuth sulfide item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Perovskite solar tandem cells hit a certified 34.71% stabilized output (in a paper in Nature), and a solid-state lithium-sulfur cell design is projected above 500 Wh/kg, but both results are lab demonstrations. Fusion companies are aiming for first net-energy and 100-million-degree milestones in 2027 to 2030. Also: nanopillars beside a plate cut heat flow tenfold near absolute zero, a tool for quantum detectors that only works where heat behaves as waves. New: bismuth sulfide absorbs strongly but loses charges about 75% more slowly thanks to a &amp;#x27;pseudo-direct&amp;#x27; band structure, a mechanism not yet in a working cell. New: an EPFL theory predicts the heating power needed for a tokamak&amp;#x27;s L-to-H confinement jump: about 43 MW for ITER (73 MW planned) but 26 MW for SPARC, just above its planned 25 MW.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xi&amp;#x27;an Jiaotong University and EPFL on perovskites, a team including Yi Cui, William Chueh, Stacey Bent and Jagjit Nanda on batteries, and fusion companies such as Pacific Fusion, TAE, Helical Fusion and Commonwealth Fusion Systems. Also Ilari Maasilta&amp;#x27;s group at Jyväskylä (see the phononic pillars item). Also Laura Herz and Marina Filip at Oxford (see the bismuth sulfide item). Also EPFL&amp;#x27;s Swiss Plasma Center, ITER and Commonwealth Fusion Systems (see the fusion threshold item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Lab records are measured over hours or hundreds of cycles; real products must last for years and be manufacturable at scale.&lt;/p&gt;
 &lt;h4&gt;Space and rockets: reliability, power and who can launch&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Starship&amp;#x27;s upper stage was caught by its tower on Nov 14, while ULA&amp;#x27;s Vulcan failed the next day, and the Planetary Society warns that US launch is becoming dependent on one company. NASA is also betting on nuclear power for the Moon and Mars.&lt;/p&gt;
@@ -63,6 +63,31 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A 44-year-old fusion puzzle: a new theory predicts when a tokamak plasma 'locks in' its heat</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261202080914.htm</link>
+      <guid isPermaLink="false">frontier-feed-epfl-lh-transition-threshold</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Energy / Plasma physics</category>
+      <dc:creator>ScienceDaily (EPFL)</dc:creator>
+      <description>A tokamak is a doughnut-shaped machine that holds plasma (gas so hot its electrons are stripped off) with magnetic fields, so that hydrogen nuclei can fuse and release energy. The enemy is turbulence: swirling eddies carry heat out of the plasma faster than you can put it in.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Energy / Plasma physics &amp;middot; &lt;a href="https://www.sciencedaily.com/releases/2026/12/261202080914.htm"&gt;ScienceDaily (EPFL)&lt;/a&gt; &amp;middot; published 2026-12-05&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A tokamak is a doughnut-shaped machine that holds plasma (gas so hot its electrons are stripped off) with magnetic fields, so that hydrogen nuclei can fuse and release energy. The enemy is turbulence: swirling eddies carry heat out of the plasma faster than you can put it in.&lt;/p&gt;
+&lt;p&gt;In 1982 researchers found that if you push the heating power past a critical threshold, turbulence near the plasma&amp;#x27;s outer edge suddenly collapses and the plasma holds heat far better. This jump from &amp;#x27;low confinement&amp;#x27; (L-mode) to &amp;#x27;high confinement&amp;#x27; (H-mode) is essential for future reactors such as ITER. But nobody could reliably predict the threshold power, which depends on the plasma&amp;#x27;s density and on which way the magnetic field points.&lt;/p&gt;
+&lt;p&gt;EPFL&amp;#x27;s Swiss Plasma Center, in a study led by doctoral assistant Brenno De Lucca and published in Physical Review Letters, used computer simulations to find the mechanism and then built a mathematical model tested against data from existing tokamaks. The surprising part: the turbulence helps cause its own defeat. It drives flows that move at different speeds at different distances across the plasma edge, and this &amp;#x27;shear&amp;#x27; tears the eddies apart. The model also explains why one magnetic-field direction makes H-mode easier (magnetic orientation, flows and particle collisions combine) and why raising density can either raise or lower the threshold, so there is an optimal density where the least power is needed.&lt;/p&gt;
+&lt;p&gt;Applied to ITER, the model predicts a minimum of 43 megawatts to reach H-mode, comfortably under ITER&amp;#x27;s planned 73 MW. For SPARC, Commonwealth Fusion Systems&amp;#x27; compact high-field tokamak, it predicts at least 26 MW, slightly more than SPARC&amp;#x27;s planned 25 MW of heating, leaving little margin (according to EPFL&amp;#x27;s release).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Summary based on EPFL&amp;#x27;s press release as reprinted by ScienceDaily; the threshold numbers for ITER and SPARC are model predictions, not measurements.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Predicting from first principles how much heating a reactor needs to enter and stay in H-mode, and whether new compact machines like SPARC have enough power margin.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; EPFL&amp;#x27;s Swiss Plasma Center (De Lucca, Ricci and colleagues), the ITER Organization, Commonwealth Fusion Systems, and tokamak groups worldwide whose data test such models.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Edge turbulence is a chaotic, many-scale process tangled up with flows, magnetic geometry and collisions; simulating it fully is extremely expensive, and future machines run at fields and sizes beyond any existing tokamak, so predictions must be extrapolated.&lt;/p&gt;
+&lt;h3&gt;Math tie-in (general context)&lt;/h3&gt;
+&lt;p&gt;&amp;#x27;Shear&amp;#x27; means velocity changes with position: if flow speed v depends on radius r, the shear is the derivative dv/dr. A large dv/dr stretches an eddy until it breaks apart, the same calculus idea as a slope on a graph.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.sciencedaily.com/releases/2026/12/261202080914.htm"&gt;ScienceDaily (EPFL) - Nuclear fusion breakthrough could help unlock the power of the Sun on Earth&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -86,6 +111,30 @@
 &lt;p&gt;The &amp;#x27;n-sphere&amp;#x27; is all points at distance 1 from the origin in (n+1)-dimensional space: x² + y² = 1 is the 1-sphere (a circle), x² + y² + z² = 1 is the 2-sphere (a ball&amp;#x27;s surface). John Milnor found exotic 7-spheres in 1956 (Nature cites his paper), showing smooth and topological can differ. The 4-sphere lives in 5D: x₁² + … + x₅² = 1.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03994-0"&gt;Nature - OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI (Dec 5, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>'They should be dead': the snow fly genome borrows antifreeze tricks from fish and hibernating mammals</title>
+      <link>https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/</link>
+      <guid isPermaLink="false">frontier-feed-snow-fly-genome-quanta</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Biology / Evolution</category>
+      <dc:creator>Quanta Magazine</dc:creator>
+      <description>Freezing kills mainly through ice: once a first crystal 'nucleus' forms, sharp crystals grow and rip cell membranes. Most insects survive winter by going dormant, using tricks such as packing their blood with glycerol to lower its freezing point (emerald ash borer larvae), drying out by about 70% (the Antarctic midge), or turning their remaining water into glass instead of crystals (Alaskan red flat bark beetle larvae, surviving down to minus 100 °C), Quanta reports.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Evolution &amp;middot; &lt;a href="https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-04&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Freezing kills mainly through ice: once a first crystal &amp;#x27;nucleus&amp;#x27; forms, sharp crystals grow and rip cell membranes. Most insects survive winter by going dormant, using tricks such as packing their blood with glycerol to lower its freezing point (emerald ash borer larvae), drying out by about 70% (the Antarctic midge), or turning their remaining water into glass instead of crystals (Alaskan red flat bark beetle larvae, surviving down to minus 100 °C), Quanta reports.&lt;/p&gt;
+&lt;p&gt;Snow flies do something different: they stay active and run around on snow below freezing, and given a choice they prefer subzero temperatures. They are not especially ice-tolerant (they freeze around minus 8 °C) and will even self-amputate a frozen leg to stop ice spreading.&lt;/p&gt;
+&lt;p&gt;A team co-led by Marco Gallio (Northwestern) and Marcus Stensmyr (Lund), with John Tuthill (University of Washington) and Erez Lieberman Aiden (Rice), sequenced the snow fly genome. Some highly expressed genes matched nothing in databases, but AlphaFold structure predictions showed proteins resembling the antifreeze glycoproteins of Antarctic fish. The genome also has genes linked to the heat-making brown fat of hibernating mammals, which hints the flies&amp;#x27; cells might make bursts of heat, something no other insect in its phylum is known to do. A stress receptor that responds to reactive oxygen species is almost 35 times less sensitive than in fruit flies, mice and humans. Fruit flies engineered to carry the snow fly antifreeze genes survived subzero temperatures better.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The researchers stress these mechanisms are hypotheses from a preliminary genome study. Outside experts quoted by Quanta (Katie Marshall, Brent Sinclair) say the antifreeze function and heat-producing mitochondria still need direct biochemical proof.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Proving which genes actually let snow flies keep moving below freezing: are the AlphaFold-predicted proteins real antifreezes, and can fly cells really generate heat?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gallio (Northwestern), Stensmyr (Lund), Tuthill (UW) and collaborators; cold physiologists such as Katie Marshall (UBC) and Brent Sinclair (Cornell).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Snow flies are hard to collect and rear in labs, structure predictions show shape not function, and confirming antifreeze activity or mitochondrial heating needs direct measurements such as hemolymph freezing points and biochemistry, not just survival tests.&lt;/p&gt;
+&lt;h3&gt;Microscope tie-in (general context)&lt;/h3&gt;
+&lt;p&gt;Ice-crystal growth is something you can watch: freezing a thin film of sugar or salt water on a cold slide and comparing crystal sizes is a classic way to see how dissolved molecules interfere with ice.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"&gt;Quanta Magazine - &amp;#x27;They Should Be Dead&amp;#x27;: How Snow Insects Survive Freezing Temps&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -175,6 +224,30 @@
 &lt;p&gt;This study is a counting-and-timing experiment, the same kind you can do at home: tag, wait, count where things went. With your microscope, you could time and count cell division in onion root tips (stained), estimating what fraction of cells are dividing in each area.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way"&gt;Science - Cephalopods grow big brains in a totally unexpected way (Dec 3, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Mind-controlled video game in under an hour: brain-computer interfaces work best along the brain's natural 'manifold'</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128193140.htm</link>
+      <guid isPermaLink="false">frontier-feed-yale-fmri-bci-neural-manifold</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / Computing</category>
+      <dc:creator>ScienceDaily (Yale University)</dc:creator>
+      <description>A brain-computer interface (BCI) turns brain activity into commands. Earlier systems based on real-time fMRI (an MRI scan that tracks activity across brain regions) often needed up to 10 long training sessions, and roughly a third of people never learned to use them, according to Yale.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Computing &amp;middot; &lt;a href="https://www.sciencedaily.com/releases/2026/11/261128193140.htm"&gt;ScienceDaily (Yale University)&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;A brain-computer interface (BCI) turns brain activity into commands. Earlier systems based on real-time fMRI (an MRI scan that tracks activity across brain regions) often needed up to 10 long training sessions, and roughly a third of people never learned to use them, according to Yale.&lt;/p&gt;
+&lt;p&gt;Yale researchers (first author Erica Busch; corresponding authors Smita Krishnaswamy and Nick Turk-Browne), publishing in Nature Neuroscience, first had volunteers steer a game character with a joystick while scanning a brain network for spatial navigation. An algorithm called T-PHATE found the low-dimensional shape of each person&amp;#x27;s activity, a &amp;#x27;neural manifold&amp;#x27;: think of all the patterns the brain actually uses as a curved surface inside a huge space of possible patterns.&lt;/p&gt;
+&lt;p&gt;They then built three decoders that turned a fresh scan every two seconds into a movement direction: one using the brain&amp;#x27;s most familiar patterns, one using less-used patterns still on the manifold, and one demanding patterns off the manifold. With the on-manifold decoders, people learned to steer by thought in under an hour; with the off-manifold one, they could not learn in the same time. Brains also reorganized as people learned, and in some conditions the amount of reorganization predicted performance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Based on Yale&amp;#x27;s release via ScienceDaily. fMRI needs a large scanner, so this is a lab demonstration, not a consumer device.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Building BCIs that people can learn quickly and reliably outside a scanner, and understanding why the brain can only learn some activity patterns fast.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Yale&amp;#x27;s Wu Tsai Institute (Busch, Krishnaswamy, Turk-Browne) and BCI groups working with EEG, implanted electrodes and neurofeedback for therapy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; fMRI is slow (a reading every couple of seconds) and expensive, portable methods like EEG are much noisier, and each person&amp;#x27;s manifold is different and shifts with learning, so decoders must adapt in real time.&lt;/p&gt;
+&lt;h3&gt;Math tie-in (general context)&lt;/h3&gt;
+&lt;p&gt;A manifold is a shape that looks flat up close, like Earth&amp;#x27;s surface looks flat to you. Finding a low-dimensional manifold inside high-dimensional data is the same spirit as principal component analysis: most of the variation lives along a few directions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.sciencedaily.com/releases/2026/11/261128193140.htm"&gt;ScienceDaily (Yale University) - Yale scientists develop brain-computer interface that lets you play video games with your mind&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -451,64 +524,6 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The glue has to switch off at exactly the right moment so chromatids can separate (the team added a &amp;#x27;molecular scissor&amp;#x27; for this), and the mouse results still need to be shown to work safely in human eggs.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03874-7"&gt;Nature - Chromosome &amp;#x27;glue&amp;#x27; could boost fertility by stabilizing ageing eggs&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>QuTech demonstrates a qubit built from Majorana quasiparticles</title>
-      <link>https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/</link>
-      <guid isPermaLink="false">frontier-feed-majorana-qubit-qutech</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 -0800</pubDate>
-      <category>AI &amp; computing</category>
-      <dc:creator>QuTech</dc:creator>
-      <description>Twenty-five years after the first proposals and fifteen years of experiments, QuTech researchers report coherent control of a qubit based on Majorana quasiparticles, published in Nature. They built two minimal Kitaev chains, each with just two quantum dots and two Majorana modes; the four modes together form one qubit. Switching on a brief interaction between the chains made the probability of the starting state rise and fall in regular 'coherent oscillations', which shows deliberate control.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/"&gt;QuTech&lt;/a&gt; &amp;middot; published 2026-11-25&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Twenty-five years after the first proposals and fifteen years of experiments, QuTech researchers report coherent control of a qubit based on Majorana quasiparticles, published in Nature. They built two minimal Kitaev chains, each with just two quantum dots and two Majorana modes; the four modes together form one qubit. Switching on a brief interaction between the chains made the probability of the starting state rise and fall in regular &amp;#x27;coherent oscillations&amp;#x27;, which shows deliberate control.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Make a Majorana qubit that actually protects quantum information. These two-site chains are called &amp;#x27;poor man&amp;#x27;s Majoranas&amp;#x27; because they offer only limited protection against disturbances, and the oscillations decay within tens of nanoseconds.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; QuTech (first authors Francesco Zatelli, Bart Roovers and Nick van Loo and colleagues), which now wants to test whether longer chains protect information better.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Quantum states are fragile, and the useful protection of Majoranas depends on building longer, cleaner chains of quantum dots, which is still an open engineering step.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/"&gt;QuTech - QuTech demonstrates a qubit based on Majorana quasiparticles&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - Related: New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Novel experiments expand the hunt for 'ultralight' dark matter</title>
-      <link>https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/</link>
-      <guid isPermaLink="false">frontier-feed-ultralight-dark-matter</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Physics &amp; space</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>After years of null results for the old favorite, heavy WIMP particles, physicists are searching for far lighter candidates that would behave like huge waves. The favorite is the axion, a hypothetical particle that would also solve the 'strong CP problem' about the neutron. New approaches include haloscopes (metal cavities in strong magnetic fields) tuned to different axion masses, a 300-meter laser 'light shining through a wall' experiment (ALPS II at DESY), a nuclear clock using thorium-229 in Vienna, atom interferometers (a 100-meter one is being built at Fermilab and another awaits approval at CERN), a tiny levitating magnet at Leiden, and even Earth's magnetic field read through 10 years of magnetometer data.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-11-25&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;After years of null results for the old favorite, heavy WIMP particles, physicists are searching for far lighter candidates that would behave like huge waves. The favorite is the axion, a hypothetical particle that would also solve the &amp;#x27;strong CP problem&amp;#x27; about the neutron. New approaches include haloscopes (metal cavities in strong magnetic fields) tuned to different axion masses, a 300-meter laser &amp;#x27;light shining through a wall&amp;#x27; experiment (ALPS II at DESY), a nuclear clock using thorium-229 in Vienna, atom interferometers (a 100-meter one is being built at Fermilab and another awaits approval at CERN), a tiny levitating magnet at Leiden, and even Earth&amp;#x27;s magnetic field read through 10 years of magnetometer data.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Find any sign of dark matter. More than 90% of the universe&amp;#x27;s matter-energy is unknown, and the particle might be one thing or dozens or hundreds of axion-like particles. The Japanese team found 65 signals matching what ultralight dark matter might produce, but they need global data to rule out local effects.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Reina Maruyama (Yale), Axel Lindner (DESY), Thorsten Schumm (TU Wien), Oliver Buchmueller (Imperial College London), Dorian Amaral (who works on the Leiden experiment), Atsushi Taruya (Kyoto) and the ADMX team at the University of Washington.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each axion mass needs a different detector size (lighter axions need a beer-keg-sized cavity), and axions are expected to have masses about a trillionth to a billionth of an electron&amp;#x27;s mass, so only a tiny fraction of possibilities has been explored.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"&gt;Quanta Magazine - Novel Experiments Expand the Hunt for &amp;#x27;Ultralight&amp;#x27; Dark Matter&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>NASA locks in the design for SR-1 Freedom, its first nuclear electric spacecraft</title>
-      <link>https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/</link>
-      <guid isPermaLink="false">frontier-feed-nasa-sr1-freedom</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Physics &amp; space</category>
-      <dc:creator>NASA</dc:creator>
-      <description>NASA finished a major design review for Space Reactor-1 (SR-1) Freedom at Glenn Research Center. Targeted for late 2028, it will demonstrate nuclear electric propulsion in deep space for the first time and carry a capsule called SkyFall with three Ingenuity-class helicopters to Mars to study geology and climate history and search for subsurface ice.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"&gt;NASA&lt;/a&gt; &amp;middot; published 2026-11-24&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;NASA finished a major design review for Space Reactor-1 (SR-1) Freedom at Glenn Research Center. Targeted for late 2028, it will demonstrate nuclear electric propulsion in deep space for the first time and carry a capsule called SkyFall with three Ingenuity-class helicopters to Mars to study geology and climate history and search for subsurface ice.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Future missions need far more power than current systems provide, especially where sunlight is limited or absent. SR-1 is meant to show that fission power can enable long missions and support surface power on the Moon.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; NASA, the Department of Energy and industry partners; program director Steve Sinacore.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; No one has flown a nuclear electric propulsion system in deep space before, so everything from the reactor integration to the spacecraft design is a first, and the mission is still a design with a 2028 target date, not a built machine.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"&gt;NASA - Teams Lock in Mission Architecture for NASA&amp;#x27;s SR-1 Freedom&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
