@@ -5,18 +5,18 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:21:36 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:24:08 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 6, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 7, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-06&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-07&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
@@ -56,6 +56,14 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Shaking a surface a few thousand times per second keeps a bubble from popping for days, but the flow inside its film has never been measured directly.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Weikang Lin and Zhengbao Yang&amp;#x27;s groups in Hong Kong (see the unpoppable bubbles item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The film is too thin to measure flow inside it with current methods.&lt;/p&gt;
+&lt;h4&gt;Brain: how does it build meaning from words?&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Hippocampal neurons weight earlier words in a way that correlates with an LLM&amp;#x27;s attention weights, but nobody knows the circuit that composes meaning (&amp;#x27;shoe box&amp;#x27; vs &amp;#x27;wood box&amp;#x27;) or how to decode it reliably for communication prostheses.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hayden and colleagues at Baylor and Rice, plus BCI labs such as Yale&amp;#x27;s fMRI-BCI group (see the hippocampus and BCI items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Human single-neuron recordings are rare and come only from patients, and similarity to a model is not a mechanism.&lt;/p&gt;
+&lt;h4&gt;Materials: why do liquids become glass, and can electrolyzers last?&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The glass transition is still unexplained: fragile liquids seem to slow through more distant, packing-dependent rearrangements than strong ones. Separately, a dual-mode ceramic electrode switches between CO2-to-CO and steam splitting, but only in a small lab cell.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kumar and Saito (Institute for Molecular Science); KAIST&amp;#x27;s Kang Taek Lee and Utah&amp;#x27;s Chuancheng Duan (see the glass and ceramic catalyst items).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Glass relaxation times exceed what simulations reach; electrolysis cells degrade when scaled up and fed real exhaust.&lt;/p&gt;
 &lt;h3&gt;Math aside&lt;/h3&gt;
 &lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
@@ -63,6 +71,54 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>One ceramic electrode, two jobs: turning CO2 into CO, or splitting steam into hydrogen</title>
+      <link>https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html</link>
+      <guid isPermaLink="false">frontier-feed-kaist-dual-function-ceramic-catalyst</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Materials / Energy</category>
+      <dc:creator>Phys.org (KAIST)</dc:creator>
+      <description>Electrolysis uses electricity to drive chemical reactions. Two reactions matter for clean energy: turning carbon dioxide (CO2) into carbon monoxide (CO), a building block for chemicals, and splitting water into hydrogen fuel. Usually each gets its own specially designed catalyst, and both have problems: CO2 electrodes get clogged by carbon buildup or change structure, while water-splitting electrodes suffer from slow reaction kinetics.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials / Energy &amp;middot; &lt;a href="https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"&gt;Phys.org (KAIST)&lt;/a&gt; &amp;middot; published 2026-12-05&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Electrolysis uses electricity to drive chemical reactions. Two reactions matter for clean energy: turning carbon dioxide (CO2) into carbon monoxide (CO), a building block for chemicals, and splitting water into hydrogen fuel. Usually each gets its own specially designed catalyst, and both have problems: CO2 electrodes get clogged by carbon buildup or change structure, while water-splitting electrodes suffer from slow reaction kinetics.&lt;/p&gt;
+&lt;p&gt;A team led by Kang Taek Lee at KAIST, with Chuancheng Duan&amp;#x27;s group at the University of Utah, made a &amp;#x27;high-entropy ceramic&amp;#x27;: an iron- and molybdenum-based oxide with manganese, chromium, cobalt and copper mixed in. Treating it with hydrogen makes nanoscale metal particles pop out and stay anchored on its surface. They used it as an electrode in a protonic ceramic electrochemical cell, where a ceramic membrane lets protons (H+) pass through.&lt;/p&gt;
+&lt;p&gt;At 600 °C, CO2 conversion ran with roughly half the polarization resistance (resistance to the electrode reaction) of a conventional electrode. For steam splitting at 1.3 V it reached 1.28 A/cm², 1.78 times the conventional electrode. The cell stayed stable for 200 hours of CO2 conversion and 350 hours of water splitting, and through 25 switches between modes over 50 hours. The work is in Applied Catalysis B: Environment and Energy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Based on KAIST&amp;#x27;s press release on phys.org; results are for a small single lab cell with clean gases.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Making high-temperature electrolysis cells that last for years at industrial scale, run on messy real exhaust gases, and are cheap enough to compete with fossil-fuel hydrogen and chemicals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kang Taek Lee&amp;#x27;s group at KAIST and Chuancheng Duan&amp;#x27;s group at the University of Utah (next: larger electrodes and multi-cell stacks, tests with real industrial exhaust), plus many solid-oxide and protonic ceramic cell labs and companies.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Performance in a tiny cell often drops when scaled to stacks; real exhaust contains impurities that can poison catalysts; and running at 600 °C means materials must survive heat cycling and slow chemical degradation.&lt;/p&gt;
+&lt;h3&gt;Units check (general context, not from the source)&lt;/h3&gt;
+&lt;p&gt;Current density is current divided by area: 1.28 A/cm² on a 10 cm² electrode is 12.8 A. Since each H2 molecule needs 2 electrons, Faraday&amp;#x27;s constant (about 96,485 coulombs per mole of electrons) lets you estimate how many moles of hydrogen per second that current could make, a nice dimensional-analysis exercise.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"&gt;Phys.org (KAIST) - Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Why do liquids turn to glass? Simulations show 'fragile' liquids depend on more distant neighbors</title>
+      <link>https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html</link>
+      <guid isPermaLink="false">frontier-feed-glass-transition-cage-escape-ims</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / Soft matter</category>
+      <dc:creator>Phys.org (National Institutes of Natural Sciences)</dc:creator>
+      <description>When a liquid is cooled fast enough to avoid crystallizing, it becomes supercooled and its motion slows dramatically until it freezes into a glass. How fast it slows varies: in 'strong' liquids, relaxation time rises steadily as temperature falls; in 'fragile' liquids it shoots up far more steeply. Whether both slow down by the same microscopic mechanism is an open question, partly because real strong and fragile materials also differ in chemistry.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Soft matter &amp;middot; &lt;a href="https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html"&gt;Phys.org (National Institutes of Natural Sciences)&lt;/a&gt; &amp;middot; published 2026-12-05&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;When a liquid is cooled fast enough to avoid crystallizing, it becomes supercooled and its motion slows dramatically until it freezes into a glass. How fast it slows varies: in &amp;#x27;strong&amp;#x27; liquids, relaxation time rises steadily as temperature falls; in &amp;#x27;fragile&amp;#x27; liquids it shoots up far more steeply. Whether both slow down by the same microscopic mechanism is an open question, partly because real strong and fragile materials also differ in chemistry.&lt;/p&gt;
+&lt;p&gt;At the particle level, each particle sits in a &amp;#x27;cage&amp;#x27; of neighbors and occasionally jumps out. Near the glass transition, the jump rate itself fluctuates as the surroundings slowly change (&amp;#x27;dynamic disorder&amp;#x27;). Shubham Kumar and Shinji Saito at Japan&amp;#x27;s Institute for Molecular Science simulated 10,000 particles of two sizes that only softly repel each other. Raising the density from 0.65 to 0.82 (simulation units) makes this same model about 17 times more fragile, so they could compare strong and fragile behavior without changing the chemistry.&lt;/p&gt;
+&lt;p&gt;In the strong regime, neighbors moved noticeably only out to the second shell during a jump, and distance changes among nearby neighbors (roughly the 6th to 20th nearest) explained how long particles stayed caged. In the fragile regime, motion reached the fourth shell; at the lowest temperature even distances out to the 55th neighbor were not enough, and adding each small particle&amp;#x27;s local free volume (packing space) was needed. A static measure of structural order (the point-to-set length) stayed shorter than the range of rate-controlling neighbors. Published in The Journal of Chemical Physics.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Based on the institute&amp;#x27;s press release on phys.org; the result is for one simple model liquid, and the authors note the density and fragility changes are entangled.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The glass transition itself: why viscosity rises by many orders of magnitude over a small temperature range without any obvious change in structure, and whether a growing length scale explains it.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kumar and Saito at the Institute for Molecular Science (proposing extensions to confined liquids, ionic liquids, glassy solid electrolytes and biomolecules), plus glass and soft-matter theorists and simulators worldwide.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The slowest relaxation times are far beyond what simulations can reach, glass structure looks almost the same as liquid structure, and different liquids appear to slow down through different structural routes.&lt;/p&gt;
+&lt;h3&gt;Math tie-in (general context, not from the source)&lt;/h3&gt;
+&lt;p&gt;Cage survival fits a &amp;#x27;stretched exponential&amp;#x27; exp(-(t/τ)^β). With β = 1 it is ordinary exponential decay (a constant-rate Poisson process); the study reports β falling to about 0.5 in the fragile regime versus about 0.7 in the strong one, meaning a broad mix of fast and very slow escapes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html"&gt;Phys.org (National Institutes of Natural Sciences) - Simulations reveal what governs particle motion as a liquid approaches the glass transition&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -224,6 +280,30 @@
 &lt;p&gt;This study is a counting-and-timing experiment, the same kind you can do at home: tag, wait, count where things went. With your microscope, you could time and count cell division in onion root tips (stained), estimating what fraction of cells are dividing in each area.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way"&gt;Science - Cephalopods grow big brains in a totally unexpected way (Dec 3, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Your hippocampus may 'pay attention' to words a bit like a language model does</title>
+      <link>https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html</link>
+      <guid isPermaLink="false">frontier-feed-hippocampus-llm-attention-language</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / AI</category>
+      <dc:creator>Medical Xpress</dc:creator>
+      <description>Words change meaning with context: 'bank' means something different after 'river', 'food' or 'blood'. Large language models (LLMs) handle this with a mechanism called self-attention: for every word, the model computes how much weight each earlier word should get, and blends their meanings into a vector (a long list of numbers) that represents the word in context.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / AI &amp;middot; &lt;a href="https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html"&gt;Medical Xpress&lt;/a&gt; &amp;middot; published 2026-12-02&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Words change meaning with context: &amp;#x27;bank&amp;#x27; means something different after &amp;#x27;river&amp;#x27;, &amp;#x27;food&amp;#x27; or &amp;#x27;blood&amp;#x27;. Large language models (LLMs) handle this with a mechanism called self-attention: for every word, the model computes how much weight each earlier word should get, and blends their meanings into a vector (a long list of numbers) that represents the word in context.&lt;/p&gt;
+&lt;p&gt;Researchers at Baylor College of Medicine, Rice University and other institutions tested whether neurons do something similar. Ten people with severe epilepsy already had electrodes implanted for seizure monitoring; while they listened to about 45 minutes of &amp;#x27;The Moth Radio Hour&amp;#x27; podcast, the team recorded single neurons in the hippocampus, a region known for memory and learning (using data from times when no seizure was happening).&lt;/p&gt;
+&lt;p&gt;They fed the same podcast through an LLM and compared. Hippocampal neurons carried information about a word&amp;#x27;s meaning and its position inside a clause, with two kinds of position coding: one tracking position in the sequence and one showing repeating patterns across positions. A neuron&amp;#x27;s response to a word also mixed in differently weighted contributions from earlier words, and those weights correlated with the attention weights the LLM gave the same words. The paper (Katlowitz et al.) is in Nature Human Behaviour.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Based on Medical Xpress&amp;#x27;s feature article; a correlation with an LLM&amp;#x27;s attention weights is not proof that the brain runs a transformer. Only 10 patients, all with epilepsy, and only the hippocampus was recorded.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How the brain composes meaning: why a &amp;#x27;wood box&amp;#x27; is made of wood but a &amp;#x27;shoe box&amp;#x27; is not made of shoes, and how to decode meaning from neural activity well enough to build communication prostheses.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Benjamin Hayden&amp;#x27;s group and colleagues at Baylor College of Medicine and Rice University (next working with patients at Texas Children&amp;#x27;s Hospital, including autistic patients who cannot communicate), plus many brain-computer-interface and language neuroscience labs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Recording single neurons in humans is only possible in rare clinical situations, so datasets are tiny; language involves many brain regions at once; and showing that brain and model are similar does not reveal the actual circuit mechanism.&lt;/p&gt;
+&lt;h3&gt;Math tie-in (general context, not from the source)&lt;/h3&gt;
+&lt;p&gt;In a transformer, attention weights come from a softmax: each score s_i becomes e^{s_i} / Σ e^{s_j}, so the weights are positive and add up to 1. The word&amp;#x27;s new vector is the weighted average of the earlier words&amp;#x27; vectors, a direct use of weighted averages you see in contest math.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html"&gt;Medical Xpress - The listening human brain exhibits AI-like language processing patterns, study finds&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -461,69 +541,6 @@
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41583-026-01116-3"&gt;Nature Reviews Neuroscience - Food preferences (research highlight)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-026-11229-5"&gt;Nature - Grove et al., The neural basis of flavour–nutrient learning&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>AI has helped crack the No. 1 problem in math. What now?</title>
-      <link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link>
-      <guid isPermaLink="false">frontier-feed-ai-math-verification-gap</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
-      <category>AI &amp; computing</category>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <description>MIT Technology Review reports that Levent Alpöge, a mathematician at the AI company Anthropic, used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. Cambridge mathematician Timothy Gowers called it 'an amazing moment in the history of mathematics' but said he feels 'a little numb' after a summer of surprises.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;AI &amp;amp; computing &amp;middot; &lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review&lt;/a&gt; &amp;middot; published 2026-11-30&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;MIT Technology Review reports that Levent Alpöge, a mathematician at the AI company Anthropic, used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. Cambridge mathematician Timothy Gowers called it &amp;#x27;an amazing moment in the history of mathematics&amp;#x27; but said he feels &amp;#x27;a little numb&amp;#x27; after a summer of surprises.&lt;/p&gt;
-&lt;p&gt;The article&amp;#x27;s main point is what comes next: top labs say they will move on to medicine, with Anthropic&amp;#x27;s CEO predicting cancer and Alzheimer&amp;#x27;s will be &amp;#x27;relics of the past&amp;#x27; in under a decade, while skeptics argue that math is a special case.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is MIT Technology Review&amp;#x27;s reporting. I did not find or check the proof itself, so treat the headline claim as reported, not independently verified.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Can the speed of AI progress in math, coding and games (where answers can be checked automatically) carry over to biology and medicine, where checking an answer means running real experiments and clinical trials?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; AI labs buying biotech startups and building wet labs (Anthropic has its own lab; OpenAI bought Orchestra Bio in October), DeepMind spinout Isomorphic, and skeptics such as Yann LeCun and Novartis CEO Vas Narasimhan, who says we understand only about 5% of what goes on in the human body and expects AI to shorten drug development from about 12 years to maybe 8, not erase it.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A math proof can be verified by a computer quickly. A drug has to be tested in human bodies over years, and there is far less training data in biology to let a model jump straight to the answer. AlphaFold, the article notes, is an everyday tool but has not by itself cured any disease.&lt;/p&gt;
-&lt;h3&gt;Math aside&lt;/h3&gt;
-&lt;p&gt;Why this matters for contest math: a proof is exactly the kind of answer that can be checked step by step. That property, &amp;#x27;cheap verification&amp;#x27;, is what makes a field easy for AI to learn, and it is the same reason checking your own work with a CHECK routine pays off.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>First direct measurement of the shortest high-energy X-ray pulses: 170 attoseconds</title>
-      <link>https://phys.org/news/2026-11-team-shortest-high-energy-ray.html</link>
-      <guid isPermaLink="false">frontier-feed-slac-attosecond-xray</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Physics &amp; space</category>
-      <dc:creator>phys.org (SLAC)</dc:creator>
-      <description>SLAC scientists built a 'stopwatch' for hard X-ray pulses from a free-electron laser. Mirrors split each pulse in two, delay one copy by a tiny precisely controlled amount, and recombine them in a zirconium sample; counting the photons the sample emits when it absorbs two X-ray photons in quick succession reveals how long the pulse lasts: about 170 attoseconds (billionths of a billionth of a second). Published in Nature; a collaboration with Japan's SACLA XFEL.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics &amp;amp; space &amp;middot; &lt;a href="https://phys.org/news/2026-11-team-shortest-high-energy-ray.html"&gt;phys.org (SLAC)&lt;/a&gt; &amp;middot; published 2026-11-30&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;SLAC scientists built a &amp;#x27;stopwatch&amp;#x27; for hard X-ray pulses from a free-electron laser. Mirrors split each pulse in two, delay one copy by a tiny precisely controlled amount, and recombine them in a zirconium sample; counting the photons the sample emits when it absorbs two X-ray photons in quick succession reveals how long the pulse lasts: about 170 attoseconds (billionths of a billionth of a second). Published in Nature; a collaboration with Japan&amp;#x27;s SACLA XFEL.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Track electrons moving inside matter at their natural speed. With a pump pulse and a probe pulse, the same instrument gives a stopwatch for electron motion, which could eventually help with faster low-power electronics, fusion, solar cells, superconductors and &amp;#x27;petahertz&amp;#x27; light-based electronics.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Diling Zhu, Yanwen Sun, Agostino Marinelli (SLAC) and Matthias Kling (Stanford PULSE Institute), who hope every XFEL in the world adopts the design.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The processes involved happen on timescales of attoseconds, and the physics of free-electron lasers is a complex interplay of effects on very different time and length scales. The team says the measurement now lets them make pulses sharper, since you can only optimize what you can measure.&lt;/p&gt;
-&lt;h3&gt;Math aside&lt;/h3&gt;
-&lt;p&gt;Scale check: light travels about 51 nanometres in 170 attoseconds (3x10^8 m/s times 1.7x10^-16 s). That is a couple of hundred atoms wide, so these pulses are short enough to follow electrons as they move.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-11-team-shortest-high-energy-ray.html"&gt;phys.org (SLAC) - Team reports first direct measurement of shortest-ever high-energy X-ray pulses&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Engineered chromosome 'glue' stabilizes ageing eggs in mice</title>
-      <link>https://www.nature.com/articles/d41586-026-03874-7</link>
-      <guid isPermaLink="false">frontier-feed-talhesin-chromosome-glue</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 -0800</pubDate>
-      <category>Biology &amp; medicine</category>
-      <dc:creator>Nature</dc:creator>
-      <description>Chromosomes in egg cells are held together by cohesin, a protein structure that declines with age. When cohesin weakens, chromosomes can separate early and eggs end up with too many or too few chromosomes (aneuploidy), a cause of infertility, failed IVF and early pregnancy loss, particularly in women over 35. Melina Schuh's team (Max Planck Institute, Göttingen) built an artificial system called TALhesin from engineered proteins that attach to chromosome regions where cohesin usually sits and then bind to each other. In 17-month-old mice, the share of eggs with no premature-separation errors rose from 46.7% to 74.1%, similar to young mice. Published in Science (394, 982-989).</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology &amp;amp; medicine &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-03874-7"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-11-26&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Chromosomes in egg cells are held together by cohesin, a protein structure that declines with age. When cohesin weakens, chromosomes can separate early and eggs end up with too many or too few chromosomes (aneuploidy), a cause of infertility, failed IVF and early pregnancy loss, particularly in women over 35. Melina Schuh&amp;#x27;s team (Max Planck Institute, Göttingen) built an artificial system called TALhesin from engineered proteins that attach to chromosome regions where cohesin usually sits and then bind to each other. In 17-month-old mice, the share of eggs with no premature-separation errors rose from 46.7% to 74.1%, similar to young mice. Published in Science (394, 982-989).&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Restore the cohesion that eggs lose with age, so that fertility treatments for older women work better. In human eggs, the team so far showed that the engineered proteins accumulate in the right chromosome regions and that chromosomes with more of them had smaller distances between chromatids, not that fertility outcomes improve.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Melina Schuh&amp;#x27;s lab at the Max Planck Institute for Multidisciplinary Sciences. Bettina Mihalas (UNSW Sydney) says many groups try to understand cohesin loss but this is the first approach to replace its function with an engineered system.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The glue has to switch off at exactly the right moment so chromatids can separate (the team added a &amp;#x27;molecular scissor&amp;#x27; for this), and the mouse results still need to be shown to work safely in human eggs.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03874-7"&gt;Nature - Chromosome &amp;#x27;glue&amp;#x27; could boost fertility by stabilizing ageing eggs&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
