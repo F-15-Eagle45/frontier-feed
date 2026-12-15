@@ -5,18 +5,18 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:20:17 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:15:41 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 14, 2026)</title>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 15, 2026)</title>
       <link>https://www.quantamagazine.org/archive/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Quanta Magazine</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-14&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/archive/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-15&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
@@ -72,6 +72,18 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Robotic floats suggest winter waters near Antarctica could become undersaturated in aragonite, the shell mineral, by about 2030. How pteropods and the food web they support will respond is unknown. New: models link the &amp;#x27;Perm Anomaly&amp;#x27; deep under Russia and sinking ocean plates to the plume behind the Siberian Traps and the Great Dying; outside experts call it plausible but unproven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ken Johnson (MBARI), Joellen Russell (Arizona), Benjamin McNeil (UNSW), Silke Lischka (GEOMAR) (see the Southern Ocean item). Also Jie Zhang and Qian Yuan at Texas A&amp;amp;M (see the Great Dying item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Animals can partly compensate if well fed, so chemistry alone doesn&amp;#x27;t predict the outcome, and U.S. funding for the floats and Antarctic research icebreaker is ending.&lt;/p&gt;
+&lt;h4&gt;Space hardware and deep-space operations&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Voyager 1 resumed sending engineering data on Dec. 8 after a Nov. 14 outage, fixed by resetting its flight data computer and correcting misconfigured &amp;#x27;state vectors&amp;#x27;, but the cause of the misconfiguration is unknown and science data stays off until it is understood.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; NASA/JPL Voyager team (see the Voyager 1 item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each command-and-reply round trip takes two days at one light-day, with 1970s hardware.&lt;/p&gt;
+&lt;h4&gt;Microbes, immunity and the brain&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: two gut-microbe molecules that rise with age (TMAO and the bile acid GDCA) reshaped brain gene activity in mice, but whether they help cause human brain aging or Alzheimer&amp;#x27;s/Parkinson&amp;#x27;s is open. New: bacteria fight phages with Schlafen proteins that cut tRNA, the same chemistry humans use, yet most of the 5,930 such bacterial systems are untested.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ami Bhatt lab at Stanford Medicine (see the gut-brain item); Kirill Medvedev (UCF) and the Nemudryi Lab (UF) (see the bacterial Schlafen item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Mouse results may not carry over to people, and each microbial defense system must be built and tested one by one.&lt;/p&gt;
+&lt;h4&gt;Reprogrammable photonics&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: EPFL used light alone to write, erase and rewrite a &amp;#x27;photonic molecule&amp;#x27; in a lithium niobate ring resonator, but the setting fades on an hour scale.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Cristina Benea-Chelmus lab, EPFL (see the photonic molecule item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Easy light-writing also means easy relaxation; cooling may stabilize it at extra cost.&lt;/p&gt;
 &lt;h3&gt;Math aside&lt;/h3&gt;
 &lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
@@ -79,6 +91,71 @@
 &lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review - AI has helped crack the No. 1 problem in math. What now?&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/nature/articles?type=research-highlight&amp;amp;year=2026"&gt;Nature - Research Highlights 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-11-quantum-network-entangles-qubits-atoms.html"&gt;phys.org - New quantum network entangles 123 qubits that store information in atoms&amp;#x27; positions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Is your gut aging your brain? Two microbe-made molecules rewire gene activity in mouse brains</title>
+      <link>https://med.stanford.edu/news/all-news/2026/12/is-your-gut-aging-your-brain--stanford-medicine-led-study-links-.html</link>
+      <guid isPermaLink="false">frontier-feed-gut-microbe-tmao-gdca-brain-aging</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / Microbiome</category>
+      <dc:creator>Stanford Medicine</dc:creator>
+      <description>Bacteria in your gut release a steady stream of molecules into your blood. A Stanford Medicine-led team (senior author Ami Bhatt, lead author Meenakshi Chakraborty; published Dec. 14 in Nature Microbiology) went hunting for ones that might link the aging gut to the aging brain.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Microbiome &amp;middot; &lt;a href="https://med.stanford.edu/news/all-news/2026/12/is-your-gut-aging-your-brain--stanford-medicine-led-study-links-.html"&gt;Stanford Medicine&lt;/a&gt; &amp;middot; published 2026-12-14&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Bacteria in your gut release a steady stream of molecules into your blood. A Stanford Medicine-led team (senior author Ami Bhatt, lead author Meenakshi Chakraborty; published Dec. 14 in Nature Microbiology) went hunting for ones that might link the aging gut to the aging brain.&lt;/p&gt;
+&lt;p&gt;Their funnel: from large human datasets they found 30 blood chemicals that rise with age and are made fully or partly by microbes. They tested each on lab-grown human brain blood-vessel cells, looking for effects on genes tied to Alzheimer&amp;#x27;s and Parkinson&amp;#x27;s, then put four of the most promising into mice and watched brain gene activity.&lt;/p&gt;
+&lt;p&gt;Two stood out. TMAO (trimethylamine N-oxide), made by gut microbes from a compound found largely in red meat and already a known heart-disease risk factor, threw off brain cells&amp;#x27; energy production and changed how they splice RNA (cutting and reassembling a gene&amp;#x27;s instructions before use). GDCA (glycodeoxycholate), a bile acid, made DNA packaging tighter: 98% of the genome regions that changed became less accessible, silencing many genes that help brain cells recover from stress or injury.&lt;/p&gt;
+&lt;p&gt;GDCA also made male (but not female) mice move less and lowered their body temperature. The team suspects this is because GDCA&amp;#x27;s hormone-like backbone appears to block the androgen receptor, the docking site for testosterone. Both molecules have been reported to be elevated in the blood of people with Alzheimer&amp;#x27;s or Parkinson&amp;#x27;s.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; These effects were shown in mice and in lab-grown cells. Finding these molecules elevated in patients does not prove they cause disease in people.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Do gut-microbe molecules actually help cause brain aging and neurodegeneration in humans, or are they just markers that rise alongside it? And are there protective gut molecules too?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ami Bhatt&amp;#x27;s lab at Stanford Medicine with Stanford&amp;#x27;s Wu Tsai Neurosciences Institute and Knight Initiative for Brain Resilience, plus Northwestern&amp;#x27;s Feinberg School of Medicine. Next they plan to look for protective molecules, test whether TMAO-producing bacteria are more common in people with Parkinson&amp;#x27;s, and dig into the sex differences.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Trillions of microbes make thousands of molecules that interact with diet, age and each other; mouse brains are not human brains; and proving cause in people needs long studies, since diseases like Alzheimer&amp;#x27;s develop over decades. As Bhatt says, we still don&amp;#x27;t understand why most people get these diseases.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://med.stanford.edu/news/all-news/2026/12/is-your-gut-aging-your-brain--stanford-medicine-led-study-links-.html"&gt;Stanford Medicine - Is your gut aging your brain? Stanford Medicine-led study links microbiome with brain health and neurodegeneration&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>An immune weapon older than animals: bacteria fight viruses with the same tRNA-cutting proteins humans use</title>
+      <link>https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html</link>
+      <guid isPermaLink="false">frontier-feed-bacterial-schlafen-trna-phage-defence</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Biology / Immunity</category>
+      <dc:creator>phys.org (University of Central Florida)</dc:creator>
+      <description>Humans have antiviral proteins called Schlafens that fight viruses by cutting transfer RNA (tRNA), the adapter molecules a cell needs to build proteins. A study in Nature Microbiology (Perez Taboada et al., with UCF's Kirill Medvedev and the Nemudryi Lab at the University of Florida) shows bacteria use the same trick against bacteriophages, the viruses that infect bacteria.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Immunity &amp;middot; &lt;a href="https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html"&gt;phys.org (University of Central Florida)&lt;/a&gt; &amp;middot; published 2026-12-14&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Humans have antiviral proteins called Schlafens that fight viruses by cutting transfer RNA (tRNA), the adapter molecules a cell needs to build proteins. A study in Nature Microbiology (Perez Taboada et al., with UCF&amp;#x27;s Kirill Medvedev and the Nemudryi Lab at the University of Florida) shows bacteria use the same trick against bacteriophages, the viruses that infect bacteria.&lt;/p&gt;
+&lt;p&gt;Searching reference genomes, the team found 5,930 unique Schlafen-like proteins across 34 bacterial and four archaeal phyla. Two clues pointed to immunity: nearly 70% sit next to genes already known to fight viruses, and most are fused to partner parts that could sense a threat. Using database searches plus AI-predicted structures, they sorted them into 55 architectures, each pairing the same tRNA-cutting enzyme with a different partner, most probably sensors.&lt;/p&gt;
+&lt;p&gt;They tested seven systems in E. coli; two protected against phages. One worked in an unusual way: instead of destroying the virus&amp;#x27;s DNA or killing the cell, it chopped up tRNA, which both the cell and the virus need. The cell goes quiet, and the virus still finishes its cycle but leaves with 80% fewer copies.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Most of these 5,930 bacterial Schlafen-like systems are untested: what do the ~55 different sensor partners detect, and how do phages evolve to dodge them? The answers matter for phage therapy, where a bacterium&amp;#x27;s defense systems decide whether a treatment phage survives.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kirill Medvedev (University of Central Florida) and the Nemudryi Lab (University of Florida), among the many labs mapping bacterial anti-phage immune systems.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Only two of seven tested systems protected E. coli in the lab, so many may need a different host, a different phage, or conditions that are hard to recreate; and each system has to be built and tested one at a time.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html"&gt;phys.org (University of Central Florida) - Ancient virus-fighting system reveals a surprising connection between bacteria and humans&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A chip that light can reprogram: EPFL writes, erases and rewrites a 'photonic molecule' with light alone</title>
+      <link>https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html</link>
+      <guid isPermaLink="false">frontier-feed-epfl-light-written-photonic-molecule-lithium-niobate</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Tech / Photonics</category>
+      <dc:creator>phys.org (EPFL)</dc:creator>
+      <description>Photonic chips steer light the way electronic chips steer electricity, but once made, many of their properties are fixed, and tuning them usually needs constant electrical or heat input. EPFL's Laboratory of Hybrid Photonics (led by Cristina Benea-Chelmus; first author Tianyi Zhang; published in Science Advances) found a way to program such a chip using light itself.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Tech / Photonics &amp;middot; &lt;a href="https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html"&gt;phys.org (EPFL)&lt;/a&gt; &amp;middot; published 2026-12-14&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Photonic chips steer light the way electronic chips steer electricity, but once made, many of their properties are fixed, and tuning them usually needs constant electrical or heat input. EPFL&amp;#x27;s Laboratory of Hybrid Photonics (led by Cristina Benea-Chelmus; first author Tianyi Zhang; published in Science Advances) found a way to program such a chip using light itself.&lt;/p&gt;
+&lt;p&gt;The trick uses photorefraction, where light changes a material&amp;#x27;s optical properties, normally seen as a nuisance. In a ring-shaped lithium niobate resonator (light circulates around a loop and only certain colors, the &amp;#x27;resonances&amp;#x27;, build up), the circulating light &amp;#x27;wrote&amp;#x27; a pattern into the crystal. That pattern linked different resonances so they behaved as one system, a &amp;#x27;photonic molecule&amp;#x27;, much as atoms join into a molecule with new properties.&lt;/p&gt;
+&lt;p&gt;The pattern could be written, erased and rewritten with light alone, and it lasts on the scale of an hour after the writing light is turned off. The team used it to tune the conversion of high-frequency millimeter-wave signals into optical signals, which could matter for future communications.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The programmed state fades within about an hour, so these light-written settings aren&amp;#x27;t yet stable enough for practical reconfigurable photonic chips or long-lived microwave-to-light converters.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Cristina Benea-Chelmus&amp;#x27;s HYLAB at EPFL; the researchers say future work could explore very low temperatures to make the settings last longer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The same light-driven charge movement that writes the pattern also lets it relax away, so making it easy to write but slow to erase is a built-in trade-off; cooling may help but adds bulk and cost.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html"&gt;phys.org (EPFL) - Reconfigurable photonic device uses light to reprogram its own optical state&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -244,6 +321,29 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Animals can partly compensate by spending extra energy on shells, so lab chemistry doesn&amp;#x27;t predict field outcomes on its own. And the measurements are at risk: Science reports NSF stopped operating its Antarctic research icebreaker, the RV Nathaniel B. Palmer, last year, and NSF support for the floats is ending, with little hope of renewal according to Johnson.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold"&gt;Science (AAAS) - Southern Ocean nears ominous shell-dissolving threshold (Dec 11, 2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Voyager 1 talks again: engineers revive data from one light-day away using a fix from 1981</title>
+      <link>https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/</link>
+      <guid isPermaLink="false">frontier-feed-voyager1-fds-state-vectors-data-restored</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Space / Engineering</category>
+      <dc:creator>NASA Science</dc:creator>
+      <description>NASA says Voyager 1 resumed sending engineering data (telemetry, the spacecraft's health reports) on Dec. 8. It had unexpectedly stopped sending data on Nov. 14, though it kept sending its plain 'carrier signal', the radio tone that normally carries data, so the team knew it was still alive.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Engineering &amp;middot; &lt;a href="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"&gt;NASA Science&lt;/a&gt; &amp;middot; published 2026-12-10&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;NASA says Voyager 1 resumed sending engineering data (telemetry, the spacecraft&amp;#x27;s health reports) on Dec. 8. It had unexpectedly stopped sending data on Nov. 14, though it kept sending its plain &amp;#x27;carrier signal&amp;#x27;, the radio tone that normally carries data, so the team knew it was still alive.&lt;/p&gt;
+&lt;p&gt;The fix: the team reset the flight data subsystem (FDS), the onboard computer that packages science and engineering data before transmission, and corrected its &amp;#x27;state vectors&amp;#x27;, a list of settings that had become misconfigured. Voyager 1 had stopped sending data twice before, in 1981 and 2023, for different reasons each time; this time records from 1981, describing how misconfigured state vectors once interrupted communications, helped point the way.&lt;/p&gt;
+&lt;p&gt;Every exchange is slow: Voyager 1 is now one light-day away (about 16.1 billion miles), so a command takes 24 hours to arrive and the reply another 24 hours. The spacecraft is being kept in a mode that returns no science data while engineers confirm it is healthy, and they plan to request a full readout of the FDS memory.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Nobody yet knows what caused Voyager 1&amp;#x27;s state vectors to become misconfigured, and the team must find out (and confirm the 49-year-old spacecraft is healthy) before turning science data back on.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; NASA&amp;#x27;s Voyager mission team at JPL (NASA/JPL-Caltech).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Every command-and-response loop takes two days, the hardware and software date from the 1970s, documentation is partly old paper records, and a wrong command could leave the craft unreachable; NASA says diagnosis may take weeks or longer.&lt;/p&gt;
+&lt;h3&gt;Math aside (general knowledge, not from the source)&lt;/h3&gt;
+&lt;p&gt;Check NASA&amp;#x27;s number: light travels about 186,000 miles per second, and a day has 86,400 seconds, so one light-day is about 186,000 x 86,400 = roughly 16.1 billion miles. That&amp;#x27;s why NASA can describe Voyager&amp;#x27;s distance as &amp;#x27;one light-day&amp;#x27;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"&gt;NASA Science - NASA&amp;#x27;s Voyager 1 Sending Data to Earth Again&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -455,99 +555,6 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Companies release limited data, AI loads are mixed with other computing, and the impact depends on each site&amp;#x27;s size, cooling method, climate and local water system, so one global number hides the places that are actually stressed.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04017-8"&gt;Nature - AI’s water use is colossal — scientists are now revealing just how big&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>ATLAS gets within reach of seeing the Higgs boson decay into two muons: 4.3 sigma evidence</title>
-      <link>https://phys.org/news/2026-12-atlas-case-mass.html</link>
-      <guid isPermaLink="false">frontier-feed-atlas-higgs-dimuon-4-3-sigma</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Physics / Particle physics</category>
-      <dc:creator>Phys.org (CERN release)</dc:creator>
-      <description>The Higgs field is what gives fundamental particles their mass, and the heavier a particle is, the more strongly it couples to the Higgs. Since the Higgs boson was found in 2012, the ATLAS and CMS experiments at CERN's Large Hadron Collider have confirmed its couplings to the heaviest 'third-generation' particles (top quark, bottom quark, tau lepton) to about 10% precision, CERN says. The open question is whether the same mechanism works the same way for the lighter generations, including the muon, the electron's heavier cousin.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Particle physics &amp;middot; &lt;a href="https://phys.org/news/2026-12-atlas-case-mass.html"&gt;Phys.org (CERN release)&lt;/a&gt; &amp;middot; published 2026-12-08&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;The Higgs field is what gives fundamental particles their mass, and the heavier a particle is, the more strongly it couples to the Higgs. Since the Higgs boson was found in 2012, the ATLAS and CMS experiments at CERN&amp;#x27;s Large Hadron Collider have confirmed its couplings to the heaviest &amp;#x27;third-generation&amp;#x27; particles (top quark, bottom quark, tau lepton) to about 10% precision, CERN says. The open question is whether the same mechanism works the same way for the lighter generations, including the muon, the electron&amp;#x27;s heavier cousin.&lt;/p&gt;
-&lt;p&gt;The test is a very rare decay: only about 1 in every 5,000 Higgs bosons is predicted to turn into a muon and an antimuon. Worse, ordinary proton collisions make muon pairs through other processes that are thousands of times more common, so the signal is a small bump on a huge background. ATLAS combined all of its LHC Run 2 data with all of Run 3 (including 2026 data, released just five months after the run ended) and reports evidence at 4.3 standard deviations (sigma), its strongest yet but still under the 5 sigma that physicists require to claim an &amp;#x27;observation&amp;#x27;.&lt;/p&gt;
-&lt;p&gt;The measured rate matches the Standard Model&amp;#x27;s prediction, so for now the muon gets its mass from the Higgs just as the theory says. CERN notes the High-Luminosity LHC is expected to deliver about 10 times more collisions, which should sharpen the measurement. The result is posted as an arXiv preprint (arXiv:2612.11444), so it has not yet been through journal peer review.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Is the Higgs mechanism the same for every generation of matter? The muon coupling is still short of a 5 sigma observation, and couplings to the lightest particles (electron, up and down quarks) are far out of reach. A deviation from the predicted rate would be a sign of new physics; none has been seen yet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; The ATLAS and CMS collaborations at CERN, and the teams preparing the High-Luminosity LHC upgrade.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The decay is extremely rare (about 1 in 5,000 Higgs bosons) and buried under muon pairs from processes thousands of times more common, so it takes enormous numbers of collisions and very precise muon measurements to see it.&lt;/p&gt;
-&lt;h3&gt;Math tie-in (general context, not from the source)&lt;/h3&gt;
-&lt;p&gt;&amp;#x27;Sigma&amp;#x27; measures how unlikely a bump would be if it were only a random fluctuation of the background. For a normal (bell-curve) distribution, a 5 sigma one-sided fluctuation happens by chance about 1 time in 3.5 million, while 4.3 sigma is roughly 1 in 100,000. Because statistical significance grows roughly like the square root of the amount of data, getting from 4.3 to 5 sigma takes about (5/4.3)^2, or roughly 1.35 times as much data at the same analysis quality.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-atlas-case-mass.html"&gt;Phys.org (CERN release) - ATLAS strengthens the case for the origin of mass&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>If Venus was ever habitable, it was early and brief: its spin and climate push each other into a runaway greenhouse</title>
-      <link>https://phys.org/news/2026-12-habitable-periods-venus-early-short.html</link>
-      <guid isPermaLink="false">frontier-feed-venus-spin-climate-habitable-window</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Space / Planetary science</category>
-      <dc:creator>Phys.org</dc:creator>
-      <description>Venus today has a crushing carbon dioxide atmosphere and a surface hot enough to melt lead, but some earlier models suggested it might have kept liquid water for up to 4 billion years if it spun slowly enough for thick, bright dayside clouds to reflect sunlight. A new study in Nature Astronomy (Andrea M. Salazar and colleagues), reported by Phys.org, argues those models missed a feedback loop: earlier studies held either the atmosphere or the rotation fixed, but on Venus the two are tightly linked.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Planetary science &amp;middot; &lt;a href="https://phys.org/news/2026-12-habitable-periods-venus-early-short.html"&gt;Phys.org&lt;/a&gt; &amp;middot; published 2026-12-08&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Venus today has a crushing carbon dioxide atmosphere and a surface hot enough to melt lead, but some earlier models suggested it might have kept liquid water for up to 4 billion years if it spun slowly enough for thick, bright dayside clouds to reflect sunlight. A new study in Nature Astronomy (Andrea M. Salazar and colleagues), reported by Phys.org, argues those models missed a feedback loop: earlier studies held either the atmosphere or the rotation fixed, but on Venus the two are tightly linked.&lt;/p&gt;
-&lt;p&gt;The link is the atmospheric thermal tide. Sunlight heats the dayside air, making a planet-scale bulge of atmosphere, and the Sun&amp;#x27;s gravity tugs on that bulge, which speeds up the rotation. At the same time the ordinary gravitational tide on the solid planet slows it down. The team ran 50,000 simulations covering 4.6 billion years, varying Venus&amp;#x27;s starting spin, tilt and how long its early steamy phase lasted. A mild, habitable atmosphere makes a strong thermal tide, which spins Venus up; faster spin weakens the reflective clouds, and the extra sunlight triggers a runaway greenhouse.&lt;/p&gt;
-&lt;p&gt;Among runs that had a habitable period and still ended at today&amp;#x27;s 243-day retrograde rotation, the average habitable spell lasted only about 130 million years, and the longest about 300 million years, ending roughly 4 billion years ago. No run that started with a rotation period under four days reached Venus&amp;#x27;s modern spin, so the authors suggest a giant impact (or stronger tidal braking) may have slowed young Venus. They add that any evidence of such an early ocean is probably buried under Venus&amp;#x27;s much younger surface, and that Venus-like planets around cooler K-type stars may have better odds of staying habitable.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The mission names in the gap section are general context, not from the Phys.org report.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Did Venus ever have oceans, and for how long? The models narrow it down, but there is no direct evidence either way, and the planet&amp;#x27;s spin history (including whether a giant impact flipped it) is unknown.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Salazar and co-authors (the Venus spin-climate model is public on GitHub), and the teams behind planned Venus missions such as NASA&amp;#x27;s VERITAS and DAVINCI and ESA&amp;#x27;s EnVision, plus astronomers who will study the atmospheres of Venus-like exoplanets.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Venus&amp;#x27;s surface has been resurfaced; even its oldest terrain, the highland tesserae, is thought to be at most about 1.5 billion years old, so rocks from a 4-billion-year-old ocean era are likely gone. Clouds and tides are also hard to simulate together over billions of years.&lt;/p&gt;
-&lt;h3&gt;Physics tie-in (general context, not from the source)&lt;/h3&gt;
-&lt;p&gt;Torque changes a spinning body&amp;#x27;s angular momentum: torque equals the rate of change of (moment of inertia times angular velocity). Here two torques fight, one from the Sun pulling on the air bulge and one from the Sun pulling on the rock bulge, and the planet&amp;#x27;s spin drifts toward whichever wins. A small change in climate shifts the air-bulge torque, which changes the spin, which changes the climate: a feedback loop, the same idea as a thermostat but with the sign that makes things run away instead of settling.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-habitable-periods-venus-early-short.html"&gt;Phys.org - Any habitable periods on Venus would have been early and short-lived, new models suggest&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>A cleaner way to fix single DNA letters: borrowing an RNA-editing enzyme to cut down 'bystander' edits</title>
-      <link>https://www.nature.com/articles/s41587-026-03367-y</link>
-      <guid isPermaLink="false">frontier-feed-mp-base-editing-adar-mismatch</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Biology / Gene editing</category>
-      <dc:creator>Nature Biotechnology</dc:creator>
-      <description>Base editors are CRISPR tools that change one DNA letter into another (for example A to G) without cutting both strands of the DNA. Their big weakness is 'bystander editing': when there is more than one copy of the target letter close together, the editor often changes the wrong ones too, which matters when you are trying to correct a single disease-causing mutation. A new paper in Nature Biotechnology (Wensheng Wei's group) attacks this by repurposing ADAR enzymes, which normally edit RNA, to edit DNA instead.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Gene editing &amp;middot; &lt;a href="https://www.nature.com/articles/s41587-026-03367-y"&gt;Nature Biotechnology&lt;/a&gt; &amp;middot; published 2026-12-08&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Base editors are CRISPR tools that change one DNA letter into another (for example A to G) without cutting both strands of the DNA. Their big weakness is &amp;#x27;bystander editing&amp;#x27;: when there is more than one copy of the target letter close together, the editor often changes the wrong ones too, which matters when you are trying to correct a single disease-causing mutation. A new paper in Nature Biotechnology (Wensheng Wei&amp;#x27;s group) attacks this by repurposing ADAR enzymes, which normally edit RNA, to edit DNA instead.&lt;/p&gt;
-&lt;p&gt;Their trick is to make a short DNA-RNA hybrid using Cas9 that only nicks one strand, then deliberately build a single mismatched base pair (an A paired with a C) at exactly the letter they want to change. The ADAR enzyme only acts on the adenine inside that engineered A-C mismatch, so it edits the target letter and mostly leaves neighboring letters alone. They call it a mismatch-programmed adenine base editor (MP-ABE).&lt;/p&gt;
-&lt;p&gt;After protein and RNA engineering, MP-ABE edited the right letter up to 32.9% of the time across 73 spots in human cells, and a modified version could also edit cytosine (up to about 3%). Genome-wide and transcriptome-wide checks found little off-target activity. In disease-relevant tests (mutations linked to Hurler syndrome and a TP53 splice site), it restored working gene expression and was up to 160 times more accurate at hitting the target versus bystanders than the standard TadA-based editor. These are cell experiments, not treatments in people yet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Results are in cultured human cells (mostly HEK293T); efficiencies, especially for the cytosine version (about 3%), are still modest and would need to work in the relevant tissues of a living body.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How do you correct exactly one DNA letter in a gene without touching its neighbors or other places in the genome? Bystander and off-target edits are the main safety barrier to using base editing as medicine; efficiency in the right cells of the body is the other.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Wensheng Wei&amp;#x27;s group at Peking University (the authors), alongside David Liu&amp;#x27;s lab at the Broad Institute and other base-editing groups who pioneered and keep refining these tools.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; DNA letters often repeat near each other, enzymes do not naturally see a single target letter, and delivering editors efficiently and safely into the correct tissue without unwanted edits elsewhere is genuinely hard.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41587-026-03367-y"&gt;Nature Biotechnology - Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Theta waves as the brain's 'air traffic control': slow rhythms organize what the frontal cortex pays attention to</title>
-      <link>https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207</link>
-      <guid isPermaLink="false">frontier-feed-mit-theta-waves-master-organizer</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Neuroscience</category>
-      <dc:creator>MIT News</dc:creator>
-      <description>Neurons fire in coordinated rhythms called brain waves, named by frequency: theta (4 to 10 hertz), beta (15 to 30 Hz) and gamma (40 to 90 Hz). Earl Miller's lab at MIT's Picower Institute has argued for years that beta waves control where and when gamma waves can carry information. A new open-access study in Cell Reports, led by postdoc Matthew Broschard, finds that the slower theta waves sit one level above that.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207"&gt;MIT News&lt;/a&gt; &amp;middot; published 2026-12-07&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Neurons fire in coordinated rhythms called brain waves, named by frequency: theta (4 to 10 hertz), beta (15 to 30 Hz) and gamma (40 to 90 Hz). Earl Miller&amp;#x27;s lab at MIT&amp;#x27;s Picower Institute has argued for years that beta waves control where and when gamma waves can carry information. A new open-access study in Cell Reports, led by postdoc Matthew Broschard, finds that the slower theta waves sit one level above that.&lt;/p&gt;
-&lt;p&gt;Animals did a task where they remembered patterns of dots and sorted them into one of two categories, while the team recorded hundreds of individual neurons in the frontal eye fields and two prefrontal regions. In the frontal eye fields, the timing (phase) of theta waves lined up with whichever information mattered at that moment: information about the animal&amp;#x27;s choice peaked on the falling phase of theta and was weakest on the rising phase, and the same was true for information about whether the answer was right.&lt;/p&gt;
-&lt;p&gt;Using a statistical method called Granger causality, they also saw theta influence change direction between regions depending on the moment, and even on whether the answer was correct: after a wrong answer, theta influence flowed forward from the frontal eye fields to the prefrontal regions; after a correct one it flowed backward. Finally, theta phase was coupled to beta amplitude, and beta phase to gamma amplitude, a nested hierarchy. Miller compares theta to a regional air traffic control zone tying together many local &amp;#x27;control towers&amp;#x27;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is correlational recording data in animals; Granger causality measures whether one signal helps predict another, which is not the same as proving cause.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Are brain rhythms actually causing the organization of thought, or are they a side effect of it? And how does the brain switch so fast between what it is attending to? Linking specific wave patterns to specific cognitive jobs, and showing cause rather than correlation, is still open.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Earl Miller&amp;#x27;s lab at MIT&amp;#x27;s Picower Institute (Broschard, Brincat, Loonis and colleagues), and other labs studying oscillations and cognition.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; You can record which neurons fire and when, but you cannot easily switch a single wave on or off without disturbing everything else, so proving that a rhythm causes a mental operation is hard. The rhythms also shift fast and differ across brain regions and tasks.&lt;/p&gt;
-&lt;h3&gt;Maker tie-in (general context, not from the source)&lt;/h3&gt;
-&lt;p&gt;&amp;#x27;Phase-amplitude coupling&amp;#x27; is easy to picture with a microcontroller: imagine a slow sine wave (theta) and a fast one (beta) whose loudness rises and falls in step with the slow wave&amp;#x27;s position in its cycle. You could simulate it on a Raspberry Pi Pico by generating sin(2*pi*6*t) and multiplying a sin(2*pi*20*t) signal by (1 + 0.8*sin(2*pi*6*t)), then plotting both. Analysis methods look for exactly that pattern in real recordings.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207"&gt;MIT News - Timely, far-reaching theta waves help organize cognition, study shows&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
