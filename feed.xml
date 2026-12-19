@@ -5,21 +5,37 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:16:05 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:18:47 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 18, 2026)</title>
-      <link>https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 -0800</pubDate>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 19, 2026)</title>
+      <link>https://phys.org/news/2026-12-muons-scientists-sluggish.html</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
-      <dc:creator>Quanta Magazine</dc:creator>
+      <dc:creator>Phys.org (Nagoya University)</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-18&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-muons-scientists-sluggish.html"&gt;Phys.org (Nagoya University)&lt;/a&gt; &amp;middot; published 2026-12-19&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Particle physics: taming muons for g-2 and future colliders&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: J-PARC&amp;#x27;s aerogel-cooled muon accelerator jumped 3x in energy and 200x in intensity, but reaching 200 MeV (&amp;gt;90% light speed) by ~2030 to make an independent muon g-2 measurement is still a 600x climb.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kazuhito Suzuki, Toru Iijima, and collaborators at Nagoya University, KEK, JAEA, University of Tokyo, and RIKEN (see the J-PARC muon accelerator item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Muons decay in ~2.2 microseconds at rest, so slowing them into a clean beam loses most of them before relativistic time dilation can kick in.&lt;/p&gt;
+&lt;h4&gt;Planetary science: confirming a real piece of the Moon&amp;#x27;s mantle&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Japan&amp;#x27;s SLIM lander spotted &amp;#x27;Dalmatian&amp;#x27;, a 30-cm olivine-rich rock near Shioli crater that may be lunar mantle, but remote spectroscopy isn&amp;#x27;t definitive proof.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Makiko Ohtake (Okayama University), JAXA&amp;#x27;s SLIM team, Eleanor Jennings (Birkbeck), and Clive Neal (Notre Dame) (see the SLIM lunar mantle item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Mantle rock lies beneath a thick crust and only reaches the surface via rare impacts; confirming origin requires returning physical samples to Earth labs.&lt;/p&gt;
+&lt;h4&gt;Bio-computing: turning 3D living neural circuits into learning systems&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: UIUC engineered 3D living neural circuits with epoxy axon bridges that run AND/OR/NOR gates at up to 98% accuracy, but they cannot yet learn or adapt on their own.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Qing Cao, Kai Zhang, and collaborators at the University of Illinois Urbana-Champaign (see the 3D living neural circuits item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Selectively tuning living synaptic weights (for example with optogenetics and microscale LEDs) while keeping neurons healthy on electronics is far harder than programming silicon.&lt;/p&gt;
+&lt;h4&gt;AI &amp;amp; science integrity: auditing millions of papers at scale&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: AI scans of 9 million papers flagged 740 containing pseudorandom-number-generator fingerprints, raising the challenge of verifying massive automated audits fairly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Derik Kauffman (Blacklight), Dan Elton (Metascience Observatory), Matteo Lisi (Royal Holloway), and publishers Springer Nature, PLOS, Frontiers, and Taylor &amp;amp; Francis (see the AI PRNG audit item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Automated scans find hundreds of leads overnight, but separating fraud, honest mistakes, and rare false positives still requires slow human verification.&lt;/p&gt;
 &lt;h4&gt;Cosmos: what is 95% of the universe?&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The standard model of cosmology (Lambda-CDM) may be incomplete. A 20-year galaxy survey plus other data prefer a dark energy that is weakening over time, but only at about 3 sigma, short of the 5 sigma needed to claim a discovery. Separately, dark matter has still never been detected directly. New: Gaia&amp;#x27;s fourth data release found 23 more dormant black holes, the heaviest at 37 solar masses, which stellar theory struggles to explain. New: NASA&amp;#x27;s Roman Space Telescope released its first images on Dec. 7 (the largest over 10 billion pixels); its wide surveys are designed to probe dark energy and dark matter, but science results are still to come. New: a 3D dust map reveals 30 superbubbles breaking through the Milky Way&amp;#x27;s disk and suggests the Radcliffe Wave is a lineup of superbubbles rather than a real oscillation, reopening how much exploding stars shape the Galaxy&amp;#x27;s gas. New: Chandra and MUSE confirmed two supermassive black holes only 570 light-years apart about 2 billion years after the Big Bang, seen thanks to gravitational lensing; how such pairs shrink to merger distance is still open. New: simulations propose &amp;#x27;Planet X2&amp;#x27;, an Earth-class world 200+ AU from the Sun, to explain Sedna-like orbits; it is undetected, and Rubin&amp;#x27;s survey should test it.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dark Energy Survey and DESI collaborations, the Vera C. Rubin Observatory, and axion and &amp;#x27;ultralight dark matter&amp;#x27; hunters at Yale, DESY, TU Wien, Imperial College, Leiden and Kyoto (see the DES and ultralight dark matter items). Also the Gaia DPAC consortium (see the Gaia DR4 item). Also NASA Goddard, JPL, STScI and Caltech/IPAC (see the Roman first images item). Also Tao Wang, Haibo Yuan and collaborators (see the Milky Way superbubbles item). Also Dan Schwartz (CfA) and collaborators (see the Chandra black hole pair item). Also Patryk Sofia Lykawka and Jonti Horner (see the Planet X2 item).&lt;/p&gt;
@@ -76,29 +92,39 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Voyager 1 resumed sending engineering data on Dec. 8 after a Nov. 14 outage, fixed by resetting its flight data computer and correcting misconfigured &amp;#x27;state vectors&amp;#x27;, but the cause of the misconfiguration is unknown and science data stays off until it is understood.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; NASA/JPL Voyager team (see the Voyager 1 item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each command-and-reply round trip takes two days at one light-day, with 1970s hardware.&lt;/p&gt;
-&lt;h4&gt;Microbes, immunity and the brain&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: two gut-microbe molecules that rise with age (TMAO and the bile acid GDCA) reshaped brain gene activity in mice, but whether they help cause human brain aging or Alzheimer&amp;#x27;s/Parkinson&amp;#x27;s is open. New: bacteria fight phages with Schlafen proteins that cut tRNA, the same chemistry humans use, yet most of the 5,930 such bacterial systems are untested. New: an attosecond electron microscope watched light change the conductive protein fibers of cable bacteria and mapped the damage threshold; how electrons travel centimetres through them is still being worked out.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ami Bhatt lab at Stanford Medicine (see the gut-brain item); Kirill Medvedev (UCF) and the Nemudryi Lab (UF) (see the bacterial Schlafen item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Mouse results may not carry over to people, and each microbial defense system must be built and tested one by one.&lt;/p&gt;
-&lt;h4&gt;Reprogrammable photonics&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: EPFL used light alone to write, erase and rewrite a &amp;#x27;photonic molecule&amp;#x27; in a lithium niobate ring resonator, but the setting fades on an hour scale.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Cristina Benea-Chelmus lab, EPFL (see the photonic molecule item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Easy light-writing also means easy relaxation; cooling may stabilize it at extra cost.&lt;/p&gt;
-&lt;h4&gt;Primordial stars and how the first heavy elements formed&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: DESI 1917, a likely &amp;gt;13-billion-year-old star with less than one-millionth of the Sun&amp;#x27;s iron, has surprisingly high strontium and barium that current supernova models cannot explain.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; David Aguado and Carlos Allende Prieto (IAC), Sergey Koposov (Edinburgh), and the DESI, WEAVE, and ESO 4MOST survey teams (see the DESI 1917 item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Ultra-iron-poor stars are rare and faint; pinning down whether exotic primordial reactions or a companion star made the heavy elements requires bigger surveys and future giant telescopes like ESO&amp;#x27;s ELT.&lt;/p&gt;
-&lt;h4&gt;AI-generated biology leads vs. the wet-lab bottleneck&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Anthropic released hundreds of AI-generated biological &amp;#x27;conjectures&amp;#x27; (CRISPR-like editors, shark smell receptors, non-triplet DNA codes) and offered up to $100M in validation grants, with none confirmed in a living organism yet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Anthropic&amp;#x27;s biology team, Amy Herbert (University of Chicago), and science-of-science researchers James Evans (UChicago) and Molly Crockett (Princeton) (see the AI biology conjectures item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; AI agents can generate thousands of plausible database leads in days, but separating real biology from hallucinated patterns still requires slow, careful wet-lab experiments.&lt;/p&gt;
 &lt;h3&gt;Math aside&lt;/h3&gt;
 &lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-muons-scientists-sluggish.html"&gt;Phys.org (Nagoya University) - To speed up muons, scientists have to make them sluggish first&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04158-w"&gt;Nature News - This Moon rock could be long-sought piece of lunar mantle&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://matse.illinois.edu/news/93849"&gt;University of Illinois Urbana-Champaign (MatSE) - First 3D-wired living neural circuits capable of performing accurate logic computation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04116-6"&gt;Nature News - AI flags hundreds of papers with data seemingly created by random number generators&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/"&gt;Quanta Magazine - Among a new set of huge AI-generated proofs, evidence of intentional obfuscation&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04156-y"&gt;Nature - Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html"&gt;phys.org - Extreme cold advance paves the way for interconnected quantum computers&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html"&gt;phys.org - Star that may be over 13 billion years old reveals an unexpected mix of elements&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>To speed up muons, J-PARC physicists first freeze them nearly to a halt—and jump 200x in beam intensity</title>
+      <link>https://phys.org/news/2026-12-muons-scientists-sluggish.html</link>
+      <guid isPermaLink="false">frontier-feed-jparc-muon-accelerator-aerogel-rfq</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / Particle accelerators</category>
+      <dc:creator>Phys.org (Nagoya University)</dc:creator>
+      <description>Phys.org reports that a multi-institutional team led in part by Nagoya University at Japan's J-PARC facility has moved its experimental muon accelerator out of the prototype stage and into its main hall, producing a beam three times as energetic and 200 times as intense as its 2024 proof-of-principle run.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Particle accelerators &amp;middot; &lt;a href="https://phys.org/news/2026-12-muons-scientists-sluggish.html"&gt;Phys.org (Nagoya University)&lt;/a&gt; &amp;middot; published 2026-12-18&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Phys.org reports that a multi-institutional team led in part by Nagoya University at Japan&amp;#x27;s J-PARC facility has moved its experimental muon accelerator out of the prototype stage and into its main hall, producing a beam three times as energetic and 200 times as intense as its 2024 proof-of-principle run.&lt;/p&gt;
+&lt;p&gt;Muons carry the same electric charge magnitude as electrons but are over 200 times heavier, and they are born spraying in random directions at wildly different speeds. Worse, a muon sitting still decays in about 2.2 microseconds on average. To tame them into a usable beam, the team first slows positive muons in ultra-light silica aerogel (over 95% empty space) until they grab an electron to form short-lived &amp;#x27;muonium&amp;#x27; atoms, lets those drift into a vacuum, strips the electrons back off with an ultraviolet laser (leaving orderly muons moving at just 0.002% of light speed), and immediately injects them into a radio-frequency quadrupole (RFQ) to bunch and accelerate them before they vanish.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Scaling this cooled muon beam by more than 600 times in energy—to 200 MeV (over 90% of the speed of light) around 2030—so physicists can make a completely independent measurement of the muon&amp;#x27;s anomalous magnetic moment (g - 2) and lay groundwork for future muon colliders.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kazuhito Suzuki, Toru Iijima, Kenji Inami, Yusuke Takeuchi, Ayaka Kondo, and Koki Hirai (Nagoya University), collaborating with KEK, the Japan Atomic Energy Agency, the University of Tokyo, and RIKEN at J-PARC.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Slowing muons to make a clean beam costs precious microseconds while they are decaying; only the lucky tail of muons that survive longer than average makes it through the aerogel, laser ionization, and RFQ stages before relativistic time dilation stretches their lifetimes.&lt;/p&gt;
+&lt;h3&gt;Math / physics aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: this experiment relies on two classic formulas working together. Quantum decay is exponential, N(t) = N_0 * e^(-t / tau), so even though the mean lifetime tau is ~2.2 microseconds, a small fraction still survives several times tau. Once the accelerator pushes muons past 90% of the speed of light c, special relativity&amp;#x27;s Lorentz factor gamma = 1 / sqrt(1 - v^2 / c^2) exceeds 2.29, stretching their lab-frame lifetime long enough to study their spin wobble (g = 2.0023318412...).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-muons-scientists-sluggish.html"&gt;Phys.org (Nagoya University) - To speed up muons, scientists have to make them sluggish first&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -119,6 +145,52 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Only a handful of ultra-iron-poor stars are known and most are very faint, making high-resolution spectra hard to get. Testing competing ideas—exotic nuclear reactions in the outer layers of a primordial parent star versus material dumped from a companion star—will require finding more extreme examples and observing them with giant upcoming telescopes like ESO&amp;#x27;s Extremely Large Telescope.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html"&gt;phys.org - Star that may be over 13 billion years old reveals an unexpected mix of elements&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Japan's nose-down SLIM lander may have spotted a long-sought piece of the Moon's mantle</title>
+      <link>https://www.nature.com/articles/d41586-026-04158-w</link>
+      <guid isPermaLink="false">frontier-feed-slim-dalmatian-lunar-mantle-rock</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Space / Planetary science</category>
+      <dc:creator>Nature News</dc:creator>
+      <description>Nature reports on a Science study showing that a 30-centimetre-wide Moon rock nicknamed 'Dalmatian'—observed by JAXA's Smart Lander for Investigating Moon (SLIM) after its January 2024 landing near Shioli crater—likely came from the Moon's deep mantle rather than its crust.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Planetary science &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-04158-w"&gt;Nature News&lt;/a&gt; &amp;middot; published 2026-12-17&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Nature reports on a Science study showing that a 30-centimetre-wide Moon rock nicknamed &amp;#x27;Dalmatian&amp;#x27;—observed by JAXA&amp;#x27;s Smart Lander for Investigating Moon (SLIM) after its January 2024 landing near Shioli crater—likely came from the Moon&amp;#x27;s deep mantle rather than its crust.&lt;/p&gt;
+&lt;p&gt;Even though SLIM ended up resting on its nose, planetary scientist Makiko Ohtake (Okayama University) and colleagues stitched together 300 lander images and used spectroscopy on ten nearby rocks. Dalmatian stood out for containing centimetre-scale fragments of olivine with a high magnesium-to-iron ratio and lacking plagioclase (a hallmark of lunar crust), suggesting it cooled slowly inside an ancient lunar magma ocean before impacts excavated it onto the surface within the last few hundred million years.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; SLIM analyzed the rock remotely using spectroscopy rather than bringing a piece back to Earth; outside geologists note that high magnesium alone is strong evidence but not definitive proof.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Definitively confirming and sampling material from the Moon&amp;#x27;s mantle to reconstruct how the Moon formed and cooled after its early magma-ocean phase.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Makiko Ohtake (Okayama University) and the JAXA SLIM science team, alongside lunar geochemists such as Eleanor Jennings (Birkbeck, University of London) and Clive Neal (University of Notre Dame), plus teams debating 2025 mantle claims from China&amp;#x27;s Chang&amp;#x27;e-6 samples.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The Moon&amp;#x27;s mantle sits beneath a thick crust, so surface finds rely on rare impact excavations—and remote spectroscopy from a lander cannot match the isotopic and microscopic certainty of returning physical rock samples to Earth labs.&lt;/p&gt;
+&lt;h3&gt;Geology / optics aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: crystal size is a natural thermometer for cooling rate—atoms need time to migrate and build centimetre-wide olivine crystals, which happens deep underground where heat escapes slowly, whereas lava quenched at the surface freezes into tiny grains. Spectroscopy reads a rock&amp;#x27;s chemistry from a distance by measuring which wavelengths of sunlight its minerals absorb.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04158-w"&gt;Nature News - This Moon rock could be long-sought piece of lunar mantle&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>AI scans 9 million papers and flags 740 with data matching random-number-generator fingerprints</title>
+      <link>https://www.nature.com/articles/d41586-026-04116-6</link>
+      <guid isPermaLink="false">frontier-feed-ai-flags-prng-data-scientific-papers</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0800</pubDate>
+      <category>AI / Science integrity</category>
+      <dc:creator>Nature News</dc:creator>
+      <description>Nature reports that two independent initiatives—Blacklight (led by AI entrepreneur Derik Kauffman) and the non-profit Metascience Observatory (led by Dan Elton)—used AI models to extract numerical tables from about 9 million scientific articles and search for sequences produced by pseudorandom number generators (PRNGs).</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;AI / Science integrity &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-04116-6"&gt;Nature News&lt;/a&gt; &amp;middot; published 2026-12-17&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Nature reports that two independent initiatives—Blacklight (led by AI entrepreneur Derik Kauffman) and the non-profit Metascience Observatory (led by Dan Elton)—used AI models to extract numerical tables from about 9 million scientific articles and search for sequences produced by pseudorandom number generators (PRNGs).&lt;/p&gt;
+&lt;p&gt;Together they flagged 740 studies (under 0.01% of papers scanned) across more than 240 journals, covering topics from cancer drugs to battery lifetimes and parrot gait. Because software random-number generators are actually deterministic formulas driven by a starting &amp;#x27;seed&amp;#x27;, real experimental measurements should almost never match their exact output sequences; publishers including Springer Nature, PLOS, Frontiers, and Taylor &amp;amp; Francis say they are now investigating the flagged papers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The Blacklight and Metascience Observatory reports (posted Dec. 10–11) have not been peer reviewed or fully checked by humans yet, and the presence of generated numbers in a file does not automatically prove deliberate misconduct.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Building reliable, fair screening pipelines that catch fabricated or mislabelled synthetic data across millions of papers without overwhelming journal editors or falsely accusing innocent researchers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Derik Kauffman (Blacklight), Dan Elton (Metascience Observatory), cognitive scientist Matteo Lisi (Royal Holloway, University of London), and integrity teams at Springer Nature, PLOS, Frontiers, and Taylor &amp;amp; Francis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; AI can flag hundreds of suspect papers overnight, but verifying whether each case is fraud, an accidental placeholder, or a rare false positive (Elton estimated under 0.5% after manually checking 39 papers) still requires painstaking human review—and journals with strong open-data rules get flagged more often simply because their data are machine-readable.&lt;/p&gt;
+&lt;h3&gt;Math / CS aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: computers are deterministic machines, so standard &amp;#x27;random()&amp;#x27; functions use formulas (like linear congruential generators or Mersenne Twister) that always spit out the exact same sequence from the same starting seed. That determinism is great for reproducible simulations, but it leaves a mathematical fingerprint if someone accidentally—or dishonestly—passes simulated numbers off as lab measurements.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04116-6"&gt;Nature News - AI flags hundreds of papers with data seemingly created by random number generators&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -185,6 +257,28 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Software can generate and rank thousands of hypotheses in days, while designing probes, running controls, and testing biology in real tissues takes months or years—and AI models can hallucinate patterns or validate each other&amp;#x27;s mistakes for the wrong reasons.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04156-y"&gt;Nature - Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Chip-making 'bridges' let living neurons wire up in 3D and run logic gates at 98% accuracy</title>
+      <link>https://matse.illinois.edu/news/93849</link>
+      <guid isPermaLink="false">frontier-feed-uiuc-3d-living-neural-logic-circuits</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / Bio-computing</category>
+      <dc:creator>University of Illinois Urbana-Champaign (MatSE)</dc:creator>
+      <description>Researchers at the University of Illinois Urbana-Champaign report in Science Advances that they have built the first living neural microcircuits with prescribed three-dimensional wiring, performing basic digital logic operations (AND, OR, and NOR) with up to 98% accuracy.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Bio-computing &amp;middot; &lt;a href="https://matse.illinois.edu/news/93849"&gt;University of Illinois Urbana-Champaign (MatSE)&lt;/a&gt; &amp;middot; published 2026-12-16&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Researchers at the University of Illinois Urbana-Champaign report in Science Advances that they have built the first living neural microcircuits with prescribed three-dimensional wiring, performing basic digital logic operations (AND, OR, and NOR) with up to 98% accuracy.&lt;/p&gt;
+&lt;p&gt;Standard lab-grown neurons tangle randomly, and earlier patterned cultures were stuck on flat 2D surfaces where crossing axons always interfered with each other. Using multiphoton lithography and poly-D-lysine surface coatings on glass, Qing Cao and Kai Zhang&amp;#x27;s groups fabricated microscopic raised 3D epoxy &amp;#x27;bridges&amp;#x27; that let one signal-carrying axon cross cleanly over another without crosstalk, while integrated microelectrode arrays fed in electrical inputs and read out the neural outputs.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Adding controllable synaptic plasticity so engineered living neural circuits can learn and adapt—not just run fixed logic gates—and scaling them into programmable biohybrid computers or controlled models of diseases like Alzheimer&amp;#x27;s.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Qing Cao (Materials Science &amp;amp; Engineering), Kai Zhang (Biochemistry), and colleagues Hsien-Nung Wang, Bao Lam, Huaxun Fan, Lav Varshney, and Charles Schroeder at the University of Illinois Urbana-Champaign.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Keeping living rodent neurons healthy on microelectronic chips while selectively strengthening or weakening specific connections is far harder than wiring silicon; the team is now working to integrate optogenetics and microscale LEDs to tune synaptic weights with light.&lt;/p&gt;
+&lt;h3&gt;Electronics / CS aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: the 3D epoxy axon bridges solve the exact same routing problem that multi-layer printed circuit boards (PCBs) solve with vias and stacked copper layers so traces can cross without shorting. And demonstrating NOR is especially cool in digital logic: NOR is a &amp;#x27;universal gate&amp;#x27;, meaning any Boolean function—even an entire CPU—can theoretically be built from NOR gates alone.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://matse.illinois.edu/news/93849"&gt;University of Illinois Urbana-Champaign (MatSE) - First 3D-wired living neural circuits capable of performing accurate logic computation&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -457,103 +551,6 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; You cannot record these deep hypothalamus neurons directly in people, mouse temperature regulation differs from humans&amp;#x27;, and the finding that both blocking and activating the receptor stop the rhythm means simple &amp;#x27;more or less signal&amp;#x27; models won&amp;#x27;t explain it.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41467-026-80277-2"&gt;Nature Communications - Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Light tied into a bright trefoil knot, and a 3D spiral of light that carries a yeast cell along a chosen path</title>
-      <link>https://phys.org/news/2026-12-bright-complex.html</link>
-      <guid isPermaLink="false">frontier-feed-optical-trefoil-knot-caustics</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Physics / Optics</category>
-      <dc:creator>Phys.org</dc:creator>
-      <description>Phys.org reports that a team led by Yixian Qian at Zhejiang Normal University has made a bright, three-dimensional 'trefoil' knot out of laser light, published in Physical Review Letters. A trefoil is the simplest true knot: one continuous loop that crosses over itself three times.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Optics &amp;middot; &lt;a href="https://phys.org/news/2026-12-bright-complex.html"&gt;Phys.org&lt;/a&gt; &amp;middot; published 2026-12-12&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Phys.org reports that a team led by Yixian Qian at Zhejiang Normal University has made a bright, three-dimensional &amp;#x27;trefoil&amp;#x27; knot out of laser light, published in Physical Review Letters. A trefoil is the simplest true knot: one continuous loop that crosses over itself three times.&lt;/p&gt;
-&lt;p&gt;The trick uses caustics, the bright lines you see on the bottom of a swimming pool where many light rays pile up. Earlier &amp;#x27;optical knots&amp;#x27; were traced by dark lines, places where the light&amp;#x27;s phase (or its polarization) has no definite value and the intensity falls to zero, so they needed special imaging to see. Here a computer-generated hologram shapes the laser&amp;#x27;s wavefronts so the light concentrates along a chosen 3D curve. The team photographed the beam at many depths and stacked the images to reconstruct the knot from ordinary intensity pictures. Focusing the beam made the knot sharper without changing how it was tied.&lt;/p&gt;
-&lt;p&gt;The same method made an open 3D spiral. When a single yeast cell was placed in it, the spiral acted as optical tweezers: it trapped the cell and carried it along the path, even when the cell moved away from the depth the camera was focused on.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Can light be sculpted into arbitrary 3D tracks that move tiny objects through a sample without touching them, and can particles be driven to circulate repeatedly around a closed knot? It is also open how materials respond to light concentrated along such complex paths.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Yixian Qian&amp;#x27;s group at Zhejiang Normal University, plus the wider structured-light and optical-tweezers community working on knotted phase and polarization fields.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A hologram controls light only on a 2D plane, yet must produce the desired pattern everywhere in 3D, and light obeys wave equations that forbid many shapes; trapping forces are tiny, so heating, scattering and the object&amp;#x27;s own motion easily spoil the control.&lt;/p&gt;
-&lt;h3&gt;Math aside (general knowledge, not from the source)&lt;/h3&gt;
-&lt;p&gt;Knot theory is real contest-adjacent math: the trefoil is the simplest knot that cannot be untangled into a plain circle, and mathematicians prove that with &amp;#x27;invariants&amp;#x27; such as tricolorability (you can color the trefoil&amp;#x27;s three strands with three colors following the crossing rules; a plain circle cannot be colored that way using more than one color).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-bright-complex.html"&gt;Phys.org - Light can be tied into bright, complex knots&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Asteroid Bennu holds every piece of ATP: triphosphate and life-style phosphorus bonds turn up in OSIRIS-REx samples</title>
-      <link>https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/</link>
-      <guid isPermaLink="false">frontier-feed-bennu-triphosphate-phosphoesters</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Space / Origin of life</category>
-      <dc:creator>NASA Science</dc:creator>
-      <description>NASA reports that two Japan-led teams found key phosphorus compounds in rock and dust from asteroid Bennu, delivered to Earth by NASA's OSIRIS-REx spacecraft in September 2023. It's the first time these phosphorus compounds and bonds have been found in samples from beyond Earth.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Origin of life &amp;middot; &lt;a href="https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"&gt;NASA Science&lt;/a&gt; &amp;middot; published 2026-12-11&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;NASA reports that two Japan-led teams found key phosphorus compounds in rock and dust from asteroid Bennu, delivered to Earth by NASA&amp;#x27;s OSIRIS-REx spacecraft in September 2023. It&amp;#x27;s the first time these phosphorus compounds and bonds have been found in samples from beyond Earth.&lt;/p&gt;
-&lt;p&gt;In Nature Astronomy (Dec. 11), Hiroshi Naraoka&amp;#x27;s team at JAXA found polyphosphates, chains of phosphate groups linked by phosphorus-oxygen-phosphorus bonds. One of them is triphosphate, the three-phosphate chain in ATP (adenosine triphosphate), the molecule every cell on Earth uses to store and spend energy. Naraoka wasn&amp;#x27;t looking for it: he was searching for organic acids and noticed unexpected peaks in his data, then checked them with extensive lab experiments.&lt;/p&gt;
-&lt;p&gt;In Nature (Dec. 2), Yuta Hirakawa&amp;#x27;s team at JAMSTEC soaked Bennu powder in water (they call it &amp;#x27;Bennu tea&amp;#x27;) and found organic compounds with carbon-oxygen-phosphorus bonds. On Earth those bonds form the backbone of DNA and RNA and help build cell membranes.&lt;/p&gt;
-&lt;p&gt;ATP itself was not found. But adenine and ribose, ATP&amp;#x27;s other two parts, had already been found in Bennu samples, so now all three pieces have turned up. Earlier work found 14 of the 20 amino acids life uses and all five DNA/RNA bases. None of this means Bennu ever had life. It shows life&amp;#x27;s ingredients can form in space with no life involved. NASA&amp;#x27;s Danny Glavin suggests Bennu&amp;#x27;s parent body only spent about 3 million years soaking in warm brine, which may not have been long enough for chemistry to turn into life before the body broke apart.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; How do you get from a pile of ingredients (triphosphate, adenine, ribose, amino acids) to self-copying, energy-using chemistry? Nobody knows which steps join these parts into molecules like ATP and RNA without enzymes, or how long and in what conditions that takes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; The OSIRIS-REx sample teams (NASA Goddard, the University of Arizona, JAXA, JAMSTEC) and origin-of-life chemists worldwide. Next sample sources include JAXA&amp;#x27;s MMX mission to Mars&amp;#x27;s moon Phobos and NASA&amp;#x27;s efforts to bring back Mars samples.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The molecules are present in tiny amounts and break down easily. Earth contamination has to be ruled out at every step. And the key chemistry happened billions of years ago, in places that no longer exist, like Bennu&amp;#x27;s broken-up parent body or the early Earth.&lt;/p&gt;
-&lt;h3&gt;Chemistry aside (general knowledge, not from the source)&lt;/h3&gt;
-&lt;p&gt;ATP releases energy when a cell snaps off its last phosphate, leaving ADP (adenosine diphosphate). The phosphates repel each other because each carries negative charge, a bit like a compressed spring. Bennu also contained diphosphate, so both the &amp;#x27;charged&amp;#x27; and &amp;#x27;spent&amp;#x27; phosphate chains turn up in space rock.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"&gt;NASA Science - NASA&amp;#x27;s Asteroid Bennu Sample Yields Phosphorous Critical for Life&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41550-026-03037-8"&gt;Nature Astronomy - Polyphosphates in samples from asteroid Bennu&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>What lit the fuse for the Great Dying? A buried blob under Russia and sinking plates may have fed a giant mantle plume</title>
-      <link>https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle</link>
-      <guid isPermaLink="false">frontier-feed-perm-anomaly-siberian-traps-great-dying</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Earth science</category>
-      <dc:creator>Science</dc:creator>
-      <description>About 252 million years ago the Siberian Traps erupted for about 1 million years, spewing some 4 million cubic kilometers of lava, enough to cover the continental United States 500 meters deep. These eruptions are thought to have caused the Great Dying, Earth's largest mass extinction. Science reports on new work, presented at the American Geophysical Union meeting, on what triggered the eruptions themselves.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Earth science &amp;middot; &lt;a href="https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle"&gt;Science&lt;/a&gt; &amp;middot; published 2026-12-11&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;About 252 million years ago the Siberian Traps erupted for about 1 million years, spewing some 4 million cubic kilometers of lava, enough to cover the continental United States 500 meters deep. These eruptions are thought to have caused the Great Dying, Earth&amp;#x27;s largest mass extinction. Science reports on new work, presented at the American Geophysical Union meeting, on what triggered the eruptions themselves.&lt;/p&gt;
-&lt;p&gt;Fifteen years ago seismologists found the &amp;#x27;Perm Anomaly&amp;#x27;: a dense slab about 1000 by 500 kilometers at the base of the mantle, some 2900 kilometers down beneath the Russian city of Perm, not connected to Earth&amp;#x27;s two giant plume-source blobs under the Pacific and West Africa.&lt;/p&gt;
-&lt;p&gt;A team led by Jie Zhang with Qian Yuan (Texas A&amp;amp;M) fed plate-tectonic reconstructions covering 410 million years into 3D mantle-flow models. By about 300 million years ago, as Pangaea finished assembling, ocean crust subducting along its edges sank all the way to the base of the mantle. The sharp temperature contrast between the cold slabs and the hot core triggered a plume, producing rocks more buoyant than at any hot spot today, which Yuan says is why the Siberian Traps got so big.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is a conference presentation reported by Science, and an outside seismologist (Jonathan Wolf, UC Santa Cruz) calls the link plausible but not proven because of uncertainties in mantle models and plate reconstructions.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; What starts the giant volcanic outbursts behind mass extinctions, and is the Perm Anomaly really the remains of the Siberian Traps plume?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Jie Zhang and Qian Yuan (Texas A&amp;amp;M) and their collaborators; seismologists such as Jonathan Wolf (UC Santa Cruz) imaging the deep mantle.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The deep mantle can only be seen indirectly through seismic waves, plate positions hundreds of millions of years ago come from rock magnetism with big uncertainties, and mantle-flow models must run over hundreds of millions of years.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle"&gt;Science - Trigger for Earth&amp;#x27;s greatest mass extinction may be buried in the mantle&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>AI's math avalanche: invariant subspaces, singularities and abc fall in a week, while twin primes and inverse Galois still stand</title>
-      <link>https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/</link>
-      <guid isPermaLink="false">frontier-feed-ai-math-avalanche-three-unsolved</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0800</pubDate>
-      <category>AI / Mathematics</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>Quanta Magazine reports that in just the first week of December, AI-driven work claimed answers to several famous problems. On Dec. 2, Anthropic found a counterexample that settles the invariant subspace problem. On Dec. 4, OpenAI disproved the smooth Poincaré conjecture in four dimensions (covered earlier in this feed). On Dec. 6, Princeton mathematicians János Kollár and Bhargav Bhatt announced that an anonymous person had sent them 4.5 million lines of Lean code proving 'resolution of singularities' in a very general setting. On Dec. 7, Anthropic mathematician Levent Alpöge announced that he, an anonymous colleague and the AI model Claude had proved a long list of number-theory results, including the abc conjecture.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;AI / Mathematics &amp;middot; &lt;a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-11&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Quanta Magazine reports that in just the first week of December, AI-driven work claimed answers to several famous problems. On Dec. 2, Anthropic found a counterexample that settles the invariant subspace problem. On Dec. 4, OpenAI disproved the smooth Poincaré conjecture in four dimensions (covered earlier in this feed). On Dec. 6, Princeton mathematicians János Kollár and Bhargav Bhatt announced that an anonymous person had sent them 4.5 million lines of Lean code proving &amp;#x27;resolution of singularities&amp;#x27; in a very general setting. On Dec. 7, Anthropic mathematician Levent Alpöge announced that he, an anonymous colleague and the AI model Claude had proved a long list of number-theory results, including the abc conjecture.&lt;/p&gt;
-&lt;p&gt;What the invariant subspace problem asks: a matrix transforms space (rotates, stretches, shears). In finitely many dimensions, every such transformation leaves some smaller subspace, like a line or a plane, mapped into itself; Terence Tao described it as &amp;#x27;every large matrix had a simpler component buried inside of it.&amp;#x27; The question was whether that still holds in infinitely many dimensions. Anthropic&amp;#x27;s counterexample says no: there is an operator with no invariant subspace except the trivial point zero. Tao told Quanta the construction is &amp;#x27;surprisingly elementary&amp;#x27;, needing &amp;#x27;a lot of persistence and experimentation&amp;#x27; rather than advanced machinery.&lt;/p&gt;
-&lt;p&gt;Resolution of singularities: a singularity is a point where a curve or shape is not smooth, like the sharp corner of the graph of |x| at zero. The trick is to see the curve as the &amp;#x27;shadow&amp;#x27; of a smooth curve in more dimensions. Heisuke Hironaka proved this works over the real numbers and related number systems in 1964; the general version was, in Max Lieblich&amp;#x27;s words, &amp;#x27;one of the biggest unsolved problems in algebraic geometry.&amp;#x27;&lt;/p&gt;
-&lt;p&gt;The abc conjecture says that if a + b = c for whole numbers with no common factors, it is vanishingly rare for the product of the distinct primes dividing a, b and c to be small compared with c. Shinichi Mochizuki claimed a proof in 2012 that most experts could not follow. As Quanta went to press, Alpöge had posted 41 formal theorem statements but not the proofs.&lt;/p&gt;
-&lt;p&gt;Nature, the same day, listed problems AI has not cracked yet. The inverse Galois problem asks whether every finite symmetry group is the symmetry group of some polynomial equation&amp;#x27;s solutions. Jean-Pierre Serre, who turned 100 this year, told Nature there has been &amp;#x27;almost zero progress in the past 40 years or so&amp;#x27;, though in August Rachel Pries and collaborators used AI to build a polynomial whose symmetry group is M23, a group with 10,200,960 symmetries. For twin primes (primes 2 apart, like 11 and 13), the proven bound on gaps that occur infinitely often went from 70,000,000 (Yitang Zhang, 2013) to 246, then stalled for 13 years until Julia Stadlmann reached 240 this August; Axiom Math then got 212 and OpenAI 186. Nature&amp;#x27;s third problem concerns &amp;#x27;well-behaved shapes&amp;#x27; in algebraic geometry, pictured with Claire Voisin&amp;#x27;s work on the Hodge conjecture.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The abc result is so far only announced: Quanta reports the proofs had not been shared as it went to press. The resolution-of-singularities proof arrived as Lean code from an anonymous source. Nature&amp;#x27;s article was only partly readable, so this item describes only its first two problems in detail.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Checking that these AI proofs are correct and prove what humans meant, then understanding them. A formal Lean check confirms the logic, but someone still has to confirm that the formal statement matches the real conjecture, and 4.5 million lines of code is far too much for a person to read. Twin primes (gap 2, not 186) and the inverse Galois problem remain open.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kollár and Bhatt (Princeton) and the Lean community, including Kim Morrison of the Lean Focused Research Organization; Terence Tao (UCLA) reading the invariant-subspace counterexample; number theorists reviewing Alpöge&amp;#x27;s claims; for the open problems, Stadlmann (Illinois), Maynard (Oxford), Pries (Colorado State), Serre (Collège de France), plus OpenAI, Anthropic and Axiom Math.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Machine proofs can be correct yet give no human insight: Quanta notes the singularities release came with LLM-written papers that try to reverse-engineer the arguments from the code. For twin primes, current sieve methods are thought to hit a wall well above gap 2, so a new idea is needed. For inverse Galois, there are infinitely many groups, so checking them one by one can never finish; only a general proof or a single counterexample would settle it.&lt;/p&gt;
-&lt;h3&gt;Try it yourself (general math, not from the sources)&lt;/h3&gt;
-&lt;p&gt;A 2×2 example of an invariant subspace: the matrix [[2,0],[0,3]] stretches the x-axis by 2 and the y-axis by 3, so the x-axis is mapped onto itself. Now try a 90° rotation [[0,-1],[1,0]] in the real plane: no line through the origin stays put. That is fine in 2D because over the complex numbers it does have eigenvectors; the theorem that some invariant subspace always exists is about complex spaces, and Anthropic&amp;#x27;s counterexample shows it breaks in infinite dimensions.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"&gt;Quanta Magazine - The AI Avalanche Continues to Sweep Over Math (Dec 11, 2026)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03914-2"&gt;Nature - Three maths problems AI is yet to crack: &amp;#x27;twin primes&amp;#x27;, polynomials and well-behaved shapes (Dec 11, 2026)&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
