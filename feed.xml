@@ -5,35 +5,51 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:18:47 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:23:39 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 19, 2026)</title>
-      <link>https://phys.org/news/2026-12-muons-scientists-sluggish.html</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 -0800</pubDate>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 20, 2026)</title>
+      <link>https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
-      <dc:creator>Phys.org (Nagoya University)</dc:creator>
+      <dc:creator>NASA Science (Webb Mission Team)</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-muons-scientists-sluggish.html"&gt;Phys.org (Nagoya University)&lt;/a&gt; &amp;middot; published 2026-12-19&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"&gt;NASA Science (Webb Mission Team)&lt;/a&gt; &amp;middot; published 2026-12-20&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Early cosmos: confirming the universe&amp;#x27;s very first metal-free stars&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: JWST observations of primordial galaxy Hebe (440 million years after the Big Bang) show strong evidence of &amp;gt;100-solar-mass Population III stars forming in clusters, but definitively ruling out every exotic alternative remains open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hannah Übler (MPE), Roberto Maiolino (Cambridge), Elka Rusta and Stefania Salvadori (University of Florence), and the JADES/GA-NIFS teams (see the Webb Hebe Population III item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; First-generation stars are extraordinarily distant, die in a few million years, and lie behind the neutral-gas fog of the Era of Reionization.&lt;/p&gt;
+&lt;h4&gt;Particle physics: what is actually inside a four-quark tetraquark?&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: CMS at the LHC confirmed a full family of three all-charm tetraquarks—X(6600), X(6900), and X(7100)—reigniting the debate over whether they are tightly bound diquarks, meson &amp;#x27;molecules,&amp;#x27; or quantum mixtures.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kai Yi (Nanjing Normal University), the CMS collaboration, Luciano Maiani (INFN), Eric Swanson (Pittsburgh), and Pablo Ortega (Salamanca) (see the CMS tetraquark family item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Tetraquarks decay in ~10^-24 seconds and strong-force (QCD) equations at binding energies are too nonlinear to solve cleanly without flexible approximations.&lt;/p&gt;
+&lt;h4&gt;Biology &amp;amp; aging: imaging rare &amp;#x27;zombie&amp;#x27; cells across healthy organs&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: First-in-human PET scans lit up senescent (&amp;#x27;zombie&amp;#x27;) cells inside cancer tumors, but detecting sparse, scattered senescent cells in aging brains, hearts, and muscles is still unsolved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Bernd Pichler and colleagues at the University of Tübingen, alongside Jesus Gil (MRC) and Nathan LeBrasseur (Mayo Clinic) (see the senescent-cell PET scan item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Dense tumor clumps produce a strong radioactive tracer signal, whereas scattered senescent cells in normal aging tissue are much harder to distinguish from background.&lt;/p&gt;
+&lt;h4&gt;Neuroscience &amp;amp; biomaterials: how full synapses self-assemble at the nanoscale&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Synaptic proteins ELKS and RIM self-assemble like block copolymers into 130-nm active-zone lattices, but how dozens of other synaptic proteins and membrane lipids coordinate in living neurons remains open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hirokazu Sakamoto, Dr. Shimobayashi, and colleagues at Kyoto University (see the ELKS/RIM synapse self-assembly item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Real presynaptic active zones sit on curved, dynamic lipid membranes packed with calcium channels and vesicles firing in milliseconds.&lt;/p&gt;
 &lt;h4&gt;Particle physics: taming muons for g-2 and future colliders&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: J-PARC&amp;#x27;s aerogel-cooled muon accelerator jumped 3x in energy and 200x in intensity, but reaching 200 MeV (&amp;gt;90% light speed) by ~2030 to make an independent muon g-2 measurement is still a 600x climb.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; J-PARC&amp;#x27;s aerogel-cooled muon accelerator jumped 3x in energy and 200x in intensity, but reaching 200 MeV (&amp;gt;90% light speed) by ~2030 to make an independent muon g-2 measurement is still a 600x climb.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kazuhito Suzuki, Toru Iijima, and collaborators at Nagoya University, KEK, JAEA, University of Tokyo, and RIKEN (see the J-PARC muon accelerator item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Muons decay in ~2.2 microseconds at rest, so slowing them into a clean beam loses most of them before relativistic time dilation can kick in.&lt;/p&gt;
 &lt;h4&gt;Planetary science: confirming a real piece of the Moon&amp;#x27;s mantle&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Japan&amp;#x27;s SLIM lander spotted &amp;#x27;Dalmatian&amp;#x27;, a 30-cm olivine-rich rock near Shioli crater that may be lunar mantle, but remote spectroscopy isn&amp;#x27;t definitive proof.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Japan&amp;#x27;s SLIM lander spotted &amp;#x27;Dalmatian&amp;#x27;, a 30-cm olivine-rich rock near Shioli crater that may be lunar mantle, but remote spectroscopy isn&amp;#x27;t definitive proof.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Makiko Ohtake (Okayama University), JAXA&amp;#x27;s SLIM team, Eleanor Jennings (Birkbeck), and Clive Neal (Notre Dame) (see the SLIM lunar mantle item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Mantle rock lies beneath a thick crust and only reaches the surface via rare impacts; confirming origin requires returning physical samples to Earth labs.&lt;/p&gt;
 &lt;h4&gt;Bio-computing: turning 3D living neural circuits into learning systems&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: UIUC engineered 3D living neural circuits with epoxy axon bridges that run AND/OR/NOR gates at up to 98% accuracy, but they cannot yet learn or adapt on their own.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; UIUC engineered 3D living neural circuits with epoxy axon bridges that run AND/OR/NOR gates at up to 98% accuracy, but they cannot yet learn or adapt on their own.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Qing Cao, Kai Zhang, and collaborators at the University of Illinois Urbana-Champaign (see the 3D living neural circuits item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Selectively tuning living synaptic weights (for example with optogenetics and microscale LEDs) while keeping neurons healthy on electronics is far harder than programming silicon.&lt;/p&gt;
 &lt;h4&gt;AI &amp;amp; science integrity: auditing millions of papers at scale&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: AI scans of 9 million papers flagged 740 containing pseudorandom-number-generator fingerprints, raising the challenge of verifying massive automated audits fairly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI scans of 9 million papers flagged 740 containing pseudorandom-number-generator fingerprints, raising the challenge of verifying massive automated audits fairly.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Derik Kauffman (Blacklight), Dan Elton (Metascience Observatory), Matteo Lisi (Royal Holloway), and publishers Springer Nature, PLOS, Frontiers, and Taylor &amp;amp; Francis (see the AI PRNG audit item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Automated scans find hundreds of leads overnight, but separating fraud, honest mistakes, and rare false positives still requires slow human verification.&lt;/p&gt;
 &lt;h4&gt;Cosmos: what is 95% of the universe?&lt;/h4&gt;
@@ -45,11 +61,11 @@
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Saldanha (UFMG), Marletto and Vedral (Oxford), and groups building tabletop quantum-gravity tests (see the quantum gravity repulsion item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Gravity between lab masses is extremely weak, heavy objects are very hard to keep in superposition, and other forces swamp the signal.&lt;/p&gt;
 &lt;h4&gt;AI and math: formal checks vs. human understanding&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: OpenAI and Anthropic announced waves of Lean-checked proofs (including claims on Schanuel&amp;#x27;s conjecture / π + e, the abc conjecture, and Beal&amp;#x27;s conjecture), but 14.5 million lines of obfuscated Anthropic code and non-Mathlib theorem statements sparked a debate over how humans can audit machine proofs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; OpenAI and Anthropic announced waves of Lean-checked proofs (including claims on Schanuel&amp;#x27;s conjecture / π + e, the abc conjecture, and Beal&amp;#x27;s conjecture), but 14.5 million lines of obfuscated Anthropic code and non-Mathlib theorem statements sparked a debate over how humans can audit machine proofs.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Andrew Sutherland (MIT), Johan Commelin (Mathlib Initiative), Daniel Litt (University of Toronto), and AI-math teams at OpenAI and Anthropic (see the AI proof race item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Automated checkers verify logical steps, not whether a custom formal definition matches the real mathematical problem or what the proof teaches humans.&lt;/p&gt;
 &lt;h4&gt;Quantum computing: error-resistant qubits and linking processors into networks&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Chalmers demonstrated a chip-integrated silicon optomechanical crystal that handles &amp;gt;3,000x more laser energy at cryogenic temperatures with low noise, advancing microwave-to-optical conversion; meanwhile topological qubits still last only tens of nanoseconds.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Chalmers demonstrated a chip-integrated silicon optomechanical crystal that handles &amp;gt;3,000x more laser energy at cryogenic temperatures with low noise, advancing microwave-to-optical conversion; meanwhile topological qubits still last only tens of nanoseconds.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Johan Kolvik and Raphaël Van Laer at Chalmers University of Technology (see the cryogenic optomechanical crystal item), plus hardware groups worldwide.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Linking quantum computers requires strong laser signals to convert microwave qubits to fiber light without heating up or scrambling fragile quantum states near absolute zero.&lt;/p&gt;
 &lt;h4&gt;Biology: editing the genome, repairing the heart, and the origin of life&lt;/h4&gt;
@@ -76,33 +92,110 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Hippocampal neurons weight earlier words in a way that correlates with an LLM&amp;#x27;s attention weights, but nobody knows the circuit that composes meaning (&amp;#x27;shoe box&amp;#x27; vs &amp;#x27;wood box&amp;#x27;) or how to decode it reliably for communication prostheses.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hayden and colleagues at Baylor and Rice, plus BCI labs such as Yale&amp;#x27;s fMRI-BCI group (see the hippocampus and BCI items).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Human single-neuron recordings are rare and come only from patients, and similarity to a model is not a mechanism.&lt;/p&gt;
-&lt;h4&gt;Materials: why do liquids become glass, and can electrolyzers last?&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The glass transition is still unexplained: fragile liquids seem to slow through more distant, packing-dependent rearrangements than strong ones. Separately, a dual-mode ceramic electrode switches between CO2-to-CO and steam splitting, but only in a small lab cell.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kumar and Saito (Institute for Molecular Science); KAIST&amp;#x27;s Kang Taek Lee and Utah&amp;#x27;s Chuancheng Duan (see the glass and ceramic catalyst items).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Glass relaxation times exceed what simulations reach; electrolysis cells degrade when scaled up and fed real exhaust.&lt;/p&gt;
-&lt;h4&gt;Particle physics: does the Higgs give every generation its mass the same way?&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; ATLAS reports 4.3 sigma evidence for the Higgs boson decaying into two muons, its strongest yet but short of the 5 sigma &amp;#x27;observation&amp;#x27; threshold. The rate matches the Standard Model, but couplings to the lightest particles are still unconfirmed or out of reach. New: ATLAS reports a 3.5 sigma excess that could be the first direct hint of instantons, quantum &amp;#x27;jumps&amp;#x27; of the strong-force vacuum that flip quark handedness; it may still be a mis-modelled background.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; The ATLAS and CMS collaborations at CERN, and the teams building the High-Luminosity LHC (see the ATLAS Higgs-to-dimuon item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The decay happens for only about 1 in 5,000 Higgs bosons and is buried under muon pairs from far more common processes, so it needs enormous amounts of data and very precise detectors.&lt;/p&gt;
-&lt;h4&gt;Earth: ocean chemistry thresholds and what triggers mass extinctions&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Robotic floats suggest winter waters near Antarctica could become undersaturated in aragonite, the shell mineral, by about 2030. How pteropods and the food web they support will respond is unknown. New: models link the &amp;#x27;Perm Anomaly&amp;#x27; deep under Russia and sinking ocean plates to the plume behind the Siberian Traps and the Great Dying; outside experts call it plausible but unproven.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ken Johnson (MBARI), Joellen Russell (Arizona), Benjamin McNeil (UNSW), Silke Lischka (GEOMAR) (see the Southern Ocean item). Also Jie Zhang and Qian Yuan at Texas A&amp;amp;M (see the Great Dying item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Animals can partly compensate if well fed, so chemistry alone doesn&amp;#x27;t predict the outcome, and U.S. funding for the floats and Antarctic research icebreaker is ending.&lt;/p&gt;
-&lt;h4&gt;Space hardware and deep-space operations&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Voyager 1 resumed sending engineering data on Dec. 8 after a Nov. 14 outage, fixed by resetting its flight data computer and correcting misconfigured &amp;#x27;state vectors&amp;#x27;, but the cause of the misconfiguration is unknown and science data stays off until it is understood.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; NASA/JPL Voyager team (see the Voyager 1 item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each command-and-reply round trip takes two days at one light-day, with 1970s hardware.&lt;/p&gt;
 &lt;h3&gt;Math aside&lt;/h3&gt;
 &lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"&gt;NASA Science (Webb Mission Team) - Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks"&gt;Science (AAAS) - Scientists discover entire family of weird particles called tetraquarks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer"&gt;Science (AAAS) - PET scans can detect ‘zombie’ cells linked to aging and cancer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-protein-clues-neurons-synapses.html"&gt;Phys.org (Kyoto University) - Protein self-assembly offers clues to how neurons build their synapses&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-muons-scientists-sluggish.html"&gt;Phys.org (Nagoya University) - To speed up muons, scientists have to make them sluggish first&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04158-w"&gt;Nature News - This Moon rock could be long-sought piece of lunar mantle&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://matse.illinois.edu/news/93849"&gt;University of Illinois Urbana-Champaign (MatSE) - First 3D-wired living neural circuits capable of performing accurate logic computation&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04116-6"&gt;Nature News - AI flags hundreds of papers with data seemingly created by random number generators&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/"&gt;Quanta Magazine - Among a new set of huge AI-generated proofs, evidence of intentional obfuscation&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04156-y"&gt;Nature - Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html"&gt;phys.org - Extreme cold advance paves the way for interconnected quantum computers&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html"&gt;phys.org - Star that may be over 13 billion years old reveals an unexpected mix of elements&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Neuron synapses assemble themselves like block-copolymer plastics, with 130-nanometer precision</title>
+      <link>https://phys.org/news/2026-12-protein-clues-neurons-synapses.html</link>
+      <guid isPermaLink="false">frontier-feed-elks-rim-protein-block-copolymer-synapses</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / Biomaterials</category>
+      <dc:creator>Phys.org (Kyoto University)</dc:creator>
+      <description>Every thought and movement depends on synapses releasing chemical neurotransmitters in milliseconds from nanometer-precise launchpads called active zones. Electron microscopes revealed neatly spaced patterns inside active zones back in the 1960s, but nobody knew how neurons built such exact architecture without a molecular blueprint. Now, Kyoto University researchers reporting in Nature Nanotechnology have shown that two synaptic proteins—ELKS and RIM—organize themselves automatically using the same physics as synthetic block-copolymer plastics.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Biomaterials &amp;middot; &lt;a href="https://phys.org/news/2026-12-protein-clues-neurons-synapses.html"&gt;Phys.org (Kyoto University)&lt;/a&gt; &amp;middot; published 2026-12-19&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Every thought and movement depends on synapses releasing chemical neurotransmitters in milliseconds from nanometer-precise launchpads called active zones. Electron microscopes revealed neatly spaced patterns inside active zones back in the 1960s, but nobody knew how neurons built such exact architecture without a molecular blueprint. Now, Kyoto University researchers reporting in Nature Nanotechnology have shown that two synaptic proteins—ELKS and RIM—organize themselves automatically using the same physics as synthetic block-copolymer plastics.&lt;/p&gt;
+&lt;p&gt;When the team introduced ELKS and RIM into non-neuronal cells and imaged them with super-resolution microscopy, ELKS spontaneously formed regular dots spaced about 130 nanometers apart, each ringed by RIM—closely matching the periodic lattice seen in real synapses. The secret is simple phase physics: ELKS prefers to clump with ELKS and RIM with RIM, and the two mix poorly, yet a specific molecular link ties them together. Just like linked polymer chains in a block copolymer, that tug-of-war prevents full separation and forces them into repeating nanoscale patterns.&lt;/p&gt;
+&lt;p&gt;Tweaking the balance of ELKS and RIM—or adding other synaptic proteins—changed the lattice geometry, hinting that neurons can fine-tune their signaling machinery simply by adjusting protein ratios.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Figuring out how the full set of synaptic proteins and the underlying cell-membrane lipids shape the ELKS/RIM nanolattice inside living neurons, and harnessing these self-assembly rules to engineer programmable synthetic biomaterials.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hirokazu Sakamoto, Dr. Shimobayashi, and colleagues at Kyoto University (publishing in Nature Nanotechnology).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Expressing two proteins in non-neuronal cells cleanly isolates the block-copolymer mechanism, but real presynaptic active zones sit on curved, dynamic lipid membranes crowded with dozens of interacting proteins, calcium channels, and vesicles firing on millisecond timescales.&lt;/p&gt;
+&lt;h3&gt;Microscopy aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: 130 nanometers is smaller than the classical diffraction limit of visible light (roughly lambda / (2 * NA), about 200–250 nm for green light in a standard optical microscope). That&amp;#x27;s why ordinary light microscopes blur these synaptic dots together and why scientists had to wait for electron microscopy (in the 1960s) and modern super-resolution fluorescence microscopy to resolve the lattice inside cells.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-protein-clues-neurons-synapses.html"&gt;Phys.org (Kyoto University) - Protein self-assembly offers clues to how neurons build their synapses&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Webb spots a primordial galaxy, Hebe, brimming with the universe's first metal-free stars</title>
+      <link>https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/</link>
+      <guid isPermaLink="false">frontier-feed-jwst-hebe-population-iii-stars</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Space / Astrophysics</category>
+      <dc:creator>NASA Science (Webb Mission Team)</dc:creator>
+      <description>NASA's James Webb Space Telescope (JWST) has found compelling evidence of Population III stars—the universe's very first, 'pristine' generation of stars made almost entirely of hydrogen and helium, with less than 0.0001% heavier elements ('metals'). The stars sit inside Hebe, a primordial galaxy seen just 440 million years after the Big Bang that appears to orbit the massive early galaxy GN-z11.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Astrophysics &amp;middot; &lt;a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"&gt;NASA Science (Webb Mission Team)&lt;/a&gt; &amp;middot; published 2026-12-18&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;NASA&amp;#x27;s James Webb Space Telescope (JWST) has found compelling evidence of Population III stars—the universe&amp;#x27;s very first, &amp;#x27;pristine&amp;#x27; generation of stars made almost entirely of hydrogen and helium, with less than 0.0001% heavier elements (&amp;#x27;metals&amp;#x27;). The stars sit inside Hebe, a primordial galaxy seen just 440 million years after the Big Bang that appears to orbit the massive early galaxy GN-z11.&lt;/p&gt;
+&lt;p&gt;Three new papers (in Astronomy &amp;amp; Astrophysics Letters, MNRAS, and Astrophysical Journal Letters) analyze JADES and GA-NIFS observations showing strong helium and hydrogen emission with no detectable metal lines. Because metals normally help collapsing gas clouds cool and split into smaller stars, metal-free gas stays warmer and builds cosmic heavyweights: the team estimates Hebe&amp;#x27;s stars average more than 100 times the mass of the Sun and live only a few million years. They also found two star clusters in Hebe that appear to be at least 50% Population III stars—the first direct observational backing for the theory that the earliest stars formed in clusters.&lt;/p&gt;
+&lt;p&gt;The researchers tested and ruled out rival explanations for Hebe&amp;#x27;s bright glow, including hot Wolf-Rayet stars, a small accreting black hole inside Hebe, and radiation from GN-z11&amp;#x27;s distant supermassive black hole.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; NASA notes that Population III models are the best fit to Webb&amp;#x27;s spectra and the most likely explanation, but direct confirmation of the universe&amp;#x27;s first stars remains an active, closely scrutinized claim.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Definitively confirming Population III stars, pinning down their exact mass distribution, and learning how pockets of pristine gas survived unpolluted for 440 million years after the Big Bang to spark &amp;#x27;after-party&amp;#x27; first-star formation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hannah Übler (Max Planck Institute for Extraterrestrial Physics), Roberto Maiolino (University of Cambridge), Elka Rusta and Stefania Salvadori (University of Florence), and the JADES and GA-NIFS JWST teams.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; First-generation stars are extraordinarily distant, burn out in just a few million years, and formed during the opaque Era of Reionization; even with JWST&amp;#x27;s infrared spectrographs, proving a spectrum has truly zero metals and no hidden exotic source is at the edge of current sensitivity.&lt;/p&gt;
+&lt;h3&gt;Physics / astronomy aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: astronomers call every element heavier than helium a &amp;#x27;metal&amp;#x27; (even carbon and oxygen). Massive stars burn through their nuclear fuel vastly faster than the Sun—because a star&amp;#x27;s luminosity climbs much steeper than its mass, stars over 100 solar masses shine near the Eddington limit (where outward radiation pressure rivals gravity) and explode as supernovae in just a few million years, compared with the Sun&amp;#x27;s ~10-billion-year lifespan.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"&gt;NASA Science (Webb Mission Team) - Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>LHC physicists clinch an entire family of all-charm tetraquarks—and reignite a debate over what's inside</title>
+      <link>https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks</link>
+      <guid isPermaLink="false">frontier-feed-cms-all-charm-tetraquark-family</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / Particle physics</category>
+      <dc:creator>Science (AAAS)</dc:creator>
+      <description>Physicists at the Large Hadron Collider's Compact Muon Solenoid (CMS) detector have confirmed an entire family of three exotic four-quark particles—called tetraquarks—made of two charm quarks and two charm antiquarks. Published in Science Advances, the trio—X(6600), X(6900), and X(7100)—are the first full family of tetraquarks ever pinned down past particle physics' five-sigma discovery bar.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Particle physics &amp;middot; &lt;a href="https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks"&gt;Science (AAAS)&lt;/a&gt; &amp;middot; published 2026-12-18&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Physicists at the Large Hadron Collider&amp;#x27;s Compact Muon Solenoid (CMS) detector have confirmed an entire family of three exotic four-quark particles—called tetraquarks—made of two charm quarks and two charm antiquarks. Published in Science Advances, the trio—X(6600), X(6900), and X(7100)—are the first full family of tetraquarks ever pinned down past particle physics&amp;#x27; five-sigma discovery bar.&lt;/p&gt;
+&lt;p&gt;Under quantum chromodynamics (QCD), quarks carry three &amp;#x27;color&amp;#x27; charges (red, green, blue) that must cancel to colorless (&amp;#x27;white&amp;#x27;), which usually happens in threes (baryons like protons) or pairs (mesons). CMS collected 33% more collision data and used a data-&amp;#x27;parking&amp;#x27; strategy to temporarily save extra events before filtering, boosting its tetraquark sample by 3.6x. Each tetraquark vanishes in about one-quadrillionth of a nanosecond into two J/psi mesons, which then decay into easy-to-track muons. Quantum interference between the three mass peaks shows they share the same spin and symmetries—making them excited states of one underlying four-quark system.&lt;/p&gt;
+&lt;p&gt;The discovery immediately sharpened a theoretical fight over how those four quarks are arranged: CMS&amp;#x27;s mass spacing and peak widths look consistent with a &amp;#x27;diquark&amp;#x27; model (two charm quarks paired against two charm antiquarks), whereas critics argue diquark models are too flexible and that quantum mechanics likely mixes diquark and two-meson &amp;#x27;molecule&amp;#x27; structures together.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Determining the true internal architecture of tetraquarks—whether they are tightly bound diquark-antidiquark pairs, loosely bound &amp;#x27;molecules&amp;#x27; of two colorless mesons, or quantum mixtures where one configuration dominates over the other.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kai Yi (Nanjing Normal University) and the CMS collaboration at CERN, alongside QCD theorists including Luciano Maiani (Italy&amp;#x27;s National Institute for Nuclear Physics), Eric Swanson (University of Pittsburgh), and Pablo Ortega (University of Salamanca).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The strong force grows intensely nonlinear at quark-binding distances, tetraquarks decay in ~10^-24 seconds before any probe can image them, and rival theoretical models have enough adjustable parameters to fit similar mass spectra.&lt;/p&gt;
+&lt;h3&gt;Math / physics aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: &amp;#x27;five sigma&amp;#x27; means a signal is at least five standard deviations above background noise—roughly a 1-in-3.5-million probability of a random fluke. And a lifetime of 10^-24 seconds is so unimaginably brief that even traveling at the speed of light (3 x 10^8 m/s), a photon covers only 3 x 10^-16 meters before the tetraquark decays—less than the diameter of a single proton (~1.7 x 10^-15 meters).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks"&gt;Science (AAAS) - Scientists discover entire family of weird particles called tetraquarks&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>First-in-human PET scans light up senescent 'zombie' cells inside cancer tumors</title>
+      <link>https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer</link>
+      <guid isPermaLink="false">frontier-feed-pet-scans-detect-senescent-zombie-cells</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Biology / Medicine</category>
+      <dc:creator>Science (AAAS)</dc:creator>
+      <description>For the first time, researchers have used positron emission tomography (PET) scans to spot senescent—or 'zombie'—cells inside living people. Published in Cell, the study tackles a major blind spot in aging and cancer medicine: senescent cells stop dividing after DNA damage or stress (which helps block cancer), but when they linger instead of being cleared by the immune system, they leak inflammatory signals that damage organs and can even help tumors evade immune attack.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Medicine &amp;middot; &lt;a href="https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer"&gt;Science (AAAS)&lt;/a&gt; &amp;middot; published 2026-12-18&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;For the first time, researchers have used positron emission tomography (PET) scans to spot senescent—or &amp;#x27;zombie&amp;#x27;—cells inside living people. Published in Cell, the study tackles a major blind spot in aging and cancer medicine: senescent cells stop dividing after DNA damage or stress (which helps block cancer), but when they linger instead of being cleared by the immune system, they leak inflammatory signals that damage organs and can even help tumors evade immune attack.&lt;/p&gt;
+&lt;p&gt;Bernd Pichler&amp;#x27;s team at the University of Tübingen built a radioactive PET tracer targeted by beta-galactosidase, an enzyme that senescent cells produce in abundance. When senescent cells absorb the tracer, the enzyme slices it open so radioactive fragments stay trapped inside, making those cells glow on a PET/MRI scan. After mouse tests and a first-stage safety trial in healthy volunteers showed no side effects, the team scanned cancer patients who had received senescence-inducing therapies—starting with a pancreatic cancer patient and continuing into a multi-tumor stage-2 trial.&lt;/p&gt;
+&lt;p&gt;When surgeons later removed the patients&amp;#x27; tumors, lab pathology confirmed that the regions glowing brightest on the PET/MRI scans really were packed with senescent cells. Because clinical trials of &amp;#x27;senolytic&amp;#x27; drugs (which destroy zombie cells) are already underway for conditions from arthritis to Alzheimer&amp;#x27;s, doctors urgently need a noninvasive way to see who has them and whether treatments work.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Extending senescent-cell PET imaging beyond dense clumps in tumors to detect sparse, scattered senescent cells in noncancerous aging organs (brain, heart, muscles), and proving in clinical trials that the scan can guide senolytic therapy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Bernd Pichler and colleagues at the University of Tübingen (Cotton et al.), along with senescence and aging researchers including Jesus Gil (MRC Laboratory of Medical Sciences) and Nathan LeBrasseur (Mayo Clinic).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Treated tumors pack large concentrations of senescent cells into one small region, creating a clear PET signal; in normal aging tissues, senescent cells are rare and spread out, making them much harder to separate from background tracer signal.&lt;/p&gt;
+&lt;h3&gt;Physics / medical imaging aside&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: PET scanners rely on antimatter annihilation. The radioactive tracer emits positrons (anti-electrons); within a millimeter or two, each positron hits an electron and both convert completely into energy (E = mc^2) as two 511 keV gamma-ray photons flying off at 180 degrees. A ring of detectors catches both photons at the same nanosecond, pinpointing the line they came from to reconstruct a 3D map.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer"&gt;Science (AAAS) - PET scans can detect ‘zombie’ cells linked to aging and cancer&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -466,91 +559,6 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Trillions of microbes make thousands of molecules that interact with diet, age and each other; mouse brains are not human brains; and proving cause in people needs long studies, since diseases like Alzheimer&amp;#x27;s develop over decades. As Bhatt says, we still don&amp;#x27;t understand why most people get these diseases.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://med.stanford.edu/news/all-news/2026/12/is-your-gut-aging-your-brain--stanford-medicine-led-study-links-.html"&gt;Stanford Medicine - Is your gut aging your brain? Stanford Medicine-led study links microbiome with brain health and neurodegeneration&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>An immune weapon older than animals: bacteria fight viruses with the same tRNA-cutting proteins humans use</title>
-      <link>https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html</link>
-      <guid isPermaLink="false">frontier-feed-bacterial-schlafen-trna-phage-defence</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Biology / Immunity</category>
-      <dc:creator>phys.org (University of Central Florida)</dc:creator>
-      <description>Humans have antiviral proteins called Schlafens that fight viruses by cutting transfer RNA (tRNA), the adapter molecules a cell needs to build proteins. A study in Nature Microbiology (Perez Taboada et al., with UCF's Kirill Medvedev and the Nemudryi Lab at the University of Florida) shows bacteria use the same trick against bacteriophages, the viruses that infect bacteria.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Immunity &amp;middot; &lt;a href="https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html"&gt;phys.org (University of Central Florida)&lt;/a&gt; &amp;middot; published 2026-12-14&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Humans have antiviral proteins called Schlafens that fight viruses by cutting transfer RNA (tRNA), the adapter molecules a cell needs to build proteins. A study in Nature Microbiology (Perez Taboada et al., with UCF&amp;#x27;s Kirill Medvedev and the Nemudryi Lab at the University of Florida) shows bacteria use the same trick against bacteriophages, the viruses that infect bacteria.&lt;/p&gt;
-&lt;p&gt;Searching reference genomes, the team found 5,930 unique Schlafen-like proteins across 34 bacterial and four archaeal phyla. Two clues pointed to immunity: nearly 70% sit next to genes already known to fight viruses, and most are fused to partner parts that could sense a threat. Using database searches plus AI-predicted structures, they sorted them into 55 architectures, each pairing the same tRNA-cutting enzyme with a different partner, most probably sensors.&lt;/p&gt;
-&lt;p&gt;They tested seven systems in E. coli; two protected against phages. One worked in an unusual way: instead of destroying the virus&amp;#x27;s DNA or killing the cell, it chopped up tRNA, which both the cell and the virus need. The cell goes quiet, and the virus still finishes its cycle but leaves with 80% fewer copies.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Most of these 5,930 bacterial Schlafen-like systems are untested: what do the ~55 different sensor partners detect, and how do phages evolve to dodge them? The answers matter for phage therapy, where a bacterium&amp;#x27;s defense systems decide whether a treatment phage survives.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kirill Medvedev (University of Central Florida) and the Nemudryi Lab (University of Florida), among the many labs mapping bacterial anti-phage immune systems.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Only two of seven tested systems protected E. coli in the lab, so many may need a different host, a different phage, or conditions that are hard to recreate; and each system has to be built and tested one at a time.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html"&gt;phys.org (University of Central Florida) - Ancient virus-fighting system reveals a surprising connection between bacteria and humans&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>A chip that light can reprogram: EPFL writes, erases and rewrites a 'photonic molecule' with light alone</title>
-      <link>https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html</link>
-      <guid isPermaLink="false">frontier-feed-epfl-light-written-photonic-molecule-lithium-niobate</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Tech / Photonics</category>
-      <dc:creator>phys.org (EPFL)</dc:creator>
-      <description>Photonic chips steer light the way electronic chips steer electricity, but once made, many of their properties are fixed, and tuning them usually needs constant electrical or heat input. EPFL's Laboratory of Hybrid Photonics (led by Cristina Benea-Chelmus; first author Tianyi Zhang; published in Science Advances) found a way to program such a chip using light itself.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Tech / Photonics &amp;middot; &lt;a href="https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html"&gt;phys.org (EPFL)&lt;/a&gt; &amp;middot; published 2026-12-14&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Photonic chips steer light the way electronic chips steer electricity, but once made, many of their properties are fixed, and tuning them usually needs constant electrical or heat input. EPFL&amp;#x27;s Laboratory of Hybrid Photonics (led by Cristina Benea-Chelmus; first author Tianyi Zhang; published in Science Advances) found a way to program such a chip using light itself.&lt;/p&gt;
-&lt;p&gt;The trick uses photorefraction, where light changes a material&amp;#x27;s optical properties, normally seen as a nuisance. In a ring-shaped lithium niobate resonator (light circulates around a loop and only certain colors, the &amp;#x27;resonances&amp;#x27;, build up), the circulating light &amp;#x27;wrote&amp;#x27; a pattern into the crystal. That pattern linked different resonances so they behaved as one system, a &amp;#x27;photonic molecule&amp;#x27;, much as atoms join into a molecule with new properties.&lt;/p&gt;
-&lt;p&gt;The pattern could be written, erased and rewritten with light alone, and it lasts on the scale of an hour after the writing light is turned off. The team used it to tune the conversion of high-frequency millimeter-wave signals into optical signals, which could matter for future communications.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The programmed state fades within about an hour, so these light-written settings aren&amp;#x27;t yet stable enough for practical reconfigurable photonic chips or long-lived microwave-to-light converters.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Cristina Benea-Chelmus&amp;#x27;s HYLAB at EPFL; the researchers say future work could explore very low temperatures to make the settings last longer.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The same light-driven charge movement that writes the pattern also lets it relax away, so making it easy to write but slow to erase is a built-in trade-off; cooling may help but adds bulk and cost.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html"&gt;phys.org (EPFL) - Reconfigurable photonic device uses light to reprogram its own optical state&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>How electroconvulsive therapy may work: brain wiring first loosens, then rebuilds in patients who recover</title>
-      <link>https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html</link>
-      <guid isPermaLink="false">frontier-feed-ect-disrupt-potentiate-rewire-mri</guid>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Neuroscience / Medicine</category>
-      <dc:creator>Medical Xpress</dc:creator>
-      <description>Electroconvulsive therapy (ECT) is one of the most effective treatments for severe depression that doesn't respond to medication: under anesthesia, the brain is stimulated electrically to cause a brief, controlled seizure. Why it works has been poorly understood. Medical Xpress reports on a study in Molecular Psychiatry from Haukeland University Hospital and the University of Bergen (lead author Akihiro Takamiya, supervised by Leif Oltedal) that tested a 2021 idea called the 'Disrupt, Potentiate and Rewire' model.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Medicine &amp;middot; &lt;a href="https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html"&gt;Medical Xpress&lt;/a&gt; &amp;middot; published 2026-12-13&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Electroconvulsive therapy (ECT) is one of the most effective treatments for severe depression that doesn&amp;#x27;t respond to medication: under anesthesia, the brain is stimulated electrically to cause a brief, controlled seizure. Why it works has been poorly understood. Medical Xpress reports on a study in Molecular Psychiatry from Haukeland University Hospital and the University of Bergen (lead author Akihiro Takamiya, supervised by Leif Oltedal) that tested a 2021 idea called the &amp;#x27;Disrupt, Potentiate and Rewire&amp;#x27; model.&lt;/p&gt;
-&lt;p&gt;They scanned 22 people with depression receiving ECT and 15 similar-age volunteers, at four times: two hours before and after the first session, one to two weeks after the last session, and six months later. They used diffusion MRI with restriction spectrum imaging, which tracks how water moves through tissue to infer its microscopic structure.&lt;/p&gt;
-&lt;p&gt;Many regions, including the hippocampus, got larger after ECT, in a way more consistent with tissue remodeling than swelling. White-matter measures (the brain&amp;#x27;s wiring) appeared to weaken after a single session but strengthened over the course of treatment in patients who recovered, and changes in one white-matter measure were associated with symptom improvement. Takamiya compares it to strength training: exercise stresses muscle first, then repetition makes it stronger.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The study is small and the scans do not directly show new connections or prove that the changes cause recovery; the authors say their results are consistent with the model, not proof of it.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Why does a controlled seizure relieve depression, and why do some patients recover remarkably well while others don&amp;#x27;t?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Takamiya, Oltedal and colleagues in Bergen; the &amp;#x27;Disrupt, Potentiate and Rewire&amp;#x27; model was proposed by Ousdal and colleagues.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; MRI measures water movement, an indirect proxy for cells and connections; studies are small because ECT patients are few and repeated scanning is hard, and depression differs a lot between people.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html"&gt;Medical Xpress - Disrupt, then rewire: How electroconvulsive therapy may support the brain&amp;#x27;s reorganization&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>What sets off a hot flash: synchronized bursts of a small group of hypothalamus neurons drive temperature swings in mice</title>
-      <link>https://www.nature.com/articles/s41467-026-80277-2</link>
-      <guid isPermaLink="false">frontier-feed-kndy-neurons-hot-flush-bursts-mice</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Neuroscience</category>
-      <dc:creator>Nature Communications</dc:creator>
-      <description>Hot flushes affect millions of women during menopause, yet how the brain causes them is only partly understood. A Mass General Brigham and Harvard team led by Víctor Navarro, with mathematician Margaritis Voliotis (University of Exeter), recorded a group of hypothalamus cells called KNDy neurons (named for the signals they make: kisspeptin, neurokinin B and dynorphin) using fiber photometry, a light-based way to watch neuron activity, while telemetry tracked skin and core temperature in freely moving female mice (Nature Communications, published Dec. 12).</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience &amp;middot; &lt;a href="https://www.nature.com/articles/s41467-026-80277-2"&gt;Nature Communications&lt;/a&gt; &amp;middot; published 2026-12-12&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Hot flushes affect millions of women during menopause, yet how the brain causes them is only partly understood. A Mass General Brigham and Harvard team led by Víctor Navarro, with mathematician Margaritis Voliotis (University of Exeter), recorded a group of hypothalamus cells called KNDy neurons (named for the signals they make: kisspeptin, neurokinin B and dynorphin) using fiber photometry, a light-based way to watch neuron activity, while telemetry tracked skin and core temperature in freely moving female mice (Nature Communications, published Dec. 12).&lt;/p&gt;
-&lt;p&gt;Bursts of synchronized KNDy activity lined up with two-phase temperature swings in which skin and core temperature moved in opposite directions, mostly when sex hormones were low. Removing the ovaries disrupted temperature control and daily rhythms and made the coupling stronger. Silencing KNDy neurons with a chemogenetic switch raised skin temperature, showing they control blood flow in the skin. The approved hot-flash drug fezolinetant, which blocks the neurokinin-3 receptor, suppressed the bursts; surprisingly, activating that receptor also stopped the oscillations, by scrambling their timing.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is a mouse study. The work was partly supported by Astellas Pharma, which makes fezolinetant; the paper states Astellas had no role in design, analysis or the decision to publish.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Do the same synchronized KNDy bursts trigger hot flushes in women, and how does the timing of a neuron population, not just its overall activity level, control body temperature?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Víctor Navarro&amp;#x27;s lab at Mass General Brigham and Harvard Medical School, Margaritis Voliotis (University of Exeter) and the NIH-funded ROSA Center on women&amp;#x27;s health and aging.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; You cannot record these deep hypothalamus neurons directly in people, mouse temperature regulation differs from humans&amp;#x27;, and the finding that both blocking and activating the receptor stop the rhythm means simple &amp;#x27;more or less signal&amp;#x27; models won&amp;#x27;t explain it.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41467-026-80277-2"&gt;Nature Communications - Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
