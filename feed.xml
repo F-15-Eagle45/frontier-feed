@@ -5,35 +5,51 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:19:11 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:20:29 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: the biggest unsolved frontiers right now (Dec 21, 2026)</title>
-      <link>https://www.nature.com/articles/s42256-026-01337-2</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
+      <title>Open problems map: the biggest unsolved frontiers right now (Dec 22, 2026)</title>
+      <link>https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
-      <dc:creator>Nature Machine Intelligence</dc:creator>
+      <dc:creator>MIT News</dc:creator>
       <description>A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://www.nature.com/articles/s42256-026-01337-2"&gt;Nature Machine Intelligence&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News&lt;/a&gt; &amp;middot; published 2026-12-22&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;A one-page map of where the open questions are across the fields in this feed, built only from the items below and the sources they link. Use it as a table of contents: each line points to the item that explains it. This map is refreshed with every daily update.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Medicine: delivering RNA &amp;amp; CRISPR safely into whole-body muscle tissue&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Tuned MIT lipid nanoparticles hijacked blood-vessel &amp;#x27;gulping&amp;#x27; (macropinocytosis) to reach 70–90% of diseased mouse muscle fibers and restore up to 93% of normal strength via Cas9 exon skipping, but scaling safely to large animals and humans remains open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Luan N.M. Nguyen, Daniel Anderson, Robert Langer, and MIT&amp;#x27;s Koch Institute (see the MIT muscle-LNP item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Macropinocytosis is nonspecific, human muscle mass is vastly larger than in mice, and permanent in-body Cas9 editing demands strict checks on off-target cuts and organ distribution.&lt;/p&gt;
+&lt;h4&gt;Energy storage: making high-energy fluorine-graphite solid-state batteries practical&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Bromine and iodine redox mediators formed IBrF2 inside graphite to drop C–F binding energy from 6.3 eV to 0.1 eV and reach 840 Wh/kg (electrode mass) with 75% retention over 1,000 cycles at 0.33C, but fast-charging full cells remain to be proven.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Chunsheng Wang&amp;#x27;s group (University of Maryland) and Xueli Zheng&amp;#x27;s group (SLAC) (see the reversible fluorine battery item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Keeping reactive halogens stable against lithium metal anodes while improving fast-charge rates and minimizing capacity fade in full packaged cells is chemically demanding.&lt;/p&gt;
+&lt;h4&gt;Spaceflight &amp;amp; applied math: real-time fuel-optimal deep-space trajectory planning&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: Jacobian coloring nearly halved the time to solve multi-impulse Earth–Moon transfers without losing precision, but scaling to longer interplanetary routes, continuous low-thrust engines, and onboard emergency replanning is still open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Koya Yamamoto and colleagues at Texas A&amp;amp;M University (see the Jacobian coloring orbits item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Orbital mechanics is highly nonlinear, so verifying global fuel optimality without getting trapped in local minima gets harder as trajectories add variables and gravity assists.&lt;/p&gt;
+&lt;h4&gt;Neuroscience: turning rare psychiatric gene discoveries into brain mRNA therapies&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: A Mount Sinai mRNA therapy targeting the rare GRIA3 glutamate-receptor mutation reached broad mouse brain regions and normalized psychosis-like behavior, but human trials, cell-type targeting, and broader schizophrenia efficacy remain open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Nicole Simons, Alexander Charney, and colleagues at the Icahn School of Medicine at Mount Sinai (see the GRIA3 mRNA schizophrenia item).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Schizophrenia involves many genetic and environmental factors, and repeated brain mRNA dosing requires proving long-term safety, immune tolerance, and precise cell delivery in humans.&lt;/p&gt;
 &lt;h4&gt;Quantum computing: real-time neural decoders for full quantum logic&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: A parallel transformer-based neural decoder hit &amp;lt;1 μs/round throughput up to surface-code distance 25 on a single TPU v6e and beat conventional decoders on Zuchongzhi 3.2 (distance 7), but closed-loop real-time decoding during active fault-tolerant logic gates remains open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; A parallel transformer-based neural decoder hit &amp;lt;1 μs/round throughput up to surface-code distance 25 on a single TPU v6e and beat conventional decoders on Zuchongzhi 3.2 (distance 7), but closed-loop real-time decoding during active fault-tolerant logic gates remains open.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kai Zhang, Zhengzhong Yi, Zhengfeng Ji, Jianxin Chen, and teams at Tsinghua University, USTC, Pengcheng Laboratory, and Zhongguancun Laboratory (see the parallel neural QEC decoder item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Active quantum algorithms branch on measurement outcomes in real time, demanding ultra-low latency (not just throughput) under drifting hardware noise.&lt;/p&gt;
 &lt;h4&gt;Astrophysics: how 100+ solar-mass black holes form and why spin models disagree&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: LVK&amp;#x27;s GWTC-6.0 catalog added 100 new gravitational-wave detections (490 total), including eight ~100+ solar-mass remnants and six events with mild waveform-model discrepancies in black-hole spin.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; LVK&amp;#x27;s GWTC-6.0 catalog added 100 new gravitational-wave detections (490 total), including eight ~100+ solar-mass remnants and six events with mild waveform-model discrepancies in black-hole spin.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; The LIGO-Virgo-KAGRA Collaboration, including Patricia Schmidt and Geraint Pratten at the University of Birmingham (see the GWTC-6 gravitational-wave catalog item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; General-relativity waveform models use approximations that diverge slightly for heavy, wobbling black holes, and next-generation sensitivity (IR1 in 2027) will expose those modeling gaps even more sharply.&lt;/p&gt;
 &lt;h4&gt;Quantum materials: controlling phases passively with cavity &amp;#x27;light in the dark&amp;#x27;&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: &amp;#x27;Fluctuation engineering&amp;#x27; uses optical and nanoscale cavities to reshape quantum vacuum fluctuations and alter superconductivity or metal–insulator phases without lasers or pressure, but reconciling theory with experiment and proving device-ready stability remain open.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; &amp;#x27;Fluctuation engineering&amp;#x27; uses optical and nanoscale cavities to reshape quantum vacuum fluctuations and alter superconductivity or metal–insulator phases without lasers or pressure, but reconciling theory with experiment and proving device-ready stability remain open.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hope Bretscher (Boston College), Michael Sentef (Bremen), Dante Kennes (RWTH Aachen), Dmitri Basov and James McIver (Columbia), and the Max Planck–New York Center (see the fluctuation engineering item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Vacuum electromagnetic fluctuations are tiny, making genuine cavity-driven quantum phases hard to separate from heating or strain and hard to simulate with coupled electrons and photons.&lt;/p&gt;
 &lt;h4&gt;Neuroscience: conjuring rich concepts—not just pixels—for visual prostheses&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; New: NIMH researchers used AI-guided &amp;#x27;perceptography&amp;#x27; in monkey inferotemporal (IT) cortex to reconstruct hallucinated faces and plan a first human trial next year, but scaling beyond single concepts to safe, controllable everyday scenes is unsolved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; NIMH researchers used AI-guided &amp;#x27;perceptography&amp;#x27; in monkey inferotemporal (IT) cortex to reconstruct hallucinated faces and plan a first human trial next year, but scaling beyond single concepts to safe, controllable everyday scenes is unsolved.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Arash Afraz and Elia Shahbazi (NIMH), alongside commentators Michele Basso (University of Washington) and Itzhak Fried (UCLA) (see the IT-cortex visual prosthesis item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Higher-order visual areas encode individualized memories and concepts rather than a clean 2D pixel map, requiring massive trial counts to calibrate and untested multi-region human stimulation.&lt;/p&gt;
 &lt;h4&gt;Early cosmos: confirming the universe&amp;#x27;s very first metal-free stars&lt;/h4&gt;
@@ -52,22 +68,6 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Synaptic proteins ELKS and RIM self-assemble like block copolymers into 130-nm active-zone lattices, but how dozens of other synaptic proteins and membrane lipids coordinate in living neurons remains open.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hirokazu Sakamoto, Dr. Shimobayashi, and colleagues at Kyoto University (see the ELKS/RIM synapse self-assembly item).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Real presynaptic active zones sit on curved, dynamic lipid membranes packed with calcium channels and vesicles firing in milliseconds.&lt;/p&gt;
-&lt;h4&gt;Particle physics: taming muons for g-2 and future colliders&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; J-PARC&amp;#x27;s aerogel-cooled muon accelerator jumped 3x in energy and 200x in intensity, but reaching 200 MeV (&amp;gt;90% light speed) by ~2030 to make an independent muon g-2 measurement is still a 600x climb.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kazuhito Suzuki, Toru Iijima, and collaborators at Nagoya University, KEK, JAEA, University of Tokyo, and RIKEN (see the J-PARC muon accelerator item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Muons decay in ~2.2 microseconds at rest, so slowing them into a clean beam loses most of them before relativistic time dilation can kick in.&lt;/p&gt;
-&lt;h4&gt;Planetary science: confirming a real piece of the Moon&amp;#x27;s mantle&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Japan&amp;#x27;s SLIM lander spotted &amp;#x27;Dalmatian&amp;#x27;, a 30-cm olivine-rich rock near Shioli crater that may be lunar mantle, but remote spectroscopy isn&amp;#x27;t definitive proof.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Makiko Ohtake (Okayama University), JAXA&amp;#x27;s SLIM team, Eleanor Jennings (Birkbeck), and Clive Neal (Notre Dame) (see the SLIM lunar mantle item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Mantle rock lies beneath a thick crust and only reaches the surface via rare impacts; confirming origin requires returning physical samples to Earth labs.&lt;/p&gt;
-&lt;h4&gt;Bio-computing: turning 3D living neural circuits into learning systems&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; UIUC engineered 3D living neural circuits with epoxy axon bridges that run AND/OR/NOR gates at up to 98% accuracy, but they cannot yet learn or adapt on their own.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Qing Cao, Kai Zhang, and collaborators at the University of Illinois Urbana-Champaign (see the 3D living neural circuits item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Selectively tuning living synaptic weights (for example with optogenetics and microscale LEDs) while keeping neurons healthy on electronics is far harder than programming silicon.&lt;/p&gt;
-&lt;h4&gt;AI &amp;amp; science integrity: auditing millions of papers at scale&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; AI scans of 9 million papers flagged 740 containing pseudorandom-number-generator fingerprints, raising the challenge of verifying massive automated audits fairly.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Derik Kauffman (Blacklight), Dan Elton (Metascience Observatory), Matteo Lisi (Royal Holloway), and publishers Springer Nature, PLOS, Frontiers, and Taylor &amp;amp; Francis (see the AI PRNG audit item).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Automated scans find hundreds of leads overnight, but separating fraud, honest mistakes, and rare false positives still requires slow human verification.&lt;/p&gt;
 &lt;h4&gt;Cosmos: what is 95% of the universe?&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; The standard model of cosmology (Lambda-CDM) may be incomplete. A 20-year galaxy survey plus other data prefer a dark energy that is weakening over time, but only at about 3 sigma, short of the 5 sigma needed to claim a discovery. Separately, dark matter has still never been detected directly. New: Gaia&amp;#x27;s fourth data release found 23 more dormant black holes, the heaviest at 37 solar masses, which stellar theory struggles to explain. New: NASA&amp;#x27;s Roman Space Telescope released its first images on Dec. 7 (the largest over 10 billion pixels); its wide surveys are designed to probe dark energy and dark matter, but science results are still to come. New: a 3D dust map reveals 30 superbubbles breaking through the Milky Way&amp;#x27;s disk and suggests the Radcliffe Wave is a lineup of superbubbles rather than a real oscillation, reopening how much exploding stars shape the Galaxy&amp;#x27;s gas. New: Chandra and MUSE confirmed two supermassive black holes only 570 light-years apart about 2 billion years after the Big Bang, seen thanks to gravitational lensing; how such pairs shrink to merger distance is still open. New: simulations propose &amp;#x27;Planet X2&amp;#x27;, an Earth-class world 200+ AU from the Sun, to explain Sedna-like orbits; it is undetected, and Rubin&amp;#x27;s survey should test it.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dark Energy Survey and DESI collaborations, the Vera C. Rubin Observatory, and axion and &amp;#x27;ultralight dark matter&amp;#x27; hunters at Yale, DESY, TU Wien, Imperial College, Leiden and Kyoto (see the DES and ultralight dark matter items). Also the Gaia DPAC consortium (see the Gaia DR4 item). Also NASA Goddard, JPL, STScI and Caltech/IPAC (see the Roman first images item). Also Tao Wang, Haibo Yuan and collaborators (see the Milky Way superbubbles item). Also Dan Schwartz (CfA) and collaborators (see the Chandra black hole pair item). Also Patryk Sofia Lykawka and Jonti Horner (see the Planet X2 item).&lt;/p&gt;
@@ -95,14 +95,98 @@
 &lt;h3&gt;Math aside&lt;/h3&gt;
 &lt;p&gt;Quick contest-math link: a &amp;#x27;3 sigma&amp;#x27; result in a bell-curve (normal) model corresponds, by the one-sided convention physicists use, to a chance of about 1 in 740 of being a fluke, while &amp;#x27;5 sigma&amp;#x27; is about 1 in 3.5 million. That is why physicists treat the dark energy hint as exciting but not yet a discovery.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s42256-026-01337-2"&gt;Nature Machine Intelligence - Learning parallel decoding for real-time quantum error correction&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"&gt;Phys.org (University of Birmingham) - Gravitational wave discoveries reveal black hole mysteries&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html"&gt;Phys.org (Columbia University) - What is fluctuation engineering? How light in the dark can reshape materials&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people"&gt;Science (AAAS) - New brain-stimulation approach could create richer visual experiences for blind people&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"&gt;NASA Science (Webb Mission Team) - Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks"&gt;Science (AAAS) - Scientists discover entire family of weird particles called tetraquarks&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer"&gt;Science (AAAS) - PET scans can detect ‘zombie’ cells linked to aging and cancer&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-protein-clues-neurons-synapses.html"&gt;Phys.org (Kyoto University) - Protein self-assembly offers clues to how neurons build their synapses&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News - MIT engineers&amp;#x27; new nanoparticles could be used to treat muscular dystrophy&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>MIT engineers exploit blood-vessel 'gulping' to deliver RNA and CRISPR to diseased muscles</title>
+      <link>https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221</link>
+      <guid isPermaLink="false">frontier-feed-mit-lnp-macropinocytosis-dmd-rna</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Biology / Medicine</category>
+      <dc:creator>MIT News</dc:creator>
+      <description>Duchenne muscular dystrophy (DMD) is caused by mutations in the X-chromosome dystrophin gene—at 2.4 million base pairs, the longest gene in the human genome. Current viral gene therapies can trigger immune antibodies that block repeat dosing and are hard to manufacture at scale. Lipid nanoparticles (LNPs) avoid those issues, but getting LNPs out of the bloodstream and into skeletal muscle has long been a major barrier.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Medicine &amp;middot; &lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Duchenne muscular dystrophy (DMD) is caused by mutations in the X-chromosome dystrophin gene—at 2.4 million base pairs, the longest gene in the human genome. Current viral gene therapies can trigger immune antibodies that block repeat dosing and are hard to manufacture at scale. Lipid nanoparticles (LNPs) avoid those issues, but getting LNPs out of the bloodstream and into skeletal muscle has long been a major barrier.&lt;/p&gt;
+&lt;p&gt;MIT engineers led by Luan N.M. Nguyen, Daniel Anderson, and Robert Langer (publishing in PNAS) discovered a biological shortcut: in damaged, regenerating muscle, the endothelial cells lining blood-vessel walls actively ruffle their membranes to scoop passing fluid from the bloodstream—a nonspecific process called macropinocytosis—and ferry it into nearby muscle tissue. By tuning the size, lipid density, and charge of a 2025 LNP formulation so the particles circulate longer in the blood, the team gave those &amp;#x27;gulping&amp;#x27; vessel cells far more chances to grab them.&lt;/p&gt;
+&lt;p&gt;In DMD mice, the tuned LNPs got 70–90% of diseased muscle fibers to translate a test mRNA. The team then tested two therapies: biweekly mRNA encoding shortened micro-dystrophin, and a single injection of Cas9 mRNA designed for exon skipping (cutting out a mutated piece so the gene reframes itself). Both reduced muscle damage and restored strength and running speed up to 93% of normal levels, with the one-time Cas9 injection showing the greatest improvement.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Translating macropinocytosis-guided LNP delivery from mice to larger animals and humans, boosting muscle uptake further, and proving long-term safety of one-time CRISPR editing across the body&amp;#x27;s muscles (including heart and breathing muscles).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Luan N.M. Nguyen, Daniel Anderson, Robert Langer, and colleagues at MIT&amp;#x27;s Koch Institute and Institute for Medical Engineering and Science (funded in part by Sanofi and NCI).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Macropinocytosis is nonspecific, so particles also accumulate in other organs; human muscles are vastly larger than mouse muscles, and permanent in-body Cas9 editing requires strict verification against off-target cuts and immune reactions.&lt;/p&gt;
+&lt;h3&gt;Why exon skipping works (reading frames)&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: DNA is read in three-letter codons. A mutation that deletes or inserts a number of letters not divisible by 3 scrambles every codon downstream (a frameshift), halting protein production early. Exon skipping intentionally cuts out an entire exon whose length restores the multiple-of-3 reading frame—yielding a slightly shorter, but still functional, shock-absorbing dystrophin protein.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News - MIT engineers&amp;#x27; new nanoparticles could be used to treat muscular dystrophy&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Interhalogen mediators unlock rechargeable fluorine-graphite solid-state lithium batteries</title>
+      <link>https://www.nature.com/articles/s41563-026-02814-0</link>
+      <guid isPermaLink="false">frontier-feed-umd-slac-reversible-fluorine-solid-state-battery</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Materials / Energy</category>
+      <dc:creator>Nature Materials</dc:creator>
+      <description>Lithium–fluorinated-graphite (Li||CF1.1) batteries are famous for packing enormous energy density, which is why they are used in long-life primary (single-use) cells. Making them rechargeable has been nearly impossible: carbon–fluorine (C–F) and lithium–fluorine (Li–F) chemical bonds are so strong that tearing them apart during charging requires extreme voltages above 6.3 V that destroy the battery.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials / Energy &amp;middot; &lt;a href="https://www.nature.com/articles/s41563-026-02814-0"&gt;Nature Materials&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Lithium–fluorinated-graphite (Li||CF1.1) batteries are famous for packing enormous energy density, which is why they are used in long-life primary (single-use) cells. Making them rechargeable has been nearly impossible: carbon–fluorine (C–F) and lithium–fluorine (Li–F) chemical bonds are so strong that tearing them apart during charging requires extreme voltages above 6.3 V that destroy the battery.&lt;/p&gt;
+&lt;p&gt;Reporting in Nature Materials, Zeyi Wang, Tengrui Wang, Yijie Liu, Chunsheng Wang (University of Maryland) and Hongchang Hao and Xueli Zheng (SLAC National Accelerator Laboratory) broke that barrier in an all-solid-state battery using bromine (Br) and iodine (I) as redox mediators inside a halide catholyte (Li3.3Al0.8Nb0.2F5.7Br0.5I0.5). During charging, Br and I team up with fluorine inside graphite to form an interhalogen compound, IBrF2, instead of reactive F2 gas.&lt;/p&gt;
+&lt;p&gt;That chemical detour slashes the C–F binding energy from 6.3 eV down to 0.1 eV, boosts the discharge voltage from 2.4 V to 3.8 V, and drops the LiF oxidation voltage from &amp;gt;6.3 V to a manageable 4.1 V. The cathode achieved 99.6% initial Coulombic efficiency, 250 mAh/g capacity, 840 Wh/kg based on total electrode mass (catholyte, LiF, and carbon), and retained 75% of its capacity after 1,000 cycles at 0.33C.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Only the Nature Materials abstract and author metadata were publicly accessible (full article is paywalled); full-cell energy density (including lithium metal anode, solid separator, and packaging) and fast-charging or temperature limits were not independently verified from the full text.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Scaling reversible fluorine-conversion cathodes from lab electrode demonstrations to practical, fast-charging, long-lived commercial all-solid-state cells without capacity fade or halide degradation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Chunsheng Wang&amp;#x27;s group at the University of Maryland and Xueli Zheng&amp;#x27;s group at SLAC National Accelerator Laboratory, alongside solid-state battery teams worldwide.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Retaining 75% capacity at 0.33C (a 3-hour charge/discharge rate) still leaves room for faster cycling and less fade, while keeping reactive halogens (F, Br, I) chemically stable against lithium metal anodes and scalable manufacturing is notoriously difficult.&lt;/p&gt;
+&lt;h3&gt;Reading that wild chemical formula&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: In Li3.3Al0.8Nb0.2F5.7Br0.5I0.5, the decimal subscripts don&amp;#x27;t mean &amp;#x27;half an atom&amp;#x27;—they describe the average ratio of atoms in a doped crystal lattice (a solid solution where Al and Nb share sites, and F, Br, and I share anion sites). Meanwhile, IBrF2 is an &amp;#x27;interhalogen&amp;#x27;: a molecule built entirely from different Group 17 halogen elements bonded together.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41563-026-02814-0"&gt;Nature Materials - Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Jacobian coloring nearly halves the time to compute fuel-optimal Earth-to-Moon trajectories</title>
+      <link>https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html</link>
+      <guid isPermaLink="false">frontier-feed-tamu-jacobian-coloring-cislunar-orbits</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Space / Applied Math</category>
+      <dc:creator>Phys.org (Texas A&amp;M University)</dc:creator>
+      <description>Sending a spacecraft from Earth orbit to lunar orbit with minimal fuel requires choosing the exact timing, direction, and magnitude of multiple short engine burns (impulses). Flight planners typically use the 'multiple shooting' method, chopping a trajectory into many connected segments—which creates an optimization problem with thousands of variables.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Applied Math &amp;middot; &lt;a href="https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html"&gt;Phys.org (Texas A&amp;amp;M University)&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Sending a spacecraft from Earth orbit to lunar orbit with minimal fuel requires choosing the exact timing, direction, and magnitude of multiple short engine burns (impulses). Flight planners typically use the &amp;#x27;multiple shooting&amp;#x27; method, chopping a trajectory into many connected segments—which creates an optimization problem with thousands of variables.&lt;/p&gt;
+&lt;p&gt;To improve a candidate route, a solver must compute how nudging each variable changes the trajectory (its Jacobian matrix of derivatives). Normally, testing thousands of variables one by one forces the computer to re-simulate segments over and over. Texas A&amp;amp;M University Ph.D. student Koya Yamamoto and colleagues (publishing in Aerospace Science and Technology) applied a technique called Jacobian coloring to cislunar multi-impulse transfers.&lt;/p&gt;
+&lt;p&gt;Jacobian coloring groups variables whose effects do not overlap—just like coloring a graph so neighboring nodes never share a color—allowing the solver to evaluate all variables in the same color group simultaneously. The method nearly cut total computation time in half without losing any numerical precision, opening a path to faster mission planning, interplanetary trajectory design, and quicker emergency rerouting in deep space.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Extending fast, high-precision sparse-derivative trajectory solvers from cislunar multi-impulse transfers to longer interplanetary missions, continuous low-thrust engines, and real-time onboard emergency replanning.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Koya Yamamoto and colleagues at Texas A&amp;amp;M University (Aerospace Science and Technology, DOI 10.1016/j.ast.2026.113985), alongside astrodynamics groups at NASA and universities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Orbit optimization is highly nonlinear and sensitive to tiny numerical errors; verifying that a faster solver truly finds the global minimum-fuel path—not a nearby suboptimal local minimum—gets harder as trajectories add gravity assists and more variables.&lt;/p&gt;
+&lt;h3&gt;Calculus + graph theory under the hood&lt;/h3&gt;
+&lt;p&gt;General-knowledge context: A Jacobian matrix is a grid of partial derivatives where entry (i, j) measures how output i changes when you nudge input j. In multiple shooting, segment 1&amp;#x27;s burn only directly affects nearby segment boundaries, so most of the matrix is zeros (sparse). Graph coloring finds the minimum number of &amp;#x27;colors&amp;#x27; needed so no two columns that touch the same row share a color—letting one perturbation compute dozens of derivatives at once!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html"&gt;Phys.org (Texas A&amp;amp;M University) - New method nearly halves the time it takes to calculate fuel-saving routes between orbits&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Genetics-guided mRNA therapy reverses psychosis-like behavior in a GRIA3 schizophrenia mouse model</title>
+      <link>https://www.mountsinai.org/about/newsroom/2026/researchers-develop-experimental-mrna-therapy-for-schizophrenia</link>
+      <guid isPermaLink="false">frontier-feed-mount-sinai-gria3-mrna-schizophrenia</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Neuroscience / Medicine</category>
+      <dc:creator>Mount Sinai Newsroom</dc:creator>
+      <description>Most antipsychotic drugs for schizophrenia still act on biological pathways targeted for decades, leaving many patients with hard-to-treat symptoms. Even though large genetic studies have linked many genes to schizophrenia, turning those genetic clues into actual new therapies has been stubbornly difficult.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Medicine &amp;middot; &lt;a href="https://www.mountsinai.org/about/newsroom/2026/researchers-develop-experimental-mrna-therapy-for-schizophrenia"&gt;Mount Sinai Newsroom&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Most antipsychotic drugs for schizophrenia still act on biological pathways targeted for decades, leaving many patients with hard-to-treat symptoms. Even though large genetic studies have linked many genes to schizophrenia, turning those genetic clues into actual new therapies has been stubbornly difficult.&lt;/p&gt;
+&lt;p&gt;Researchers at the Icahn School of Medicine at Mount Sinai (first author Nicole Simons and senior author Alexander Charney, scheduled for publication in Biological Psychiatry) scanned the Mount Sinai biobank and found a family with multiple members carrying a rare causal mutation in GRIA3, an X-chromosome gene encoding a subunit of AMPA glutamate receptors. Correcting the mutation in lab-grown brain cells derived from affected family members boosted GRIA3 activity, confirming its biological impact.&lt;/p&gt;
+&lt;p&gt;The team then built an experimental mRNA therapy to restore GRIA3 function. In preclinical mouse tests, the therapy reached broad areas of the brain, and at the highest dose tested it normalized abnormal psychosis-like behavioral activity. Because disrupted glutamate and AMPA-receptor signaling is implicated in schizophrenia more broadly, the authors suggest the strategy could eventually reach beyond carriers of this single rare mutation.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Moving genetics-guided brain mRNA therapy from a mouse proof-of-concept into safe, effective human clinical trials—and testing whether boosting AMPA-receptor signaling helps patients who do not carry the rare GRIA3 mutation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Nicole Simons, Alexander Charney, and colleagues at the Jeff and Lisa Blau Adolescent Consultation Center for Resilience and Treatment, Icahn School of Medicine at Mount Sinai.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The experimental treatment has not yet been tested in people; researchers still need to map exactly which brain cells receive the mRNA, test repeated dosing and immune responses, and prove long-term safety across the blood–brain barrier in a complex, polygenic disorder.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.mountsinai.org/about/newsroom/2026/researchers-develop-experimental-mrna-therapy-for-schizophrenia"&gt;Mount Sinai Newsroom - Researchers Develop Experimental mRNA Therapy for Schizophrenia&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -469,98 +553,6 @@
 &lt;p&gt;General-knowledge context: the 3D epoxy axon bridges solve the exact same routing problem that multi-layer printed circuit boards (PCBs) solve with vias and stacked copper layers so traces can cross without shorting. And demonstrating NOR is especially cool in digital logic: NOR is a &amp;#x27;universal gate&amp;#x27;, meaning any Boolean function—even an entire CPU—can theoretically be built from NOR gates alone.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://matse.illinois.edu/news/93849"&gt;University of Illinois Urbana-Champaign (MatSE) - First 3D-wired living neural circuits capable of performing accurate logic computation&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Superconductivity near water's freezing point: three teams confirm a lanthanum-scandium-hydrogen record, but only under crushing pressure</title>
-      <link>https://www.nature.com/articles/d41586-026-04102-y</link>
-      <guid isPermaLink="false">frontier-feed-la-sc-h-superconductor-270k-three-teams</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Physics / materials</category>
-      <dc:creator>Nature</dc:creator>
-      <description>A superconductor carries electric current with zero resistance, but every practical one today (in MRI machines and particle colliders) must be chilled with complex cryogenics. On Dec. 16, three independent teams reported in Nature a compound of lanthanum, scandium and hydrogen that superconducts at about 270 kelvin, roughly -3 °C, beating the previous lanthanum-hydrogen record (Nature puts it at 260 K, Science News at about 250 K). One team (Guangtao Liu and colleagues at Jilin University) sometimes saw it persist up to 287 K, about 14 °C, though the other groups did not.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / materials &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-04102-y"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-12-16&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;A superconductor carries electric current with zero resistance, but every practical one today (in MRI machines and particle colliders) must be chilled with complex cryogenics. On Dec. 16, three independent teams reported in Nature a compound of lanthanum, scandium and hydrogen that superconducts at about 270 kelvin, roughly -3 °C, beating the previous lanthanum-hydrogen record (Nature puts it at 260 K, Science News at about 250 K). One team (Guangtao Liu and colleagues at Jilin University) sometimes saw it persist up to 287 K, about 14 °C, though the other groups did not.&lt;/p&gt;
-&lt;p&gt;The catch: the material only forms, and only superconducts, when squeezed between two diamond tips to pressures millions of times higher than sea-level air, so it has no practical use. Its value is as proof of principle: a 2024 theory prediction by Yanming Ma&amp;#x27;s group said adding scandium to lanthanum hydride should raise the temperature, and experiment confirmed it. Because the specks are too tiny to show the classic Meissner effect (expelling magnetic fields), all three teams instead showed that a magnetic field lowers the transition temperature; Xiaoli Huang&amp;#x27;s team also swapped hydrogen for heavier deuterium and saw the transition drop, as expected for this type of superconductivity. A third team (Mark Guo, Max Planck Institute for the Structure and Dynamics of Matter) carved samples with an ion beam to make the process more reproducible.&lt;/p&gt;
-&lt;p&gt;Why the fuss over replication: earlier this decade Ranga Dias&amp;#x27;s room-temperature claims were found to involve data fabrication, so the field now demands independent confirmation, which is what these three papers provide.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The Nature research papers are paywalled; details here come from the Nature News and Science News reports. The groups&amp;#x27; X-ray data point to differing possible crystal structures.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Can a superconductor work near room temperature at ordinary pressure? Hydrides prove high temperatures are possible, but nobody knows how to keep that hydrogen &amp;#x27;cage&amp;#x27; structure stable without a diamond anvil, and the exact crystal structure of the new compound is still disputed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Xiaoli Huang&amp;#x27;s and Guangtao Liu&amp;#x27;s groups at Jilin University, Mark Guo&amp;#x27;s group at the Max Planck Institute for the Structure and Dynamics of Matter in Hamburg, theorists such as Yanming Ma, Eva Zurek (University at Buffalo) and Lilia Boeri (Sapienza University of Rome).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Samples are micrometre specks made by hand and laser-heated under extreme pressure, so even repeating each other&amp;#x27;s results is hard; and the hydrogen-rich structures that give high temperatures tend to fall apart once the pressure is released.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04102-y"&gt;Nature - Superconductors achieve temperature milestone after decades&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"&gt;Science News - A new superconductor works near zero degrees Celsius&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Rubin finds 66 asteroids spinning too fast to survive, including a 2.5 km rock that turns every 4.18 minutes</title>
-      <link>https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/</link>
-      <guid isPermaLink="false">frontier-feed-rubin-superfast-rotator-asteroids-66</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Space / planetary defense</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>Most big asteroids are thought to be 'rubble piles', loose boulders held together only by their own weak gravity, like DART's target Dimorphos. That idea came with a rule of thumb: anything bigger than about 150 to 200 metres cannot spin faster than once every 2.2 hours, or it would fling itself apart. Quanta reports that in early images from the Vera C. Rubin Observatory, Dmitrii Vavilov, Sarah Greenstreet (University of Washington) and Siegfried Eggl (University of Illinois) found 66 asteroids beating that 'spin barrier', almost all larger than 150 m. Two are giants: one about 2 km long spins every 5.34 minutes, and one 2.5 km across spins every 4.18 minutes, the largest ultrafast rotator ever found.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Space / planetary defense &amp;middot; &lt;a href="https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-16&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Most big asteroids are thought to be &amp;#x27;rubble piles&amp;#x27;, loose boulders held together only by their own weak gravity, like DART&amp;#x27;s target Dimorphos. That idea came with a rule of thumb: anything bigger than about 150 to 200 metres cannot spin faster than once every 2.2 hours, or it would fling itself apart. Quanta reports that in early images from the Vera C. Rubin Observatory, Dmitrii Vavilov, Sarah Greenstreet (University of Washington) and Siegfried Eggl (University of Illinois) found 66 asteroids beating that &amp;#x27;spin barrier&amp;#x27;, almost all larger than 150 m. Two are giants: one about 2 km long spins every 5.34 minutes, and one 2.5 km across spins every 4.18 minutes, the largest ultrafast rotator ever found.&lt;/p&gt;
-&lt;p&gt;Their colours suggest the two giants are C-types, carbon-rich bodies that spacecraft samples show can be as crumbly as &amp;#x27;cappuccino foam&amp;#x27;. To hold together they must be strong, so one idea is that they are shards from the metal- and rock-layered interiors of early differentiated protoplanets like Vesta, smashed apart in ancient collisions.&lt;/p&gt;
-&lt;p&gt;This matters for planetary defense. DART pushed Dimorphos further than expected because the impact blasted off a spray of rubble that acted like a rocket. Ramming a solid, fast-spinning rock would throw off less material, giving a weaker push, so it might need several impactors.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The 66 rotators are reported in a preprint, not yet a peer-reviewed paper.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; What are these superfast rotators made of inside, and where did they come from? The answer decides whether the &amp;#x27;most asteroids are rubble piles&amp;#x27; picture holds and how hard a dangerous asteroid would be to deflect.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Dmitrii Vavilov and Sarah Greenstreet (University of Washington), Siegfried Eggl (University of Illinois Urbana-Champaign), Sabina Raducan (Free University of Brussels), Federica Spoto (Harvard-Smithsonian Center for Astrophysics), Sean Stokes (Lawrence Livermore National Laboratory) and the Rubin Observatory survey.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; From Earth, an asteroid is a dot whose brightness flickers as it spins; its interior can only be inferred, and a definitive answer needs a spacecraft visit. Rubin is forecast to find 3.7 million new main-belt asteroids, so many more such cases are coming.&lt;/p&gt;
-&lt;h3&gt;Physics tie-in (general knowledge, not from the source)&lt;/h3&gt;
-&lt;p&gt;For a loose pile held only by gravity, a surface rock flies off when the spin&amp;#x27;s needed centripetal acceleration ω²R exceeds gravity GM/R². With M = (4/3)πR³ρ the radius cancels, giving a minimum period T = √(3π/(Gρ)). For ρ ≈ 2,000 kg/m³ that is about 2.3 hours, which is why the barrier is roughly the same for all sizes, and why a 4-minute spin needs real cohesive strength.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"&gt;Quanta Magazine - These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don&amp;#x27;t They?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Saskemycin: a TB-killing antibiotic from Saskatchewan farm soil hits a ribosome pocket no other drug uses</title>
-      <link>https://www.nature.com/articles/d41586-026-04104-w</link>
-      <guid isPermaLink="false">frontier-feed-saskemycin-tb-ribosome-antibiotic</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Biology / medicine</category>
-      <dc:creator>Nature</dc:creator>
-      <description>Tuberculosis still kills more than a million people a year, and curing it takes months of multiple drugs. Gerry Wright's team at McMaster University screened about 4,000 compounds made by bacteria and found one, from a Streptomyces strain in soil collected more than 20 years ago from a wheat field near Regina, Saskatchewan, that stops mycobacteria at a concentration of just 0.001%. Nature reports it was 1,000 times more potent than other candidates tested. They named it saskemycin (Nature, Dec. 16).</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / medicine &amp;middot; &lt;a href="https://www.nature.com/articles/d41586-026-04104-w"&gt;Nature&lt;/a&gt; &amp;middot; published 2026-12-16&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Tuberculosis still kills more than a million people a year, and curing it takes months of multiple drugs. Gerry Wright&amp;#x27;s team at McMaster University screened about 4,000 compounds made by bacteria and found one, from a Streptomyces strain in soil collected more than 20 years ago from a wheat field near Regina, Saskatchewan, that stops mycobacteria at a concentration of just 0.001%. Nature reports it was 1,000 times more potent than other candidates tested. They named it saskemycin (Nature, Dec. 16).&lt;/p&gt;
-&lt;p&gt;It has a strange cobra- or tadpole-like shape: a head of four sugars and a long tail of unusual lipids and other groups. Cryo-electron microscopy showed the head wedging into a pocket of the bacterial ribosome, the protein-building machine, where the genetic code is read; no clinical antibiotic binds there. The ribosome swings into place over each incoming tRNA &amp;#x27;courier&amp;#x27; but can&amp;#x27;t grip it, so no proteins get made. Science News explains why it is so selective: in nearly every other bacterium a common enzyme puts a chemical tag in that pocket that pushes the drug aside, but mycobacteria lack that enzyme, which also leaves TB few routes to resistance. It did not harm human cells or gut-microbiome strains in lab tests.&lt;/p&gt;
-&lt;p&gt;The big problem: the long, positively charged tail is the kind of feature that collects in and damages kidneys, and Wright says the compound killed mice in unpublished experiments. Because the tail mainly helps the drug get into cells, the team has made a shorter-tailed version they hope is safer.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Can saskemycin&amp;#x27;s toxicity be engineered out while keeping its potency, turning a lab &amp;#x27;unicorn&amp;#x27; into a short, gut-friendly TB treatment? More broadly, can the abandoned strategy of grinding up soil microbes still find whole new antibiotic classes?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gerry Wright&amp;#x27;s lab at McMaster University; structural biologists such as Matthieu Gagnon (University of Texas Medical Branch); reviewers and antibiotic chemists such as Paul Hergenrother (University of Illinois Urbana-Champaign).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Changing the tail could also change how well the drug gets into mycobacteria, and any new version must pass animal safety and efficacy tests before human trials, a process that takes years. Antimicrobial resistance contributes to roughly five million deaths a year, so the stakes are high.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-04104-w"&gt;Nature - Potent antibiotic that targets tuberculosis-causing bacteria found in farmer&amp;#x27;s field&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"&gt;Science News - A lucky soil sample yields a potent new antibiotic against TB&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>An AI model predicts a new superconductor's temperature, and the crystal hits it: PtPb3Bi at 2.98 K</title>
-      <link>https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html</link>
-      <guid isPermaLink="false">frontier-feed-ai-gp-tc-superconductor-ptpb3bi</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Materials / AI</category>
-      <dc:creator>Phys.org (Cornell University)</dc:creator>
-      <description>Physicists still have no general rule for how cold a crystal must be before it superconducts (carries current with zero resistance), or whether it will at all. Cornell University reports, via Phys.org, that a machine-learning model trained on a century of experimental data gave chemists a target that worked. The study is published in Nature Materials.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Materials / AI &amp;middot; &lt;a href="https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html"&gt;Phys.org (Cornell University)&lt;/a&gt; &amp;middot; published 2026-12-16&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Physicists still have no general rule for how cold a crystal must be before it superconducts (carries current with zero resistance), or whether it will at all. Cornell University reports, via Phys.org, that a machine-learning model trained on a century of experimental data gave chemists a target that worked. The study is published in Nature Materials.&lt;/p&gt;
-&lt;p&gt;The hard part was turning a crystal into numbers a computer can use. A chemical formula is not enough: diamond and graphite are both pure carbon, but graphite conducts and diamond insulates, because the atoms are arranged differently. The Cornell team described each atom&amp;#x27;s neighborhood step by step: a single atom, then a bonded pair, then the angle made by three atoms, recording properties like distances and how the neighbors&amp;#x27; chemistry differs, and tallying them across the crystal into &amp;#x27;graphlet histograms&amp;#x27;. A statistical model called GP-Tc, trained on these patterns and measured transition temperatures, estimates whether a crystal will superconduct, at what temperature, and how uncertain that estimate is.&lt;/p&gt;
-&lt;p&gt;When they asked what the model had learned, 4 of its 67 features were enough to predict the transition temperature nearly as well, including for copper- and iron-based superconductors whose electron pairing is still debated. The strongest clue was how much the electron affinity (how readily an atom accepts an extra electron) differs between neighboring atoms, and how far apart they sit.&lt;/p&gt;
-&lt;p&gt;Searching about 185,000 known inorganic crystal structures, the team found more than 1,000 materials predicted to superconduct above 10 K with no previous report of superconductivity. Princeton chemist Leslie Schoop&amp;#x27;s group grew one, a compound of platinum, lead and bismuth predicted at 2.93 K; it measured 2.98 K. Swapping platinum for gold, palladium or rhodium then gave three more superconductors in the same family. The model also correctly predicted the range for a nickel oxide superconductor it had never seen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The confirmed materials superconduct only a few degrees above absolute zero. The 1,000+ higher-temperature candidates are predictions; the team says it does not know whether any are &amp;#x27;hidden gems&amp;#x27;.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; There is still no theory that predicts superconductivity from a crystal&amp;#x27;s structure, and how electrons pair in whole families (like copper- and iron-based superconductors) is unresolved. The open hope is a reliable, explainable way to find superconductors that work at much higher temperatures.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Eun-Ah Kim&amp;#x27;s NSF AI Materials Institute at Cornell (Omri Lesser, Aaditya Panigrahi and colleagues), Natalie Maus (MIT) and Jacob Gardner (UPenn) on the model, and Leslie Schoop&amp;#x27;s lab at Princeton growing candidates; the model has a public web interface so any lab can test crystals.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Superconductors have mostly been found by accident in a vast space of possible materials; training data are scattered across tens of thousands of papers; and every prediction still needs a chemist to actually grow the crystal and measure it, which is slow.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html"&gt;Phys.org (Cornell University) - Chemical clue leads custom AI model to new family of superconductors&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
