@@ -5,50 +5,94 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:23:17 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:21:46 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 25, 2026)</title>
-      <link>https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0800</pubDate>
+      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 26, 2026)</title>
+      <link>https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
-      <dc:creator>Phys.org (Michigan Medicine)</dc:creator>
+      <dc:creator>Phys.org (Kindai University)</dc:creator>
       <description>This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"&gt;Phys.org (Michigan Medicine)&lt;/a&gt; &amp;middot; published 2026-12-25&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University)&lt;/a&gt; &amp;middot; published 2026-12-26&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
 &lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;h4&gt;Accessible tech gaps anyone can build on — Cities &amp;amp; Accessibility: overconfident VLMs on sidewalk audits&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; MIT Senseable City Lab tested 4 VLMs on 514 Seoul sidewalk photos with field ground truth: uncalibrated 90% intervals covered only 17–47% of real measurements and missed up to 96% of the most self-consistent predictions; cross-slope intervals were too wide for legal thresholds and pavement grades collapsed to A–E.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; MIT Senseable City Lab, Project Sidewalk, and OpenSidewalks.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Single 2D photos lack metric scale and fine tilt accuracy. Builder angle: combine the released 514-image dataset or a phone&amp;#x27;s IMU/LiDAR with open-source split conformal calibration in Python to flag truly inaccessible sidewalks honestly.&lt;/p&gt;
-&lt;h4&gt;Accessible tech gaps anyone can build on — Water &amp;amp; Infrastructure: quiet longitudinal leaks in plastic pipes&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; In a 60 m pressurized MDPE pipe study, leak acoustic power varied by 5 orders of magnitude; real drilled holes were 1,000× quieter than valve-nozzle lab simulators, and longitudinal slits—the most common failure in plastic water mains—produced the weakest acoustic signals of all.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; University of Sheffield and Northumbrian Water Ltd.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Plastic pipes damp high frequencies and joints create standing-wave reflections outside 132–764 Hz. Builder angle: use Sheffield&amp;#x27;s open ORDA dataset to test coherence/cross-correlation DSP in Python, or wire two MEMS/piezo sensors to a Pi Pico or ESP32 on a PVC benchtop rig.&lt;/p&gt;
-&lt;h4&gt;Accessible tech gaps anyone can build on — Sensing, Bioacoustics &amp;amp; Software (from Dec 24)&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Three more ready-to-build gaps from the current feed: (1) cheap air-quality gas sensors whose NO₂/CO calibrations drift after ~6 months and fail across sites (R² ≤ 0.28); (2) fitting accurate birdsong classifiers onto an ESP32-S3&amp;#x27;s tiny RAM/compute budget (BioDCASE 2026 Task 3); and (3) reliably checking whether scholarly PDFs are actually usable by blind screen-reader users.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Queen Mary Univ. of London / IPN, BioDCASE 2026 organizers, and accessibility researchers (arXiv:2509.18965).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each has open data, cheap hardware (ESP32 / Pi Pico), or open Python tooling where careful engineering—drift detection, quantization/pruning, or hybrid layout+heuristic PDF validators—can make a real dent.&lt;/p&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Agriculture &amp;amp; Embedded IoT: the 1,745× LoRaWAN sleep-current gap&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Controlled outdoor traces comparing STM32WL and Arduino MKR WAN 1310 (anchored in a 2-year-8-month AgriTrust farm deployment) found both delivered 27/27 ACKed packets, yet WAN1310 drew 104 µA in sleep vs. 59.6 nA on STM32WL (~1,745× higher), proving standby leakage—not radio TX—dominates multi-year sensor battery life.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Newcastle University (National Edge AI Hub) and open-hardware agricultural sensing builders.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Dev-board regulators, LEDs, and modem stacks quietly leak microamps 24/7. Builder angle: use the open Zenodo dataset (10.5281/zenodo.20136328) to build a Python battery-life model, or profile and power-gate a Pi Pico / STM32WL sensor node to hunt down microamp leaks.&lt;/p&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Food Systems &amp;amp; Cold-Chain Logistics: single-sensor stalls on Raspberry Pi 4 fog ML&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; In the first real-world fog deployment for fresh-produce cold storage (South African apple warehouse), a Raspberry Pi 4 predicted temperature within ~0.2 °C in 555 ms offline—but triggering inference on one supplementary Netvox sensor created a single point of failure that halted forecasting whenever that sensor dropped out.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; University of the Western Cape (Cape Town) and cold-chain IoT engineers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Real warehouses have asynchronous sensor clocks and dropped LoRaWAN packets that simulations hide. Builder angle: prototype an offline MQTT + Python fog pipeline with watchdog timers and missing-sensor fallback/imputation so one dead sensor never blinds a cold room.&lt;/p&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Cities, Water, Sensing, Bioacoustics &amp;amp; Software (Dec 24–25 feed)&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Five more ready-to-build gaps in the current feed: (1) overconfident VLMs missing Seoul sidewalk field measurements up to 96% of the time (MIT Senseable City Lab); (2) quiet longitudinal slits in pressurized plastic water pipes (Univ. of Sheffield); (3) cheap air-quality gas sensors drifting after ~6 months; (4) fitting accurate birdsong classifiers on an ESP32-S3 (BioDCASE 2026); and (5) reliably auditing scholarly PDF accessibility.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; MIT Senseable City Lab, Univ. of Sheffield / Northumbrian Water, Queen Mary Univ. of London, BioDCASE 2026, and accessibility researchers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; All have open datasets, affordable microcontrollers, or open Python stacks where careful engineering—conformal calibration, DSP, drift correction, quantization, or hybrid validators—can make a real difference.&lt;/p&gt;
+&lt;h4&gt;Neglected real-world problems being fixed — Energy &amp;amp; Grid / Space Weather: 6-hour solar-storm warnings for power grids&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Power grid operators need 2–3 hours of advance warning to protect transformers and pipelines from severe CMEs, but L1 satellites only give ~1 hour. ESA&amp;#x27;s 30-kg, €25M HENON CubeSat will test a distant retrograde orbit 12–24M km from Earth for up to 6 hours&amp;#x27; warning—but covers only ~3 months/year alone.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; ESA (Roger Walker), Imperial College London (Jonathan Eastwood), and NOAA space-weather forecasters.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Continuous protection requires a multi-satellite deep-space constellation with miniature ion propulsion and autonomous onboard alerts. Builder angle: simulate Sun–Earth three-body distant retrograde orbits in Python to size a year-round warning constellation.&lt;/p&gt;
 &lt;h4&gt;Neglected real-world problems being fixed — Marine Conservation: Hawaiʻi&amp;#x27;s mystery &amp;#x27;velcro&amp;#x27; red alga&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Chondria tumulosa is blanketing remote coral reefs in Papahānaumokuākea with football-field mats, cloning from drifting fragments, and hitching rides on ghost nets—while its true Pacific origin and safe containment methods remain unresolved.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; University of Hawaiʻi at Mānoa (Spalding, Sherwood, Marko, Nichols), Papahānaumokuākea sanctuary managers (Hauk), and USFWS.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; You can&amp;#x27;t spray or bulldoze an ocean sanctuary, and hauling infested ghost nets to Oʻahu risks spreading it. Builder angle: NOAA current-drift modeling to target eDNA sampling, or lightweight reef-photo segmentation to track mat spread.&lt;/p&gt;
-&lt;h4&gt;Deep-science frontier gaps — Energy &amp;amp; Biochemistry: harnessing active methane-making enzymes&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Researchers finally captured the 3D atomic structure of active methyl-coenzyme M reductase (MCR) by sealing green crystals in oxygen-free quartz tubes, revealing a single water molecule at its nickel center and a &amp;#x27;protein quake&amp;#x27; when oxygen steals one electron.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; University of Michigan Medical School, SLAC (SSRL &amp;amp; LCLS), and Lawrence Berkeley National Laboratory.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Turning an atomic snapshot into safe livestock methane inhibitors or room-temperature methane-synthesis catalysts requires mastering ultra-reactive oxygen-sensitive nickel chemistry.&lt;/p&gt;
-&lt;h4&gt;Deep-science frontier gaps — Synthetic Biology, Quantum, Materials &amp;amp; Neuroscience (recent feed)&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Scaling engineered bacteria that convert broken-down plastic waste into food ingredients (MIT); scaling nondestructive Rydberg-polariton quantum readout (MIT); bringing near-0 °C lanthanum–scandium hydride superconductivity down from crushing gigapascal pressures (MPG); and mapping how neocortical plateau potentials drive one-shot adult learning (MIT).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; MIT, Max Planck Institute for Chemistry, NASA Roman Coronagraph team, and global collaborators.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each breakthrough clears a decades-old experimental barrier while opening hard scaling, pressure, or real-world deployment bottlenecks.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Chondria tumulosa is blanketing remote Papahānaumokuākea reefs with cloning mats and riding drifting ghost nets, while its native Pacific origin and safe containment remain unresolved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; University of Hawaiʻi at Mānoa, Papahānaumokuākea sanctuary managers, and USFWS.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; You can&amp;#x27;t spray or bulldoze a marine sanctuary, and hauling infested ghost nets to Oʻahu risks spreading it. Builder angle: NOAA current-drift modeling for eDNA targeting or lightweight reef-photo segmentation.&lt;/p&gt;
+&lt;h4&gt;Deep-science frontier gaps — Physics / Photonics, Energy / Biochemistry &amp;amp; recent breakthroughs&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Turning single-molecule laser-color electron switching (0.6 nm separation on C₆₀ at 415 vs. 390 nm, Shizuoka/Kindai/RIKEN) into cascaded molecular circuits; turning active MCR methane-enzyme snapshots (Michigan/SLAC) into livestock methane inhibitors or room-temperature catalysts; plus scaling plastic-to-food engineered bacteria (MIT), Rydberg-polariton quantum readout (MIT), and near-0 °C hydride superconductors (MPG).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Shizuoka Univ., Kindai Univ., RIKEN, Univ. of Michigan, SLAC, MIT, and Max Planck Institute for Chemistry.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each clears a major experimental barrier while opening hard scaling, pressure, oxygen-sensitivity, or circuit-integration bottlenecks.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"&gt;Phys.org (Michigan Medicine) - X-rays capture first atomic snapshot of key methane-making enzyme in its active state&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://biographic.com/the-hunt-for-red-algae/"&gt;bioGraphic - The Hunt for Red Algae&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.17882"&gt;arXiv (MIT Senseable City Lab) - Can VLMs Reliably Assess Sidewalk Accessibility Attributes from Pedestrian-Level Imagery?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.mdpi.com/1424-8220/26/14/4325"&gt;Sensors (MDPI) — University of Sheffield - Calibrated Acoustic Leak Signatures in Pressurised Plastic Water Pipes: A Laboratory Analysis&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University) - Changing laser color redirects electrons from a single molecule without moving the beam&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum - Guarding the Planet from Solar Storms&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.14732"&gt;arXiv (Newcastle University) - Energy-Aware LoRaWAN Design for Long-Lived Agricultural Sensing: Insights from a Multi-Year Deployment and Controlled Platform Comparison&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.14036"&gt;arXiv (University of the Western Cape) - Real-World Deployment and Performance Characterisation of Fog-Based Deep Learning for Cold-Chain Temperature Prediction over LoRaWAN&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Accessible tech gap: a 1,745× sleep-current disparity shows why remote farm sensors die early—and why radio power isn't the whole story</title>
+      <link>https://arxiv.org/abs/2609.14732</link>
+      <guid isPermaLink="false">frontier-feed-accessible-gap-lorawan-agriculture-sleep-current-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Accessible tech gap / Agriculture &amp; Embedded IoT</category>
+      <dc:creator>arXiv (Newcastle University)</dc:creator>
+      <description>Remote farm sensors—tracking soil, weather, or livestock miles from wall outlets—rely on long-range, low-power LoRaWAN radios so batteries can last years without field maintenance. Yet in a preprint published September 13, 2026 (arXiv:2609.14732), Newcastle University researchers Carl Dickinson, Shishir Nagaraja, and Chuadhry Mujeeb Ahmed show why picking a LoRaWAN board alone does not guarantee multi-year battery life.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Accessible tech gap / Agriculture &amp;amp; Embedded IoT &amp;middot; &lt;a href="https://arxiv.org/abs/2609.14732"&gt;arXiv (Newcastle University)&lt;/a&gt; &amp;middot; published 2026-12-26&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Remote farm sensors—tracking soil, weather, or livestock miles from wall outlets—rely on long-range, low-power LoRaWAN radios so batteries can last years without field maintenance. Yet in a preprint published September 13, 2026 (arXiv:2609.14732), Newcastle University researchers Carl Dickinson, Shishir Nagaraja, and Chuadhry Mujeeb Ahmed show why picking a LoRaWAN board alone does not guarantee multi-year battery life.&lt;/p&gt;
+&lt;p&gt;Anchoring their study in the real-world AgriTrust deployment (which has run MKR WAN1310-based &amp;#x27;Squirrel Box&amp;#x27; agricultural nodes for 2 years and 8 months), the team ran controlled outdoor confirmed-uplink tests comparing an Arduino MKR WAN 1310 against an STM32WL node across nine combinations of data rate (DR0, DR3, DR5) and payload size (15, 30, 45 bytes), with three repetitions each. Both boards delivered 27/27 acknowledged packets cleanly, so reliability wasn&amp;#x27;t the issue.&lt;/p&gt;
+&lt;p&gt;The shock was in the current traces. STM32WL used less energy per transmission cycle (0.0350–0.3550 J vs. 0.0698–0.5662 J on WAN1310), but radio bursts are brief while sleep lasts almost all day. In sleep mode, the STM32WL drew just 59.6 nanoamps, whereas the MKR WAN 1310 drew 104 microamps—roughly 1,745 times higher. Because standby leakage runs 24/7, board-level sleep architecture and power-tree overheads dominate long-term battery life far more than radio transmission energy alone.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is an arXiv preprint characterizing two specific boards at one ~100 m outdoor site under confirmed-uplink Class A operation; the authors emphasize it is a controlled platform characterization, not a universal ranking across all firmware stacks or sites.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Designing genuinely multi-year, low-cost agricultural IoT nodes where hidden board leakage, voltage regulators, and firmware/modem wakeups don&amp;#x27;t quietly drain the battery between brief radio transmissions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Carl Dickinson, Shishir Nagaraja, and Chuadhry Mujeeb Ahmed (School of Computing, Newcastle University / National Edge AI Hub), plus open-hardware agricultural sensing projects.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Hobbyist and off-the-shelf development boards often include USB bridges, LEDs, inefficient voltage regulators, or modem stack quirks that leave microamps leaking continuously—and most benchmarks only measure radio TX/RX energy rather than full system-level sleep + sensing + harvesting budgets. Builder angle: the authors released their full measurement dataset on Zenodo (DOI: 10.5281/zenodo.20136328). Without needing a PhD, a student tinkerer can build an open-source Python battery-lifetime calculator from those traces—or wire an INA219/Nordic PPK2-style current profiler to a Raspberry Pi Pico or STM32WL/ESP32 sensor node to hunt down microamp leaks (cut LEDs, disable pull-ups, power-gate sensors with a MOSFET) and test how small a solar cell or AA battery pack can survive 3+ years.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.14732"&gt;arXiv (Newcastle University) - Energy-Aware LoRaWAN Design for Long-Lived Agricultural Sensing: Insights from a Multi-Year Deployment and Controlled Platform Comparison&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Accessible tech gap: fog-based cold-chain temperature prediction works on a Raspberry Pi 4—until a single auxiliary sensor stalls the pipeline</title>
+      <link>https://arxiv.org/abs/2609.14036</link>
+      <guid isPermaLink="false">frontier-feed-accessible-gap-cold-chain-fog-ml-pi4-resilience-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Accessible tech gap / Food Systems &amp; Cold-Chain Logistics</category>
+      <dc:creator>arXiv (University of the Western Cape)</dc:creator>
+      <description>Roughly a third of all food produced globally is lost or wasted, and fresh fruits and vegetables make up nearly half of that loss—often because short temperature excursions in cold storage ruin shelf life before anyone notices. In a preprint published September 15, 2026 (arXiv:2609.14036), University of the Western Cape researchers Jeremiah Taguta, Jean Frederic Isingizwe Nturambirwe, and Clement Nthambazale Nyirenda report what they describe as the first real-world deployment of a fog-based machine learning system for fresh-produce cold-chain temperature forecasting, tested inside a South African apple cold-storage facility with induced cold-chain breaks.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Accessible tech gap / Food Systems &amp;amp; Cold-Chain Logistics &amp;middot; &lt;a href="https://arxiv.org/abs/2609.14036"&gt;arXiv (University of the Western Cape)&lt;/a&gt; &amp;middot; published 2026-12-26&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Roughly a third of all food produced globally is lost or wasted, and fresh fruits and vegetables make up nearly half of that loss—often because short temperature excursions in cold storage ruin shelf life before anyone notices. In a preprint published September 15, 2026 (arXiv:2609.14036), University of the Western Cape researchers Jeremiah Taguta, Jean Frederic Isingizwe Nturambirwe, and Clement Nthambazale Nyirenda report what they describe as the first real-world deployment of a fog-based machine learning system for fresh-produce cold-chain temperature forecasting, tested inside a South African apple cold-storage facility with induced cold-chain breaks.&lt;/p&gt;
+&lt;p&gt;Instead of sending LoRaWAN sensor readings to a distant cloud (where outages or latency delay alerts), the team ran a stacked LSTM-GRU neural network entirely on a local Raspberry Pi 4 with zero cloud dependency. Predicting one sampling interval ahead, the Pi 4 achieved a mean absolute error of 0.1972 °C (~0.2 °C) at roughly 0.2 kWh per day (~0.7 Wh per prediction), delivering forecasts in 555 milliseconds—dominated by local networking rather than model math. To keep alerts interpretable without wasting CPU, it only computed SHAP feature explanations when a cold-chain break was predicted (adding 28% CPU, comfortably within the Pi 4&amp;#x27;s headroom).&lt;/p&gt;
+&lt;p&gt;Crucially, running in a real warehouse exposed an engineering flaw that earlier simulations completely missed: the pipeline worked through internet outages and recovered autonomously from infrastructure faults, yet inference was triggered by the arrival of readings from a supplementary Netvox sensor. Whenever that one auxiliary sensor went offline, the entire prediction pipeline halted—even while the main environmental sensor was still streaming valid temperature data.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is an arXiv preprint (v2, Sept 15, 2026) evaluated in a single apple cold-storage facility with induced breaks; commercial multi-room cold chains and asynchronous multi-sensor fusion remain future work.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Building fault-tolerant, offline-first edge/fog forecasting pipelines for food and vaccine cold chains that handle asynchronously arriving LoRaWAN sensors and degrade gracefully when any individual sensor drops out.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Jeremiah Taguta, Jean Frederic Isingizwe Nturambirwe, and Clement Nthambazale Nyirenda (University of the Western Cape, Cape Town, South Africa), and cold-chain IoT teams worldwide.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Real warehouses suffer patchy Wi-Fi, battery-powered sensors reporting on drifting clocks, and dropped LoRaWAN packets. A model trained on tidy synchronized tables breaks the moment one stream stalls or arrives late. Builder angle: you can prototype a resilient open-source fog pipeline on a Raspberry Pi (or even a Pi Zero 2 W / laptop) using MQTT + SQLite + a lightweight Python time-series model—replacing single-sensor triggers with watchdog timeouts, missing-feature masking/imputation, and graceful fallback alerts so a dead auxiliary sensor never blinds a cold room.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.14036"&gt;arXiv (University of the Western Cape) - Real-World Deployment and Performance Characterisation of Fog-Based Deep Learning for Cold-Chain Temperature Prediction over LoRaWAN&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -92,6 +136,29 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Plastic pipe walls absorb high-frequency leak noise rapidly, leaving weak low-frequency vibrations that drown in urban background noise and get distorted by reflections from pipe joints and bends. Builder angle: the team released their calibrated acceleration spectra openly in the University of Sheffield&amp;#x27;s ORDA repository; a student or hardware tinkerer can download the open data to test coherence-based denoising, cross-correlation localization, or matched-filter classifiers in Python, or clamp two cheap MEMS accelerometers/piezo pickups to a Raspberry Pi Pico or ESP32 on a garden-hose or PVC test rig to experiment with real-time leak localization under synthetic background noise.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.mdpi.com/1424-8220/26/14/4325"&gt;Sensors (MDPI) — University of Sheffield - Calibrated Acoustic Leak Signatures in Pressurised Plastic Water Pipes: A Laboratory Analysis&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Changing laser color redirects electrons from a single C₆₀ molecule across 0.6 nanometers without moving the beam</title>
+      <link>https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html</link>
+      <guid isPermaLink="false">frontier-feed-shizuoka-kindai-riken-c60-laser-color-electron-switch-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / Photonics &amp; Computing</category>
+      <dc:creator>Phys.org (Kindai University)</dc:creator>
+      <description>Today's computer chips pack more switches by shrinking transistors and placing them side by side—a strategy running into atomic-scale limits. In a study published in Nature Communications and reported by Phys.org on December 24, 2026, researchers led by Hirofumi Yanagisawa at Shizuoka University, together with Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing, showed a different way: fitting multiple ultrafast switches inside a single molecule and selecting which one fires using only the color of a laser.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Photonics &amp;amp; Computing &amp;middot; &lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University)&lt;/a&gt; &amp;middot; published 2026-12-24&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Today&amp;#x27;s computer chips pack more switches by shrinking transistors and placing them side by side—a strategy running into atomic-scale limits. In a study published in Nature Communications and reported by Phys.org on December 24, 2026, researchers led by Hirofumi Yanagisawa at Shizuoka University, together with Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing, showed a different way: fitting multiple ultrafast switches inside a single molecule and selecting which one fires using only the color of a laser.&lt;/p&gt;
+&lt;p&gt;The team aimed ultrashort laser pulses at a single fullerene molecule (C₆₀, 60 carbon atoms arranged like a soccer ball) perched at the apex of a sharp metal tip, without ever moving the beam. At a wavelength of 415 nanometers, electrons escaping the molecule formed an oval ring on the detector. Shifting the laser slightly to 390 nanometers switched the detector pattern into two distinct lobes; tuning back to 415 nanometers restored the ring.&lt;/p&gt;
+&lt;p&gt;Comparing the measured patterns with quantum simulations, the team estimated that the two emission regions producing the lobes sit only about 0.6 nanometers apart—smaller than a single nanometer. Changing photon energy favors different quantum states inside the molecule, and because those states have different 3D shapes, electrons naturally exit from different parts of the same molecule. Ultrashort optical electron emission can operate 1,000 to 1 million times faster than conventional electronic switches, and if different molecules respond to different wavelengths, one beam could even address individual molecules selectively.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Turning a laboratory single-molecule photoemission switch on a sharp metal tip into a scalable, repeatable multi-switch molecular computing element that can cascade signals between molecules.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hirofumi Yanagisawa (Shizuoka University), Hirotaka Kitoh-Nishioka (Kindai University), Neill Lambert (RIKEN Center for Quantum Computing), and ultrafast nano-optics groups worldwide.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Demonstrating wavelength-controlled electron emission from one C₆₀ molecule on a tip in a vacuum setup is a long way from wiring many molecules together, reading out sub-nanometer electron exits reliably at scale, and building compact tunable ultrashort laser sources. As Yanagisawa notes, we are not about to do fast calculations with a single molecule yet—the challenge is turning quantum state selection into usable circuit components.&lt;/p&gt;
+&lt;h3&gt;Math / physics context&lt;/h3&gt;
+&lt;p&gt;Context: A shift from 415 nm to 390 nm corresponds to a photon energy change of E = hc/λ from about 2.99 eV to 3.18 eV—just ~0.19 eV of extra energy, yet enough to select a differently shaped molecular orbital and shift the electron birth site by ~0.6 nm.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University) - Changing laser color redirects electrons from a single molecule without moving the beam&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -211,6 +278,28 @@
 &lt;p&gt;Context: dicarboxylic acids have a carboxyl group (-COOH) at both ends of a carbon chain. Shorter chains are much more water-soluble than long plastic polymers, which lets bacterial enzymes pull them straight into the citric acid cycle—the same central energy hub your own cells use.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"&gt;MIT News - MIT engineers turn plastic waste into food ingredients&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Guarding power grids from solar storms: ESA's 30-kg HENON CubeSat will test a 6-hour early warning from a distant retrograde orbit</title>
+      <link>https://spectrum.ieee.org/guarding-from-solar-storms</link>
+      <guid isPermaLink="false">frontier-feed-ieee-spectrum-esa-henon-cubesat-solar-storm-grid-warning-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Energy &amp; Grid / Space Weather</category>
+      <dc:creator>IEEE Spectrum</dc:creator>
+      <description>When the Sun blasts out a coronal mass ejection (CME)—a huge cloud of magnetized plasma that takes about three days to reach Earth—forecasters can see it leave, but they still cannot tell how dangerous it will be until it almost arrives. As IEEE Spectrum reported on December 23, 2026, a CME's damage to power grids, oil pipelines, GPS, and satellites depends heavily on the orientation of its magnetic field: whether the cloud slides harmlessly past Earth's magnetosphere or breaks through and induces destructive currents in Earth's crust and high-voltage transformers.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Energy &amp;amp; Grid / Space Weather &amp;middot; &lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum&lt;/a&gt; &amp;middot; published 2026-12-23&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;When the Sun blasts out a coronal mass ejection (CME)—a huge cloud of magnetized plasma that takes about three days to reach Earth—forecasters can see it leave, but they still cannot tell how dangerous it will be until it almost arrives. As IEEE Spectrum reported on December 23, 2026, a CME&amp;#x27;s damage to power grids, oil pipelines, GPS, and satellites depends heavily on the orientation of its magnetic field: whether the cloud slides harmlessly past Earth&amp;#x27;s magnetosphere or breaks through and induces destructive currents in Earth&amp;#x27;s crust and high-voltage transformers.&lt;/p&gt;
+&lt;p&gt;You cannot read a CME&amp;#x27;s magnetic-field direction from a photograph of the Sun; a spacecraft has to fly through the plasma and measure it in situ. Today&amp;#x27;s sentinel satellites—like NOAA&amp;#x27;s SOLAR-1 and DSCOVR—sit at the Sun–Earth Lagrange point 1 (L1), about 1.5 million km from Earth, which gives grid operators at best one hour of warning. Imperial College London space physicist Jonathan Eastwood notes that power grid operators need at least 2 to 3 hours to take protective action.&lt;/p&gt;
+&lt;p&gt;To close that overlooked infrastructure gap without spending ~€250 million (~$280 million) on a conventional deep-space probe, the European Space Agency is preparing HENON—a 30-kilogram, 200-watt CubeSat built for about €25 million. Piggybacking on an Ariane 6 rocket alongside the Plato exoplanet mission, HENON will become the first CubeSat to leave the Earth–Moon system using only its own miniaturized xenon gridded ion thruster, spending just over a year spiraling into a &amp;#x27;distant retrograde orbit&amp;#x27; (first described by Michel Hénon in 1969) 12 to 24 million km from Earth. Carrying a magnetometer, energetic particle flux telescope, and Faraday Cup Analyzer, it will sample passing CMEs up to 6 hours before impact for about three months each year.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; HENON is a technology demonstrator scheduled to launch in 2027, and ESA&amp;#x27;s Roger Walker emphasizes its alerts will not be used for official space-weather forecasting; continuous year-round coverage would require a constellation of satellites in distant retrograde orbits.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Providing continuous, reliable 2–6 hour in-situ magnetic-field warnings of Earth-directed CMEs so electric utilities can shield transformers and pipelines before geomagnetic currents hit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Roger Walker and the European Space Agency (ESA) In-Orbit Technology Demonstration &amp;amp; Validation Division, Jonathan Eastwood&amp;#x27;s instrument team at Imperial College London, and NOAA space-weather forecasters.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A single spacecraft in a distant retrograde orbit only sits directly upstream between the Sun and Earth for roughly three months per year, and miniature CubeSat propulsion, radiation-hardened onboard processing, and deep-space radio links have never been proven together at 12–24 million km. Builder angle: a student programmer can simulate Sun–Earth circular restricted three-body trajectories in Python to reproduce Hénon&amp;#x27;s distant retrograde orbit and calculate the minimum number of phased satellites needed to guarantee year-round upstream CME warning.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum - Guarding the Planet from Solar Storms&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -416,99 +505,6 @@
 &lt;p&gt;General-knowledge context: In Li3.3Al0.8Nb0.2F5.7Br0.5I0.5, the decimal subscripts don&amp;#x27;t mean &amp;#x27;half an atom&amp;#x27;—they describe the average ratio of atoms in a doped crystal lattice (a solid solution where Al and Nb share sites, and F, Br, and I share anion sites). Meanwhile, IBrF2 is an &amp;#x27;interhalogen&amp;#x27;: a molecule built entirely from different Group 17 halogen elements bonded together.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41563-026-02814-0"&gt;Nature Materials - Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Jacobian coloring nearly halves the time to compute fuel-optimal Earth-to-Moon trajectories</title>
-      <link>https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html</link>
-      <guid isPermaLink="false">frontier-feed-tamu-jacobian-coloring-cislunar-orbits</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Space / Applied Math</category>
-      <dc:creator>Phys.org (Texas A&amp;M University)</dc:creator>
-      <description>Sending a spacecraft from Earth orbit to lunar orbit with minimal fuel requires choosing the exact timing, direction, and magnitude of multiple short engine burns (impulses). Flight planners typically use the 'multiple shooting' method, chopping a trajectory into many connected segments—which creates an optimization problem with thousands of variables.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Applied Math &amp;middot; &lt;a href="https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html"&gt;Phys.org (Texas A&amp;amp;M University)&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Sending a spacecraft from Earth orbit to lunar orbit with minimal fuel requires choosing the exact timing, direction, and magnitude of multiple short engine burns (impulses). Flight planners typically use the &amp;#x27;multiple shooting&amp;#x27; method, chopping a trajectory into many connected segments—which creates an optimization problem with thousands of variables.&lt;/p&gt;
-&lt;p&gt;To improve a candidate route, a solver must compute how nudging each variable changes the trajectory (its Jacobian matrix of derivatives). Normally, testing thousands of variables one by one forces the computer to re-simulate segments over and over. Texas A&amp;amp;M University Ph.D. student Koya Yamamoto and colleagues (publishing in Aerospace Science and Technology) applied a technique called Jacobian coloring to cislunar multi-impulse transfers.&lt;/p&gt;
-&lt;p&gt;Jacobian coloring groups variables whose effects do not overlap—just like coloring a graph so neighboring nodes never share a color—allowing the solver to evaluate all variables in the same color group simultaneously. The method nearly cut total computation time in half without losing any numerical precision, opening a path to faster mission planning, interplanetary trajectory design, and quicker emergency rerouting in deep space.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Extending fast, high-precision sparse-derivative trajectory solvers from cislunar multi-impulse transfers to longer interplanetary missions, continuous low-thrust engines, and real-time onboard emergency replanning.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Koya Yamamoto and colleagues at Texas A&amp;amp;M University (Aerospace Science and Technology, DOI 10.1016/j.ast.2026.113985), alongside astrodynamics groups at NASA and universities.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Orbit optimization is highly nonlinear and sensitive to tiny numerical errors; verifying that a faster solver truly finds the global minimum-fuel path—not a nearby suboptimal local minimum—gets harder as trajectories add gravity assists and more variables.&lt;/p&gt;
-&lt;h3&gt;Calculus + graph theory under the hood&lt;/h3&gt;
-&lt;p&gt;General-knowledge context: A Jacobian matrix is a grid of partial derivatives where entry (i, j) measures how output i changes when you nudge input j. In multiple shooting, segment 1&amp;#x27;s burn only directly affects nearby segment boundaries, so most of the matrix is zeros (sparse). Graph coloring finds the minimum number of &amp;#x27;colors&amp;#x27; needed so no two columns that touch the same row share a color—letting one perturbation compute dozens of derivatives at once!&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html"&gt;Phys.org (Texas A&amp;amp;M University) - New method nearly halves the time it takes to calculate fuel-saving routes between orbits&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Genetics-guided mRNA therapy reverses psychosis-like behavior in a GRIA3 schizophrenia mouse model</title>
-      <link>https://www.mountsinai.org/about/newsroom/2026/researchers-develop-experimental-mrna-therapy-for-schizophrenia</link>
-      <guid isPermaLink="false">frontier-feed-mount-sinai-gria3-mrna-schizophrenia</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Neuroscience / Medicine</category>
-      <dc:creator>Mount Sinai Newsroom</dc:creator>
-      <description>Most antipsychotic drugs for schizophrenia still act on biological pathways targeted for decades, leaving many patients with hard-to-treat symptoms. Even though large genetic studies have linked many genes to schizophrenia, turning those genetic clues into actual new therapies has been stubbornly difficult.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Neuroscience / Medicine &amp;middot; &lt;a href="https://www.mountsinai.org/about/newsroom/2026/researchers-develop-experimental-mrna-therapy-for-schizophrenia"&gt;Mount Sinai Newsroom&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Most antipsychotic drugs for schizophrenia still act on biological pathways targeted for decades, leaving many patients with hard-to-treat symptoms. Even though large genetic studies have linked many genes to schizophrenia, turning those genetic clues into actual new therapies has been stubbornly difficult.&lt;/p&gt;
-&lt;p&gt;Researchers at the Icahn School of Medicine at Mount Sinai (first author Nicole Simons and senior author Alexander Charney, scheduled for publication in Biological Psychiatry) scanned the Mount Sinai biobank and found a family with multiple members carrying a rare causal mutation in GRIA3, an X-chromosome gene encoding a subunit of AMPA glutamate receptors. Correcting the mutation in lab-grown brain cells derived from affected family members boosted GRIA3 activity, confirming its biological impact.&lt;/p&gt;
-&lt;p&gt;The team then built an experimental mRNA therapy to restore GRIA3 function. In preclinical mouse tests, the therapy reached broad areas of the brain, and at the highest dose tested it normalized abnormal psychosis-like behavioral activity. Because disrupted glutamate and AMPA-receptor signaling is implicated in schizophrenia more broadly, the authors suggest the strategy could eventually reach beyond carriers of this single rare mutation.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Moving genetics-guided brain mRNA therapy from a mouse proof-of-concept into safe, effective human clinical trials—and testing whether boosting AMPA-receptor signaling helps patients who do not carry the rare GRIA3 mutation.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Nicole Simons, Alexander Charney, and colleagues at the Jeff and Lisa Blau Adolescent Consultation Center for Resilience and Treatment, Icahn School of Medicine at Mount Sinai.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The experimental treatment has not yet been tested in people; researchers still need to map exactly which brain cells receive the mRNA, test repeated dosing and immune responses, and prove long-term safety across the blood–brain barrier in a complex, polygenic disorder.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.mountsinai.org/about/newsroom/2026/researchers-develop-experimental-mrna-therapy-for-schizophrenia"&gt;Mount Sinai Newsroom - Researchers Develop Experimental mRNA Therapy for Schizophrenia&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>A parallel neural-network decoder keeps up with quantum errors in under a microsecond per round</title>
-      <link>https://www.nature.com/articles/s42256-026-01337-2</link>
-      <guid isPermaLink="false">frontier-feed-tsinghua-ustc-parallel-neural-qec-decoder</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-      <category>AI / Quantum computing</category>
-      <dc:creator>Nature Machine Intelligence</dc:creator>
-      <description>Quantum computers are notoriously noisy: physical qubits flip or lose phase constantly, so fault-tolerant machines bundle many physical qubits into a single 'logical' qubit using an error-correcting code such as the surface code. Every microsecond or so, the hardware measures error clues called syndromes, and a classical 'decoder' must deduce which qubits went wrong before errors pile up faster than they can be fixed.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;AI / Quantum computing &amp;middot; &lt;a href="https://www.nature.com/articles/s42256-026-01337-2"&gt;Nature Machine Intelligence&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Quantum computers are notoriously noisy: physical qubits flip or lose phase constantly, so fault-tolerant machines bundle many physical qubits into a single &amp;#x27;logical&amp;#x27; qubit using an error-correcting code such as the surface code. Every microsecond or so, the hardware measures error clues called syndromes, and a classical &amp;#x27;decoder&amp;#x27; must deduce which qubits went wrong before errors pile up faster than they can be fixed.&lt;/p&gt;
-&lt;p&gt;Neural-network decoders like AlphaQubit already beat traditional human-designed decoding algorithms on accuracy, because they learn subtle hardware noise patterns directly from data. The catch has been speed: AlphaQubit was trained to output one single global logical correction bit for an entire run rather than local physical corrections, which prevented it from being split into overlapping &amp;#x27;sliding windows&amp;#x27; that decode a continuous syndrome stream in parallel.&lt;/p&gt;
-&lt;p&gt;In Nature Machine Intelligence, Kai Zhang, Zhengzhong Yi, Zhengfeng Ji, Jianxin Chen, and colleagues at Tsinghua University, the University of Science and Technology of China (USTC), Pengcheng Laboratory, and Zhongguancun Laboratory report a recurrent, transformer-based neural decoder designed for parallel window decoding. Their network still outputs a single bit, but it is trained using labels built from a consistent set of local corrections across multiple decoding windows at once—allowing neighboring windows to self-coordinate across arbitrarily long memory experiments.&lt;/p&gt;
-&lt;p&gt;When benchmarked on the Zuchongzhi 3.2 superconducting quantum processor at surface-code distances up to 7, the parallel neural decoder achieved higher logical accuracy than conventional decoders. Computational benchmarks further show that a single TPU v6e chip has enough throughput to decode surface codes up to distance 25 within 1 microsecond per measurement round.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; The full Nature Machine Intelligence paper is behind a paywall; the details above are drawn strictly from the published abstract, figure titles, and author/data notes on nature.com.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Moving from memory-experiment benchmarks on distance-7 hardware to real-time, closed-loop decoding during full fault-tolerant quantum logic gates (such as lattice surgery and magic-state distillation) at distance 25+.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Kai Zhang, Zhengzhong Yi, Zhengfeng Ji, Jianxin Chen, and collaborators at Tsinghua University, USTC, Pengcheng Laboratory, and Zhongguancun Laboratory, alongside competing quantum error-correction teams working on AlphaQubit-class and FPGA/ASIC decoders.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A memory experiment only has to preserve a stored qubit, whereas real quantum algorithms branch conditionally on measurement outcomes—meaning the classical decoder must run with ultra-low latency (not just high throughput), fit tightly into cryogenic or room-temperature control electronics, and generalize cleanly as chip noise drifts.&lt;/p&gt;
-&lt;h3&gt;Math &amp;amp; computing tie-in (general context)&lt;/h3&gt;
-&lt;p&gt;In a distance-d surface code, it takes at least d single-qubit errors in a chain to fool the decoder into a logical flip. Parallel sliding-window decoding is a classic divide-and-conquer trick: you slice time into overlapping windows so multiple processors decode different time chunks simultaneously, as long as the boundary choices between adjacent windows agree.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s42256-026-01337-2"&gt;Nature Machine Intelligence - Learning parallel decoding for real-time quantum error correction&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>100 new gravitational-wave signals push the cosmic catalog to 490—revealing wobbling, oversized black holes</title>
-      <link>https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html</link>
-      <guid isPermaLink="false">frontier-feed-lvk-gwtc6-490-gravitational-wave-detections</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Space / Astrophysics</category>
-      <dc:creator>Phys.org (University of Birmingham)</dc:creator>
-      <description>The international LIGO-Virgo-KAGRA (LVK) Collaboration has released its latest Gravitational Wave Transient Catalog, GWTC-6.0, confirming 100 newly analyzed spacetime-ripple detections from its fourth observing run (May 2023 to November 2025). That brings the total number of confirmed gravitational-wave events since 2015 to 490—enough to study black holes as whole cosmic populations rather than one-off curiosities.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Astrophysics &amp;middot; &lt;a href="https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"&gt;Phys.org (University of Birmingham)&lt;/a&gt; &amp;middot; published 2026-12-19&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;The international LIGO-Virgo-KAGRA (LVK) Collaboration has released its latest Gravitational Wave Transient Catalog, GWTC-6.0, confirming 100 newly analyzed spacetime-ripple detections from its fourth observing run (May 2023 to November 2025). That brings the total number of confirmed gravitational-wave events since 2015 to 490—enough to study black holes as whole cosmic populations rather than one-off curiosities.&lt;/p&gt;
-&lt;p&gt;One standout event, GW250207, came from two black holes roughly 35 and 30 times the mass of the Sun colliding about 650 million light-years away—close enough that the signal was exceptionally clear, letting researchers track the wobbling (precessing) motion of the pair as they spiraled inward. Across the 100 new events, eight produced remnant black holes around 100 solar masses or heavier—too massive to form easily from the collapse of a single star—and nine showed clear imprints of black-hole spin on the emitted waves.&lt;/p&gt;
-&lt;p&gt;Those unusually high masses and spin patterns hint that many merging black holes do not simply live out quiet lives as isolated pairs of stars, but instead assemble inside crowded star clusters where repeated gravitational encounters and earlier mergers build heavier, weirdly spinning remnants.&lt;/p&gt;
-&lt;p&gt;GWTC-6 is also the first LVK catalog to include a thorough statistical audit of systematic waveform-modeling errors—identifying six events where different theoretical models disagree mildly on how the black holes were spinning.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Pinning down how oversized (~100+ solar-mass) black holes form, resolving theoretical model discrepancies on black-hole spin, and using gravitational-wave catalogs to measure the universe&amp;#x27;s expansion rate independently.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; The LIGO-Virgo-KAGRA (LVK) Collaboration, including Dr. Patricia Schmidt and Dr. Geraint Pratten at the University of Birmingham&amp;#x27;s Institute for Gravitational Wave Astronomy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Interpreting a gravitational-wave chirp depends on general-relativity waveform models that make slightly different approximations when black holes are heavy, eccentric, or strongly precessing; as detectors get more sensitive in the next observing campaign (IR1, planned for the first half of 2027), tiny modeling errors become the bottleneck.&lt;/p&gt;
-&lt;h3&gt;Physics tie-in (general context)&lt;/h3&gt;
-&lt;p&gt;When two spinning black holes orbit with their spin axes tilted relative to the orbit, general relativity makes the orbital plane wobble like a tilted spinning top—a phenomenon called precession. That wobble modulates the amplitude and frequency of the gravitational wave, encoding clues about whether the pair formed together or met randomly in a dense cluster.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"&gt;Phys.org (University of Birmingham) - Gravitational wave discoveries reveal black hole mysteries&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
