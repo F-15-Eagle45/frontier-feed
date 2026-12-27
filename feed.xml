@@ -5,21 +5,33 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:21:46 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:19:20 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 26, 2026)</title>
+      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 27, 2026)</title>
       <link>https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
       <dc:creator>Phys.org (Kindai University)</dc:creator>
-      <description>This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University)&lt;/a&gt; &amp;middot; published 2026-12-26&lt;/em&gt;&lt;/p&gt;
+      <description>This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today's additions (top three) cover agricultural pest monitoring, tropical forest restoration, and liquid-crystal memory; earlier entries follow.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University)&lt;/a&gt; &amp;middot; published 2026-12-27&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps.&lt;/p&gt;
+&lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today&amp;#x27;s additions (top three) cover agricultural pest monitoring, tropical forest restoration, and liquid-crystal memory; earlier entries follow.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Agriculture &amp;amp; Computer Vision: sticky-trap pest counters trained only on synthetic images&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; PaiMonitor&amp;#x27;s solar Raspberry Pi trap reaches 98.5% per-species count accuracy for 1–2 mm tomato pests using tiled YOLO11n detection—but only on procedurally generated images; real labelled field images are the missing step.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gaurav Bhardwaj / PaiByTwo (India) and precision-agriculture IPM builders.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Tiny insects, scarce labelled data, and accumulating traps. Builder angle: a Pi camera rig photographing a store-bought sticky trap, a few hundred hand-labelled real insects, and a fine-tuned YOLO model tests exactly how well synthetic training transfers to the field.&lt;/p&gt;
+&lt;h4&gt;Neglected real-world fixes — Ecology &amp;amp; Conservation: restoration that maximizes carbon can starve forest birds&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; In Sabah&amp;#x27;s INFAPRO project, bird communities in actively restored (tree planting + vine cutting) logged forest stayed depleted 50 years after logging, while naturally regenerating sites recovered to near primary-forest levels.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gianluca Cerullo (Cambridge) and co-authors; restoration ecologists such as Karen Holl (UC Santa Cruz).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Carbon credits reward fast tree growth while biodiversity recovers over decades, and protecting forests to regenerate naturally is hard to fund. Monitoring whether regeneration is working (e.g., cheap acoustic recorders) is a practical open need.&lt;/p&gt;
+&lt;h4&gt;Deep-science frontier gaps — Materials &amp;amp; Computing: liquid-crystal defects as power-free memory&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; CU Boulder showed lasers can write stable, stackable defect patterns in nematic liquid crystals that persist without power—a possible basis for nonvolatile memory and in-material computing.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ivan Smalyukh&amp;#x27;s group (CU Boulder).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Optical-tweezer writing is slow; dense arrays, reliable readout, and a clear computing model are all unsolved.&lt;/p&gt;
 &lt;h4&gt;Accessible tech gaps anyone can build on — Agriculture &amp;amp; Embedded IoT: the 1,745× LoRaWAN sleep-current gap&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Controlled outdoor traces comparing STM32WL and Arduino MKR WAN 1310 (anchored in a 2-year-8-month AgriTrust farm deployment) found both delivered 27/27 ACKed packets, yet WAN1310 drew 104 µA in sleep vs. 59.6 nA on STM32WL (~1,745× higher), proving standby leakage—not radio TX—dominates multi-year sensor battery life.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Newcastle University (National Edge AI Hub) and open-hardware agricultural sensing builders.&lt;/p&gt;
@@ -369,6 +381,28 @@
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
+      <title>Lasers write stackable defect patterns into liquid crystals—a possible power-free memory made from soft matter</title>
+      <link>https://phys.org/news/2026-12-phase-century-energy-efficient.html</link>
+      <guid isPermaLink="false">frontier-feed-cu-boulder-liquid-crystal-defect-memory-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Materials &amp; Computing</category>
+      <dc:creator>Phys.org (University of Colorado Boulder)</dc:creator>
+      <description>Liquid crystals—the state of matter between solid and liquid that makes phone and TV screens work—might one day store data. As phys.org reported on December 22, 2026, a team led by CU Boulder physics professor Ivan Smalyukh showed in Nature Materials (published Nov. 18) that lasers can write and reconfigure microscopic defects in liquid crystals in a controlled way.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Materials &amp;amp; Computing &amp;middot; &lt;a href="https://phys.org/news/2026-12-phase-century-energy-efficient.html"&gt;Phys.org (University of Colorado Boulder)&lt;/a&gt; &amp;middot; published 2026-12-22&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Liquid crystals—the state of matter between solid and liquid that makes phone and TV screens work—might one day store data. As phys.org reported on December 22, 2026, a team led by CU Boulder physics professor Ivan Smalyukh showed in Nature Materials (published Nov. 18) that lasers can write and reconfigure microscopic defects in liquid crystals in a controlled way.&lt;/p&gt;
+&lt;p&gt;Liquid-crystal molecules are rod-shaped and tend to line up in a shared direction. A &amp;#x27;defect&amp;#x27; is a spot where that alignment twists or breaks—something display engineers avoid because it scatters light. Smalyukh&amp;#x27;s group instead imprints these defects deliberately using an optical tweezer (a focused laser beam), and stacks the resulting patterns into many different combinations. The patterns stay stable without electricity and can be changed with lasers or even low-intensity light, which is the basis for nonvolatile data storage (memory that keeps data when powered off).&lt;/p&gt;
+&lt;p&gt;The bigger idea, Smalyukh says, is to &amp;#x27;use the physics of the material itself to perform computation.&amp;#x27; Ordinary computers waste energy shuttling data between separate memory and processor chips; soft materials that reorganize in response to weak electrical, optical, mechanical, or thermal nudges might store and process information in the same place. The paper is titled &amp;#x27;Designed broken symmetries facilitate configurational complexity in nematic vortex crystals&amp;#x27; (Meng et al., DOI 10.1038/s41563-026-02779-0).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is a basic-physics demonstration of writable, stable defect patterns; practical liquid-crystal memory or computing devices are a future possibility the researchers describe, not something built yet.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Turning controllable liquid-crystal defect patterns into a practical memory or in-material computing technology with useful density, speed, and reliable read/write.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ivan Smalyukh&amp;#x27;s group at the University of Colorado Boulder (first author Cuiling Meng) and the broader soft-matter and unconventional-computing community.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Writing defects with optical tweezers is precise but slow and lab-bound; reading many stacked patterns reliably, scaling to dense arrays, and competing with mature silicon memory are all unsolved; and &amp;#x27;computing with material physics&amp;#x27; still needs a clear model of what operations such a material can perform.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-phase-century-energy-efficient.html"&gt;Phys.org (University of Colorado Boulder) - A phase of matter discovered more than a century ago could help make computers more energy efficient&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
       <title>NASA's Roman Coronagraph blocks starlight by more than 10 million times, passing its key milestone early</title>
       <link>https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/</link>
       <guid isPermaLink="false">frontier-feed-nasa-roman-coronagraph-10m-starlight-suppression</guid>
@@ -481,30 +515,6 @@
 &lt;p&gt;General-knowledge context: DNA is read in three-letter codons. A mutation that deletes or inserts a number of letters not divisible by 3 scrambles every codon downstream (a frameshift), halting protein production early. Exon skipping intentionally cuts out an entire exon whose length restores the multiple-of-3 reading frame—yielding a slightly shorter, but still functional, shock-absorbing dystrophin protein.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News - MIT engineers&amp;#x27; new nanoparticles could be used to treat muscular dystrophy&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Interhalogen mediators unlock rechargeable fluorine-graphite solid-state lithium batteries</title>
-      <link>https://www.nature.com/articles/s41563-026-02814-0</link>
-      <guid isPermaLink="false">frontier-feed-umd-slac-reversible-fluorine-solid-state-battery</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Materials / Energy</category>
-      <dc:creator>Nature Materials</dc:creator>
-      <description>Lithium–fluorinated-graphite (Li||CF1.1) batteries are famous for packing enormous energy density, which is why they are used in long-life primary (single-use) cells. Making them rechargeable has been nearly impossible: carbon–fluorine (C–F) and lithium–fluorine (Li–F) chemical bonds are so strong that tearing them apart during charging requires extreme voltages above 6.3 V that destroy the battery.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Materials / Energy &amp;middot; &lt;a href="https://www.nature.com/articles/s41563-026-02814-0"&gt;Nature Materials&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Lithium–fluorinated-graphite (Li||CF1.1) batteries are famous for packing enormous energy density, which is why they are used in long-life primary (single-use) cells. Making them rechargeable has been nearly impossible: carbon–fluorine (C–F) and lithium–fluorine (Li–F) chemical bonds are so strong that tearing them apart during charging requires extreme voltages above 6.3 V that destroy the battery.&lt;/p&gt;
-&lt;p&gt;Reporting in Nature Materials, Zeyi Wang, Tengrui Wang, Yijie Liu, Chunsheng Wang (University of Maryland) and Hongchang Hao and Xueli Zheng (SLAC National Accelerator Laboratory) broke that barrier in an all-solid-state battery using bromine (Br) and iodine (I) as redox mediators inside a halide catholyte (Li3.3Al0.8Nb0.2F5.7Br0.5I0.5). During charging, Br and I team up with fluorine inside graphite to form an interhalogen compound, IBrF2, instead of reactive F2 gas.&lt;/p&gt;
-&lt;p&gt;That chemical detour slashes the C–F binding energy from 6.3 eV down to 0.1 eV, boosts the discharge voltage from 2.4 V to 3.8 V, and drops the LiF oxidation voltage from &amp;gt;6.3 V to a manageable 4.1 V. The cathode achieved 99.6% initial Coulombic efficiency, 250 mAh/g capacity, 840 Wh/kg based on total electrode mass (catholyte, LiF, and carbon), and retained 75% of its capacity after 1,000 cycles at 0.33C.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Only the Nature Materials abstract and author metadata were publicly accessible (full article is paywalled); full-cell energy density (including lithium metal anode, solid separator, and packaging) and fast-charging or temperature limits were not independently verified from the full text.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Scaling reversible fluorine-conversion cathodes from lab electrode demonstrations to practical, fast-charging, long-lived commercial all-solid-state cells without capacity fade or halide degradation.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Chunsheng Wang&amp;#x27;s group at the University of Maryland and Xueli Zheng&amp;#x27;s group at SLAC National Accelerator Laboratory, alongside solid-state battery teams worldwide.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Retaining 75% capacity at 0.33C (a 3-hour charge/discharge rate) still leaves room for faster cycling and less fade, while keeping reactive halogens (F, Br, I) chemically stable against lithium metal anodes and scalable manufacturing is notoriously difficult.&lt;/p&gt;
-&lt;h3&gt;Reading that wild chemical formula&lt;/h3&gt;
-&lt;p&gt;General-knowledge context: In Li3.3Al0.8Nb0.2F5.7Br0.5I0.5, the decimal subscripts don&amp;#x27;t mean &amp;#x27;half an atom&amp;#x27;—they describe the average ratio of atoms in a doped crystal lattice (a solid solution where Al and Nb share sites, and F, Br, and I share anion sites). Meanwhile, IBrF2 is an &amp;#x27;interhalogen&amp;#x27;: a molecule built entirely from different Group 17 halogen elements bonded together.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/s41563-026-02814-0"&gt;Nature Materials - Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
