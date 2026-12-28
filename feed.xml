@@ -5,21 +5,37 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:19:20 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:29:24 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 27, 2026)</title>
-      <link>https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-27</guid>
-      <pubDate>Sun, 27 Dec 2026 12:00:00 -0800</pubDate>
+      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 28, 2026)</title>
+      <link>https://arxiv.org/abs/2612.08434</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
-      <dc:creator>Phys.org (Kindai University)</dc:creator>
-      <description>This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today's additions (top three) cover agricultural pest monitoring, tropical forest restoration, and liquid-crystal memory; earlier entries follow.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University)&lt;/a&gt; &amp;middot; published 2026-12-27&lt;/em&gt;&lt;/p&gt;
+      <dc:creator>arXiv (University of Wales Trinity Saint David)</dc:creator>
+      <description>This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today's additions (top four) cover home energy-anomaly detection on a Raspberry Pi, country-scale insect monitoring from license-plate bug splats, fungal biofertilizer for West African soils, and a new quantum state in a kagome magnet at 120 tesla; earlier entries follow.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://arxiv.org/abs/2612.08434"&gt;arXiv (University of Wales Trinity Saint David)&lt;/a&gt; &amp;middot; published 2026-12-28&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today&amp;#x27;s additions (top three) cover agricultural pest monitoring, tropical forest restoration, and liquid-crystal memory; earlier entries follow.&lt;/p&gt;
+&lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed—grouped into three lenses: accessible tech gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today&amp;#x27;s additions (top four) cover home energy-anomaly detection on a Raspberry Pi, country-scale insect monitoring from license-plate bug splats, fungal biofertilizer for West African soils, and a new quantum state in a kagome magnet at 120 tesla; earlier entries follow.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Energy &amp;amp; Home Computing: real labelled faults for home energy-anomaly detectors&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Smart-Lite Insight scores a day of minute-level home power data in ~60 ms on a Raspberry Pi 5, but on labelled synthetic anomalies a one-line rolling z-score (0.91 average precision) beat its Isolation Forest (0.54), and there are no labelled real-home faults to test on.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Abiola Tolulope Babatunde (University of Wales Trinity Saint David), open MIT-licensed code; building-energy anomaly-detection researchers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Every home&amp;#x27;s &amp;#x27;normal&amp;#x27; differs and real faults are rare and unlabelled. Builder angle: log appliances with a power-reporting smart plug, label events yourself, publish the dataset, and try to beat the z-score baseline on subtle faults.&lt;/p&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Ecology &amp;amp; Citizen Science: country-scale insect counts from license-plate splats&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Bugs Matter found UK flying insects sampled on number plates fell about 18% per year over six years (25,000+ journeys, 1.5M+ miles in 2026); splats are still counted by eye and few countries run any yearly abundance survey.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Buglife and Kent Wildlife Trust, with volunteer drivers in the UK, Ireland, and France.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Counts depend on speed, weather, route, and human counting. Builder angle: a phone-photo computer-vision splat counter, or a Raspberry Pi camera insect counter to cross-check trends locally.&lt;/p&gt;
+&lt;h4&gt;Neglected real-world fixes — Agriculture &amp;amp; Soil: fungi instead of fertilizer on West Africa&amp;#x27;s nutrient-leaking soils&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Glomus mycorrhizal fungi made tigernut tubers up to 80% heavier and raised soil nitrogen 129% on an acidic Nigerian paleudult farm—but only in the second season, on one farm.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Martin Anikwe&amp;#x27;s team (Enugu State University of Science and Technology); IITA, which packages the inoculants for smallholders.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Delayed payoff, variable fungal performance, distributing living inoculants to many small farms, and missing multi-season data.&lt;/p&gt;
+&lt;h4&gt;Deep-science frontier gaps — Physics / Quantum Materials: magnon crystals and a possible spin supersolid at 120 tesla&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; A 5/9 magnetization plateau—identified by calculations as a magnon crystal—was seen for the first time in the kagome magnet YCu₃(OD)₇₋ₓBr₂₊ₓ; a spin supersolid is predicted between the 1/3 and 5/9 plateaus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hefei Institutes of Physical Science (CAS), ISSP University of Tokyo, and collaborators (Hayashi et al., PRL).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Fields above ~100 T exist only in destructive microsecond pulses with heavy interference, plateau fields shift with sample chemistry, and frustrated quantum many-body calculations are very hard.&lt;/p&gt;
 &lt;h4&gt;Accessible tech gaps anyone can build on — Agriculture &amp;amp; Computer Vision: sticky-trap pest counters trained only on synthetic images&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; PaiMonitor&amp;#x27;s solar Raspberry Pi trap reaches 98.5% per-species count accuracy for 1–2 mm tomato pests using tiled YOLO11n detection—but only on procedurally generated images; real labelled field images are the missing step.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gaurav Bhardwaj / PaiByTwo (India) and precision-agriculture IPM builders.&lt;/p&gt;
@@ -52,15 +68,61 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Chondria tumulosa is blanketing remote Papahānaumokuākea reefs with cloning mats and riding drifting ghost nets, while its native Pacific origin and safe containment remain unresolved.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; University of Hawaiʻi at Mānoa, Papahānaumokuākea sanctuary managers, and USFWS.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; You can&amp;#x27;t spray or bulldoze a marine sanctuary, and hauling infested ghost nets to Oʻahu risks spreading it. Builder angle: NOAA current-drift modeling for eDNA targeting or lightweight reef-photo segmentation.&lt;/p&gt;
-&lt;h4&gt;Deep-science frontier gaps — Physics / Photonics, Energy / Biochemistry &amp;amp; recent breakthroughs&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Turning single-molecule laser-color electron switching (0.6 nm separation on C₆₀ at 415 vs. 390 nm, Shizuoka/Kindai/RIKEN) into cascaded molecular circuits; turning active MCR methane-enzyme snapshots (Michigan/SLAC) into livestock methane inhibitors or room-temperature catalysts; plus scaling plastic-to-food engineered bacteria (MIT), Rydberg-polariton quantum readout (MIT), and near-0 °C hydride superconductors (MPG).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Shizuoka Univ., Kindai Univ., RIKEN, Univ. of Michigan, SLAC, MIT, and Max Planck Institute for Chemistry.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Each clears a major experimental barrier while opening hard scaling, pressure, oxygen-sensitivity, or circuit-integration bottlenecks.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.08434"&gt;arXiv (University of Wales Trinity Saint David) - Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi 5: Measured Costs and an Audit of Claims Against Code&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"&gt;Mongabay - Bug splats show large-scale insect decline in the UK&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/"&gt;Mongabay - Fungi show low-cost, eco-friendly potential to boost tigernut yields&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html"&gt;Phys.org (Chinese Academy of Sciences) - Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"&gt;Phys.org (Kindai University) - Changing laser color redirects electrons from a single molecule without moving the beam&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum - Guarding the Planet from Solar Storms&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.14732"&gt;arXiv (Newcastle University) - Energy-Aware LoRaWAN Design for Long-Lived Agricultural Sensing: Insights from a Multi-Year Deployment and Controlled Platform Comparison&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.14036"&gt;arXiv (University of the Western Cape) - Real-World Deployment and Performance Characterisation of Fog-Based Deep Learning for Cold-Chain Temperature Prediction over LoRaWAN&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Counting bug splats on license plates: UK flying insects fell for a sixth straight year, about 18% per year</title>
+      <link>https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/</link>
+      <guid isPermaLink="false">frontier-feed-mongabay-bugs-matter-plate-splat-insect-decline-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Ecology &amp; Conservation / Citizen Science (accessible gap)</category>
+      <dc:creator>Mongabay</dc:creator>
+      <description>Insects pollinate crops, recycle nutrients, keep rivers clean, and feed birds—but measuring how many flying insects exist across an entire country is hard and expensive, so large-scale yearly abundance surveys are rare. The Bugs Matter survey, run by the UK charities Buglife and Kent Wildlife Trust, uses a clever cheap fix: turn the 'windscreen phenomenon' (people noticing fewer squashed bugs on cars than decades ago) into data.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Ecology &amp;amp; Conservation / Citizen Science (accessible gap) &amp;middot; &lt;a href="https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"&gt;Mongabay&lt;/a&gt; &amp;middot; published 2026-12-28&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Insects pollinate crops, recycle nutrients, keep rivers clean, and feed birds—but measuring how many flying insects exist across an entire country is hard and expensive, so large-scale yearly abundance surveys are rare. The Bugs Matter survey, run by the UK charities Buglife and Kent Wildlife Trust, uses a clever cheap fix: turn the &amp;#x27;windscreen phenomenon&amp;#x27; (people noticing fewer squashed bugs on cars than decades ago) into data.&lt;/p&gt;
+&lt;p&gt;Volunteers clean their vehicle&amp;#x27;s number plate, record a journey with a phone app, then count the splats. License plates are used instead of windscreens because they have a standard size, shape, angle, and position—so every sample covers the same area. Between April 1 and September 30, 2026, drivers logged more than 25,000 journeys covering over 1.5 million miles, adding to more than 60,000 journeys since 2021, according to Buglife.&lt;/p&gt;
+&lt;p&gt;The result is stark: since the survey began, insects sampled on plates have fallen by an average of 18% per year across the UK. From 2025 to 2026, Mongabay reports declines of 19.6% in England, 19.3% in Wales, 17.6% in Scotland, and 12.1% in Northern Ireland. Buglife&amp;#x27;s Andrew Whitehouse calls it the only UK-wide insect-abundance monitoring study and blames habitat loss, pollution, climate change, invasive species, and light pollution—plus 2026&amp;#x27;s heat and drought. Ireland and France joined for the first time, giving baselines for future trends.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Splat counts measure insects hit by moving vehicles, which depends on speed, weather, time of day, and route; the 18%-per-year figure is the survey organizers&amp;#x27; reported trend, and the Ireland/France data are too new to show trends.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Monitoring flying-insect abundance cheaply, consistently, and at country scale every year—most places have no such data, so insect declines go unmeasured until they are severe.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Buglife and Kent Wildlife Trust (Bugs Matter), with thousands of citizen-science drivers in the UK, Republic of Ireland, and France; Buglife&amp;#x27;s B-Line projects work on reconnecting insect habitat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Insects are tiny, numerous, and patchy; professional surveys are slow and local; citizen counts vary with driving speed, weather, and human counting error, so standardizing the sample (the plate) and the reporting (an app) is the whole trick—and scaling it to new countries needs years before trends appear.&lt;/p&gt;
+&lt;h3&gt;Builder angle (suggestion from Frontier Watch, not from the sources)&lt;/h3&gt;
+&lt;p&gt;Splat counting is done by eye. A builder could train a small computer-vision model to count and size splats from a phone photo of a cleaned-then-driven plate, reducing human counting differences—then compare its counts with hand counts. A related low-cost project: a light-trap or camera-trap &amp;#x27;insect counter&amp;#x27; on a Raspberry Pi with a camera (like the sticky-trap pest counters earlier in this feed) to cross-check plate trends in one place over a season. There is no US-wide Bugs Matter equivalent mentioned in these sources; a student could pilot a standardized plate (or bike-mounted sticky card) protocol locally, logging speed and weather from a phone so the data can be corrected later.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"&gt;Mongabay - Bug splats show large-scale insect decline in the UK&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.buglife.org.uk/news/bugs-matter-citizen-scientists-confirm-sixth-year-of-consecutive-insect-decline/"&gt;Buglife - Bugs Matter: citizen scientists confirm sixth year of consecutive insect decline&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Fungi instead of fertilizer: a soil fungus made tigernut tubers up to 80% heavier on Nigeria's nutrient-leaking 'paleudult' soils</title>
+      <link>https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/</link>
+      <guid isPermaLink="false">frontier-feed-mongabay-glomus-fungi-tigernut-paleudult-nigeria-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Agriculture &amp; Food Systems / Soil Science</category>
+      <dc:creator>Mongabay</dc:creator>
+      <description>Across humid southeastern Nigeria and parts of West Africa, smallholder farmers fight a soil called a 'paleudult'—very old, deeply weathered, highly acidic, and bad at holding nutrients. Synthetic fertilizer helps but is expensive and washes away, so farmers must buy it again every season (and making it emits lots of greenhouse gases).</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Agriculture &amp;amp; Food Systems / Soil Science &amp;middot; &lt;a href="https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/"&gt;Mongabay&lt;/a&gt; &amp;middot; published 2026-12-28&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Across humid southeastern Nigeria and parts of West Africa, smallholder farmers fight a soil called a &amp;#x27;paleudult&amp;#x27;—very old, deeply weathered, highly acidic, and bad at holding nutrients. Synthetic fertilizer helps but is expensive and washes away, so farmers must buy it again every season (and making it emits lots of greenhouse gases).&lt;/p&gt;
+&lt;p&gt;Soil scientist Martin Anikwe and colleagues at Enugu State University of Science and Technology tested a biological alternative over two planting seasons (2021 and 2022) on a farm in Ebonyi State that had been continuously cultivated for over a decade. They placed spores and hyphae of Glomus—arbuscular mycorrhizal fungi that live in partnership with plant roots, trading soil nutrients like phosphate for the plant&amp;#x27;s sugars—right around planted tubers of tigernut, a starchy, fiber-rich tuber eaten across West Africa. Five Glomus species were compared with an uninoculated control across 24 plots.&lt;/p&gt;
+&lt;p&gt;In year one, treated plants grew taller but tubers weren&amp;#x27;t notably heavier. After the second season, treated plants were taller and leafier, and the best produced tubers 80% heavier than untreated ones, with 70% to over 200% higher nutrient contents. The soil improved too: less acidic, 21% more organic matter, 42% more phosphorus, 129% more nitrogen, and 17% better at holding minerals like calcium, Mongabay reports. The fungi also make a protein that binds aluminium and iron, freeing nutrients those metals would otherwise lock up. The inoculants came from IITA (the International Institute of Tropical Agriculture), which packages them with step-by-step instructions for farmers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Results are from one farm over two seasons (published in Frontiers in Sustainable Food Systems, 2026); an outside expert quoted by Mongabay says longer, multi-year trials are needed to know what to expect after three or more seasons.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Making poor, acidic, nutrient-leaking tropical soils productive for smallholders without relying on costly synthetic fertilizer that must be reapplied every season.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Martin Anikwe&amp;#x27;s agronomy team (Enugu State University of Science and Technology); IITA, which cultures and packages Glomus inoculants for farmers; soil scientists such as Dorcas Ezekiel-Adewoyin (Federal University of Technology, Minna), who studies fungi and food production.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Benefits appeared only in the second season, so farmers need patience and proof; fungal performance varies by species, soil, and crop; producing, storing, and distributing living inoculants to many small farms is a logistics challenge; and long-term multi-season data are still missing.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/"&gt;Mongabay - Fungi show low-cost, eco-friendly potential to boost tigernut yields&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1847883/full"&gt;Frontiers in Sustainable Food Systems - Arbuscular mycorrhizal fungi biofertilization improves Cyperus esculentus growth, yield, and nutrient uptake while restoring degraded Paleudults in Southeastern Nigeria&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -148,6 +210,30 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Plastic pipe walls absorb high-frequency leak noise rapidly, leaving weak low-frequency vibrations that drown in urban background noise and get distorted by reflections from pipe joints and bends. Builder angle: the team released their calibrated acceleration spectra openly in the University of Sheffield&amp;#x27;s ORDA repository; a student or hardware tinkerer can download the open data to test coherence-based denoising, cross-correlation localization, or matched-filter classifiers in Python, or clamp two cheap MEMS accelerometers/piezo pickups to a Raspberry Pi Pico or ESP32 on a garden-hose or PVC test rig to experiment with real-time leak localization under synthetic background noise.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.mdpi.com/1424-8220/26/14/4325"&gt;Sensors (MDPI) — University of Sheffield - Calibrated Acoustic Leak Signatures in Pressurised Plastic Water Pipes: A Laboratory Analysis&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>At 120 tesla, a kagome quantum magnet locks at 5/9 of full magnetization—a 'magnon crystal' seen for the first time</title>
+      <link>https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html</link>
+      <guid isPermaLink="false">frontier-feed-phys-kagome-5-9-magnetization-plateau-120-tesla-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Physics / Quantum Materials</category>
+      <dc:creator>Phys.org (Chinese Academy of Sciences)</dc:creator>
+      <description>In a kagome lattice, magnetic atoms sit on corner-sharing triangles (like a woven basket pattern). Neighboring spins in an antiferromagnet want to point opposite each other, but on a triangle that's impossible for all three pairs at once—this 'geometric frustration,' plus quantum fluctuations, can create exotic states.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Quantum Materials &amp;middot; &lt;a href="https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html"&gt;Phys.org (Chinese Academy of Sciences)&lt;/a&gt; &amp;middot; published 2026-12-24&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;In a kagome lattice, magnetic atoms sit on corner-sharing triangles (like a woven basket pattern). Neighboring spins in an antiferromagnet want to point opposite each other, but on a triangle that&amp;#x27;s impossible for all three pairs at once—this &amp;#x27;geometric frustration,&amp;#x27; plus quantum fluctuations, can create exotic states.&lt;/p&gt;
+&lt;p&gt;One such state is a fractional magnetization plateau: as you crank up the magnetic field, the material&amp;#x27;s magnetization stops rising and stays fixed at an exact fraction of its maximum over a range of fields. Plateaus at 1/9 and 1/3 had been seen in kagome magnets, but higher ones need enormous fields and very precise measurements. An international team led by the Hefei Institutes of Physical Science (Chinese Academy of Sciences), with the University of Tokyo&amp;#x27;s Institute for Solid State Physics and others, has now observed a 5/9 plateau for the first time, reported in Physical Review Letters on December 15 (phys.org, December 24).&lt;/p&gt;
+&lt;p&gt;They used a single-turn coil magnet reaching 120 tesla—over a million times Earth&amp;#x27;s magnetic field. The coil is destroyed in each pulse, creating huge electrical noise, so the team built a high-precision technique to suppress those signals. In the material YCu₃(OD)₇₋ₓBr₂₊ₓ, the field needed to reach the plateau varied strongly with sample composition. Quantum many-body calculations identify the 5/9 state as a &amp;#x27;magnon crystal&amp;#x27;—magnons (quantized spin-flip waves) arranged in a periodic pattern—and predict a possible &amp;#x27;spin supersolid&amp;#x27; between the 1/3 and 5/9 plateaus, combining solid-like order with superfluid-like quantum coherence.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Mapping the full ladder of quantum states in frustrated magnets at extreme fields—especially confirming whether the predicted spin supersolid phase between the 1/3 and 5/9 plateaus really exists.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hiroaki Hayashi et al.: Hefei Institutes of Physical Science (CAS), ISSP University of Tokyo, Institute of Theoretical Physics (CAS), Beijing Jiaotong University, and Sungkyunkwan University.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; These states appear only above ~100 tesla, which can be made only in microsecond pulses from coils that blow apart, flooding the measurement with interference; the plateau field shifts with tiny changes in sample chemistry; and the quantum many-body math of frustrated lattices is notoriously hard to compute exactly.&lt;/p&gt;
+&lt;h3&gt;Math aside (general knowledge, not from the source)&lt;/h3&gt;
+&lt;p&gt;Why fractions like 1/3 and 5/9? If magnetization is pinned at fraction f of saturation, then on average a fraction (1+f)/2 of spins point &amp;#x27;up&amp;#x27; along the field. For f = 1/3, that&amp;#x27;s 2/3 up; for f = 5/9, it&amp;#x27;s 7/9 up—so a repeating pattern with a multiple of 9 sites, which is why a magnetic unit cell 9 (or 18, 27…) sites big appears. Try drawing a kagome patch and finding a 9-site pattern with 7 up-spins.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html"&gt;Phys.org (Chinese Academy of Sciences) - Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2605.17995"&gt;arXiv - 5/9-Magnetization Plateau and Spin Supersolidity in YCu3(OD)7-xBr2+x under Magnetic Fields up to 120 T&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -446,75 +532,6 @@
 &lt;p&gt;General-knowledge context: If you measure the firing rates of N neurons at one instant, those N numbers form a vector in N-dimensional space. A 3-to-6-dimensional subspace is like a flat sheet tilted inside a huge room: rotating that sheet to a new angle keeps the geometry between objects unchanged while making the &amp;#x27;memory sheet&amp;#x27; nearly perpendicular to the &amp;#x27;vision sheet&amp;#x27; so incoming signals don&amp;#x27;t blur stored ones.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-cognition-tractable-brain-compresses.html"&gt;Phys.org (MIT) - To make cognition tractable, the brain compresses what it considers, study suggests&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>A two-ended synthetic molecule wakes a silenced gene in Friedreich's ataxia—revealing proteins' hidden scaffolding role</title>
-      <link>https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html</link>
-      <guid isPermaLink="false">frontier-feed-st-jude-syngr-cbp-ep300-friedreich-ataxia</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Biology / Medicine</category>
-      <dc:creator>Phys.org (St. Jude)</dc:creator>
-      <description>Friedreich's ataxia is a neurodegenerative disorder caused by expanded DNA repeats inside the frataxin (FXN) gene. Those repeats wrap tightly around histone proteins, locking away the gene so cells cannot read it. Scientists at St. Jude Children's Research Hospital and Dana-Farber Cancer Institute (publishing in Nature Communications, reported via Phys.org) built a synthetic gene regulator (SynGR) with two ends: one binds the abnormal DNA repeats, and the other recruits the gene-control enzymes CBP or EP300.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Medicine &amp;middot; &lt;a href="https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html"&gt;Phys.org (St. Jude)&lt;/a&gt; &amp;middot; published 2026-12-22&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Friedreich&amp;#x27;s ataxia is a neurodegenerative disorder caused by expanded DNA repeats inside the frataxin (FXN) gene. Those repeats wrap tightly around histone proteins, locking away the gene so cells cannot read it. Scientists at St. Jude Children&amp;#x27;s Research Hospital and Dana-Farber Cancer Institute (publishing in Nature Communications, reported via Phys.org) built a synthetic gene regulator (SynGR) with two ends: one binds the abnormal DNA repeats, and the other recruits the gene-control enzymes CBP or EP300.&lt;/p&gt;
-&lt;p&gt;CBP and EP300 normally add chemical acetyl marks to histones to loosen packed DNA. Yet when the team chemically blocked CBP/EP300&amp;#x27;s acetyl-adding enzymatic activity, nearly half of the restored frataxin gene expression still occurred. Checking what assembled at the gene revealed why: even without their enzymatic action, CBP and EP300 act as physical &amp;#x27;scaffolds&amp;#x27; or landing pads that recruit BRD4 and other transcription machinery directly—explaining why different cell types reactivated the gene at different speeds.&lt;/p&gt;
-&lt;p&gt;Guided by that finding, the team paired their new CBP/EP300-recruiting SynGR with an earlier SynGR that recruits BRD4 directly. Together, the two synthetic molecules boosted frataxin expression more than either one alone, demonstrating a broader principle for proximity-based drug design: recruiting a protein engages both its chemical catalysis and its structural scaffolding.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Translating multi-role proximity-inducing molecules (such as combined CBP/EP300 and BRD4 synthetic gene regulators) from cell experiments into safe, targeted therapies for Friedreich&amp;#x27;s ataxia and other pediatric genetic diseases.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; First author Adithi Danda, co-corresponding author Aseem Ansari, and colleagues at St. Jude Children&amp;#x27;s Research Hospital (Department of Chemical Biology &amp;amp; Therapeutics) and Dana-Farber Cancer Institute.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Regulatory proteins perform multiple overlapping enzymatic and scaffolding roles that behave differently across cell types, and delivering synthetic multi-component gene regulators to the right tissues in patients without triggering off-target gene activation remains difficult.&lt;/p&gt;
-&lt;h3&gt;Chemical unlocking vs. physical scaffolding&lt;/h3&gt;
-&lt;p&gt;General-knowledge context: DNA is negatively charged and wraps around positively charged histone spools. Adding acetyl groups neutralizes histone charge so DNA loosens up; this study shows that physically parking a protein &amp;#x27;bridge&amp;#x27; at the right DNA address can jump-start transcription even when the chemical unlocking tool is turned off.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html"&gt;Phys.org (St. Jude) - Synthetic molecule recruits proteins to help restore gene expression in Friedreich&amp;#x27;s ataxia&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>AI-discovered subexponential 3SAT algorithms topple computer science's Exponential Time Hypothesis</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid isPermaLink="false">frontier-feed-quanta-eth-disproved-subexponential-3sat</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Computer Science / Mathematics</category>
-      <dc:creator>Quanta Magazine</dc:creator>
-      <description>For a quarter-century, theoretical computer scientists relied on the Exponential Time Hypothesis (ETH)—a conjecture proposed in the late 1990s by Russell Impagliazzo and colleagues stating that 3SAT, a foundational logic puzzle about setting on/off switches to satisfy rules, cannot be solved significantly faster than trying every possible combination. Because 3SAT connects to hundreds of problems across math, science, and economics, researchers proved hundreds or thousands of conditional results of the form 'if ETH is true, then this other problem is also hard.'</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Computer Science / Mathematics &amp;middot; &lt;a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"&gt;Quanta Magazine&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;For a quarter-century, theoretical computer scientists relied on the Exponential Time Hypothesis (ETH)—a conjecture proposed in the late 1990s by Russell Impagliazzo and colleagues stating that 3SAT, a foundational logic puzzle about setting on/off switches to satisfy rules, cannot be solved significantly faster than trying every possible combination. Because 3SAT connects to hundreds of problems across math, science, and economics, researchers proved hundreds or thousands of conditional results of the form &amp;#x27;if ETH is true, then this other problem is also hard.&amp;#x27;&lt;/p&gt;
-&lt;p&gt;Quanta Magazine reports that on October 26, 2026, OpenAI and Anthropic separately unveiled AI-discovered algorithms that solve 3SAT in subexponential time—permanently refuting ETH. According to computer scientist Ryan O&amp;#x27;Donnell&amp;#x27;s breakdown of OpenAI&amp;#x27;s method, the algorithm translates 3SAT into computing the &amp;#x27;permanent&amp;#x27; of a special matrix, then constructs a polynomial that equals the desired permanent at x = 0 while passing through &amp;#x27;islands of easiness&amp;#x27; at other x values where permanents are easy to compute. Using polynomial interpolation, it reconstructs the polynomial from those easy points, reads off the answer at x = 0, and translates back to 3SAT.&lt;/p&gt;
-&lt;p&gt;The disproof follows an earlier October 5 Anthropic algorithm (analyzed by MIT&amp;#x27;s Virginia Vassilevska Williams and a colleague) that undermined two of the other three major hardness pillars, leaving only the orthogonal vectors hypothesis still standing. Researchers have already used the new techniques to post faster theoretical algorithms for cryptographic cornerstones including integer factorization, discrete logarithms, and structured lattice problems—and even staunch believers that P ≠ NP say their certainty has been shaken.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Rebuilding a reliable foundation for computational hardness now that ETH has fallen—determining which problems (including cryptographic assumptions) actually admit much faster algorithms, whether the last remaining pillar (orthogonal vectors) will also collapse, and whether P vs. NP itself is safe.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Theoretical computer scientists including Russell Impagliazzo (UC San Diego), Ryan Williams and Virginia Vassilevska Williams (MIT), Daniel Lokshtanov (UC Santa Barbara), Ryan O&amp;#x27;Donnell, and Emanuele Viola (Northeastern), alongside AI research teams at OpenAI and Anthropic.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Refuting ETH wipes out the unifying proof framework behind hundreds of hardness results without automatically proving which individual problems are easy or hard; establishing unconditional lower bounds has resisted decades of work, and researchers estimate it may take a year or two of human and AI effort to see what new assumptions can be trusted.&lt;/p&gt;
-&lt;h3&gt;How polynomial interpolation dodges the hard point&lt;/h3&gt;
-&lt;p&gt;General-knowledge context: Just as 2 points uniquely determine a line and 3 points uniquely determine a parabola, d + 1 points uniquely determine any degree-d polynomial (Lagrange interpolation). If evaluating a function directly at x = 0 is brutally hard, embedding it as the constant term of a low-degree polynomial lets you evaluate it at easier x values instead and algebraically recover the value at x = 0.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"&gt;Quanta Magazine - Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>MIT engineers exploit blood-vessel 'gulping' to deliver RNA and CRISPR to diseased muscles</title>
-      <link>https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221</link>
-      <guid isPermaLink="false">frontier-feed-mit-lnp-macropinocytosis-dmd-rna</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Biology / Medicine</category>
-      <dc:creator>MIT News</dc:creator>
-      <description>Duchenne muscular dystrophy (DMD) is caused by mutations in the X-chromosome dystrophin gene—at 2.4 million base pairs, the longest gene in the human genome. Current viral gene therapies can trigger immune antibodies that block repeat dosing and are hard to manufacture at scale. Lipid nanoparticles (LNPs) avoid those issues, but getting LNPs out of the bloodstream and into skeletal muscle has long been a major barrier.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Medicine &amp;middot; &lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News&lt;/a&gt; &amp;middot; published 2026-12-21&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Duchenne muscular dystrophy (DMD) is caused by mutations in the X-chromosome dystrophin gene—at 2.4 million base pairs, the longest gene in the human genome. Current viral gene therapies can trigger immune antibodies that block repeat dosing and are hard to manufacture at scale. Lipid nanoparticles (LNPs) avoid those issues, but getting LNPs out of the bloodstream and into skeletal muscle has long been a major barrier.&lt;/p&gt;
-&lt;p&gt;MIT engineers led by Luan N.M. Nguyen, Daniel Anderson, and Robert Langer (publishing in PNAS) discovered a biological shortcut: in damaged, regenerating muscle, the endothelial cells lining blood-vessel walls actively ruffle their membranes to scoop passing fluid from the bloodstream—a nonspecific process called macropinocytosis—and ferry it into nearby muscle tissue. By tuning the size, lipid density, and charge of a 2025 LNP formulation so the particles circulate longer in the blood, the team gave those &amp;#x27;gulping&amp;#x27; vessel cells far more chances to grab them.&lt;/p&gt;
-&lt;p&gt;In DMD mice, the tuned LNPs got 70–90% of diseased muscle fibers to translate a test mRNA. The team then tested two therapies: biweekly mRNA encoding shortened micro-dystrophin, and a single injection of Cas9 mRNA designed for exon skipping (cutting out a mutated piece so the gene reframes itself). Both reduced muscle damage and restored strength and running speed up to 93% of normal levels, with the one-time Cas9 injection showing the greatest improvement.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Translating macropinocytosis-guided LNP delivery from mice to larger animals and humans, boosting muscle uptake further, and proving long-term safety of one-time CRISPR editing across the body&amp;#x27;s muscles (including heart and breathing muscles).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Luan N.M. Nguyen, Daniel Anderson, Robert Langer, and colleagues at MIT&amp;#x27;s Koch Institute and Institute for Medical Engineering and Science (funded in part by Sanofi and NCI).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Macropinocytosis is nonspecific, so particles also accumulate in other organs; human muscles are vastly larger than mouse muscles, and permanent in-body Cas9 editing requires strict verification against off-target cuts and immune reactions.&lt;/p&gt;
-&lt;h3&gt;Why exon skipping works (reading frames)&lt;/h3&gt;
-&lt;p&gt;General-knowledge context: DNA is read in three-letter codons. A mutation that deletes or inserts a number of letters not divisible by 3 scrambles every codon downstream (a frameshift), halting protein production early. Exon skipping intentionally cuts out an entire exon whose length restores the multiple-of-3 reading frame—yielding a slightly shorter, but still functional, shock-absorbing dystrophin protein.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"&gt;MIT News - MIT engineers&amp;#x27; new nanoparticles could be used to treat muscular dystrophy&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
