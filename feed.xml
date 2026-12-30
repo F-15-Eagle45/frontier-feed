@@ -5,21 +5,37 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:25:37 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:18:09 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 29, 2026)</title>
-      <link>https://phys.org/news/2026-12-blending-storm-motion-deep-short.html</link>
-      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-29</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 -0800</pubDate>
+      <title>Open problems map: deep-science frontiers, neglected real-world fixes, and accessible tech gaps (Dec 30, 2026)</title>
+      <link>https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html</link>
+      <guid isPermaLink="false">frontier-feed-open-problems-map-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 -0800</pubDate>
       <category>Open problems map</category>
-      <dc:creator>phys.org (Science X Dialog)</dc:creator>
-      <description>This map tracks open problems across every sector in the current Frontier Watch feed, grouped into three lenses: accessible tech/engineering gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today's additions (top four) cover flood-aware rain nowcasting, ground-level plant-health sensing on a Raspberry Pi, an AI listening network for Brazil's Pantanal wetland, and gut bacteria that record their history in DNA; earlier entries follow.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-blending-storm-motion-deep-short.html"&gt;phys.org (Science X Dialog)&lt;/a&gt; &amp;middot; published 2026-12-29&lt;/em&gt;&lt;/p&gt;
+      <dc:creator>Phys.org (University of Hong Kong)</dc:creator>
+      <description>This map tracks open problems across every sector in the current Frontier Watch feed, grouped into three lenses: accessible tech/engineering gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today's additions (top four) cover reusing retired server power supplies, the minimum sensor data wearables need for activity recognition, early-warning signs of nanoplastic harm in plankton, and newly found comets around other stars; earlier entries follow.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Open problems map &amp;middot; &lt;a href="https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"&gt;Phys.org (University of Hong Kong)&lt;/a&gt; &amp;middot; published 2026-12-30&lt;/em&gt;&lt;/p&gt;
 &lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed, grouped into three lenses: accessible tech/engineering gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today&amp;#x27;s additions (top four) cover flood-aware rain nowcasting, ground-level plant-health sensing on a Raspberry Pi, an AI listening network for Brazil&amp;#x27;s Pantanal wetland, and gut bacteria that record their history in DNA; earlier entries follow.&lt;/p&gt;
+&lt;p&gt;This map tracks open problems across every sector in the current Frontier Watch feed, grouped into three lenses: accessible tech/engineering gaps someone without a PhD can prototype on right now, neglected real-world problems being fixed in the field, and deep-science frontier gaps. Today&amp;#x27;s additions (top four) cover reusing retired server power supplies, the minimum sensor data wearables need for activity recognition, early-warning signs of nanoplastic harm in plankton, and newly found comets around other stars; earlier entries follow.&lt;/p&gt;
 &lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Energy &amp;amp; E-waste: reusing retired server power supplies&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Open PowerRAID combines three used Lite-On server PSUs into an 1,800 W, 94.6%-efficient ATX supply for about 117 CAD, but it has no safety/EMC certification and supports only one vendor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Azalea Gui and Mehrdad Kazerani (University of Waterloo); open-hardware and e-waste reuse communities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Undocumented vendor register interfaces, mains safety, and unknown switching wear. Builder angle: add fault alerts to the open firmware or model a supply&amp;#x27;s efficiency curve from I2C telemetry on a low-voltage bench.&lt;/p&gt;
+&lt;h4&gt;Accessible tech gaps anyone can build on — Public Health &amp;amp; Wearables: minimum data for activity recognition&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Filtering to 6.25 Hz and 5% packet loss kept accuracy within 2 points on three public HAR datasets, but single-sensor setups and short windows failed on some.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Elian Riveros (UNICAMP); wearable-HAR and embedded-ML researchers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Results depend on dataset and classifier; lab datasets are small. Builder angle: reproduce the sweep in Python and deploy the cheapest sufficient profile on a Pico + IMU to measure battery savings.&lt;/p&gt;
+&lt;h4&gt;Neglected real-world fixes — Ocean Ecology: early-warning signs of nanoplastic harm&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; HKU&amp;#x27;s label-free 4D polarization holography tracks swimming rotifers and detects nanoplastic-driven behavior and tissue changes before death, combined into an &amp;#x27;ecological warning index&amp;#x27;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edmund Lam, Yuxing Li et al. (University of Hong Kong).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Nanoplastics are below optical resolution and effects are subtle and size-dependent; the index is not yet field-tested.&lt;/p&gt;
+&lt;h4&gt;Deep-science frontiers — Space: comets around other stars&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; TESS found 79 exocomet candidates around two extreme-debris-disk stars, doubling known systems to four; odd pre-dip brightenings and &amp;#x27;reverse shark fins&amp;#x27; remain unexplained.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Aislyn Bell (Johns Hopkins) and co-authors.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Sub-kilometer objects seen only as tiny dips that must be separated from flares and debris. Builder angle: public TESS light curves via lightkurve.&lt;/p&gt;
 &lt;h4&gt;Accessible tech gaps anyone can build on — Water &amp;amp; Disaster Response: rain nowcasts that look good but overshoot flood peaks&lt;/h4&gt;
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; A LightGBM blend of S-PROG storm-motion extrapolation, U-Net and U-Net++ beat every two-model blend in 140 of 162 comparisons, yet river simulations in Korea&amp;#x27;s Soyang Basin overestimated all three flood peaks (14% to 46% high).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Jeong, Kim, Kim, Kwon and Piran (South Korea); radar-nowcasting and hydrology researchers.&lt;/p&gt;
@@ -52,29 +68,57 @@
 &lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; A 5/9 magnetization plateau—identified by calculations as a magnon crystal—was seen for the first time in the kagome magnet YCu₃(OD)₇₋ₓBr₂₊ₓ; a spin supersolid is predicted between the 1/3 and 5/9 plateaus.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Hefei Institutes of Physical Science (CAS), ISSP University of Tokyo, and collaborators (Hayashi et al., PRL).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Fields above ~100 T exist only in destructive microsecond pulses with heavy interference, plateau fields shift with sample chemistry, and frustrated quantum many-body calculations are very hard.&lt;/p&gt;
-&lt;h4&gt;Accessible tech gaps anyone can build on — Agriculture &amp;amp; Computer Vision: sticky-trap pest counters trained only on synthetic images&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; PaiMonitor&amp;#x27;s solar Raspberry Pi trap reaches 98.5% per-species count accuracy for 1–2 mm tomato pests using tiled YOLO11n detection—but only on procedurally generated images; real labelled field images are the missing step.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gaurav Bhardwaj / PaiByTwo (India) and precision-agriculture IPM builders.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Tiny insects, scarce labelled data, and accumulating traps. Builder angle: a Pi camera rig photographing a store-bought sticky trap, a few hundred hand-labelled real insects, and a fine-tuned YOLO model tests exactly how well synthetic training transfers to the field.&lt;/p&gt;
-&lt;h4&gt;Neglected real-world fixes — Ecology &amp;amp; Conservation: restoration that maximizes carbon can starve forest birds&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; In Sabah&amp;#x27;s INFAPRO project, bird communities in actively restored (tree planting + vine cutting) logged forest stayed depleted 50 years after logging, while naturally regenerating sites recovered to near primary-forest levels.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Gianluca Cerullo (Cambridge) and co-authors; restoration ecologists such as Karen Holl (UC Santa Cruz).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Carbon credits reward fast tree growth while biodiversity recovers over decades, and protecting forests to regenerate naturally is hard to fund. Monitoring whether regeneration is working (e.g., cheap acoustic recorders) is a practical open need.&lt;/p&gt;
-&lt;h4&gt;Deep-science frontier gaps — Materials &amp;amp; Computing: liquid-crystal defects as power-free memory&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; CU Boulder showed lasers can write stable, stackable defect patterns in nematic liquid crystals that persist without power—a possible basis for nonvolatile memory and in-material computing.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Ivan Smalyukh&amp;#x27;s group (CU Boulder).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Optical-tweezer writing is slow; dense arrays, reliable readout, and a clear computing model are all unsolved.&lt;/p&gt;
-&lt;h4&gt;Accessible tech gaps anyone can build on — Agriculture &amp;amp; Embedded IoT: the 1,745× LoRaWAN sleep-current gap&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Controlled outdoor traces comparing STM32WL and Arduino MKR WAN 1310 (anchored in a 2-year-8-month AgriTrust farm deployment) found both delivered 27/27 ACKed packets, yet WAN1310 drew 104 µA in sleep vs. 59.6 nA on STM32WL (~1,745× higher), proving standby leakage—not radio TX—dominates multi-year sensor battery life.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Newcastle University (National Edge AI Hub) and open-hardware agricultural sensing builders.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Dev-board regulators, LEDs, and modem stacks quietly leak microamps 24/7. Builder angle: use the open Zenodo dataset (10.5281/zenodo.20136328) to build a Python battery-life model, or profile and power-gate a Pi Pico / STM32WL sensor node to hunt down microamp leaks.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"&gt;Phys.org (University of Hong Kong) - Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"&gt;Phys.org (Universe Today) - Astronomers just doubled the number of known transiting exocomet systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.32031"&gt;arXiv - PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.26295"&gt;arXiv - Mapping the Limits of Sensor-Based Human Activity Recognition&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-blending-storm-motion-deep-short.html"&gt;phys.org (Science X Dialog) - Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.45225"&gt;arXiv - GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/"&gt;Mongabay - An AI listening network could reveal how climate change is affecting Pantanal wildlife&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html"&gt;phys.org (KAIST) - New technology enables gut bacteria to record environmental changes in their DNA&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.08434"&gt;arXiv (University of Wales Trinity Saint David) - Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi 5: Measured Costs and an Audit of Claims Against Code&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"&gt;Mongabay - Bug splats show large-scale insect decline in the UK&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A laser hologram 'movie' of plankton spots nanoplastic harm before any animal dies</title>
+      <link>https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html</link>
+      <guid isPermaLink="false">frontier-feed-hku-phim-polarization-holography-nanoplastics-rotifers-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Ecology &amp; Conservation / Microscopy</category>
+      <dc:creator>Phys.org (University of Hong Kong)</dc:creator>
+      <description>Nanoplastics are plastic fragments smaller than a micrometer—small enough to get into tissues and cells and move up the food chain. The University of Hong Kong press release cites a 2025 estimate of about 27 million metric tons of nanoplastics in the surface mixed layer of the temperate and subtropical North Atlantic alone. How such particles actually affect living animals 'remains one of the hardest questions in marine science,' the release says.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Ecology &amp;amp; Conservation / Microscopy &amp;middot; &lt;a href="https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"&gt;Phys.org (University of Hong Kong)&lt;/a&gt; &amp;middot; published 2026-12-29&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Nanoplastics are plastic fragments smaller than a micrometer—small enough to get into tissues and cells and move up the food chain. The University of Hong Kong press release cites a 2025 estimate of about 27 million metric tons of nanoplastics in the surface mixed layer of the temperate and subtropical North Atlantic alone. How such particles actually affect living animals &amp;#x27;remains one of the hardest questions in marine science,&amp;#x27; the release says.&lt;/p&gt;
+&lt;p&gt;Most toxicity tests count deaths or look for visible tissue damage, which only shows up after an animal is already badly affected. Professor Edmund Lam&amp;#x27;s team (HKU Electrical and Computer Engineering) built Polarization Holographic Imaging Microscopy (PHIM). A circularly polarized laser shines through unfiltered seawater from Hong Kong&amp;#x27;s Tolo Harbour, and a polarization camera records holograms at four polarization angles at once. Because a hologram stores the whole light wave, a computer can refocus it at any depth afterward (&amp;#x27;capture first and focus later&amp;#x27;), so the team reconstructs freely swimming rotifers—animals under half a millimeter long—in 3D over time. No dyes, staining, slicing or mechanical scanning are needed; deep learning detects each rotifer and adaptive autofocusing finds its depth.&lt;/p&gt;
+&lt;p&gt;Rotifers exposed to 500, 100 or 20 nm polystyrene particles (same mass concentration) swam differently from controls: the 100 nm group changed direction more erratically, and the 20 nm group explored the smallest volume of water. The team groups 27 trajectory measurements into five domains (space use, directional persistence, reorientation, activity intensity, regularity) and combines them into an &amp;#x27;ecological warning index.&amp;#x27; The polarization signal also changed inside the animals: digestive vesicles lost polarization contrast exactly where fluorescence imaging showed nanoplastics had accumulated. The study is in Advanced Science (DOI 10.1002/advs.77832).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Summary is from the university&amp;#x27;s press release on phys.org; the tests used lab polystyrene particles on one rotifer species, and the warning index has not yet been field-tested as an aquaculture or monitoring alarm.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Measuring how nanoplastics harm living organisms early and continuously, instead of only counting dead animals after the fact—and turning subtle behavior changes into a trustworthy, field-usable early-warning signal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Edmund Lam, Yuxing Li and colleagues at the University of Hong Kong; the wider marine-ecotoxicology and computational-imaging communities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Nanoplastics are below normal optical resolution, behave differently by size, and act on tissues long before visible damage; animals move in 3D, so 2D top-view videos miss vertical motion. Behavior is also noisy and varies naturally, so separating &amp;#x27;stressed&amp;#x27; from &amp;#x27;normal wandering&amp;#x27; needs many tracks and careful statistics. Builder angle (general-knowledge context, not from the source): the trajectory half of this is accessible—a student could record plankton or brine shrimp under a cheap USB microscope, track them with open tools like OpenCV or TrackPy, and compute the same kinds of metrics (speed, turning angle, area explored) to compare clean vs. stressed water.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"&gt;Phys.org (University of Hong Kong) - Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>76 comets crossing one young star: TESS doubles the known transiting-exocomet systems from two to four</title>
+      <link>https://phys.org/news/2026-12-astronomers-transiting-exocomet.html</link>
+      <guid isPermaLink="false">frontier-feed-tess-extreme-debris-disk-exocomets-doubled-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Space / Astrophysics</category>
+      <dc:creator>Phys.org (Universe Today)</dc:creator>
+      <description>Before this study, astronomers had seen comets passing in front of only two other stars: Beta Pictoris and RZ Psc. A preprint led by Aislyn Bell (Johns Hopkins University), reported by Universe Today on phys.org, adds two more using NASA's TESS satellite: WISE J045959.96-084136.7 and TYC 8830-410-1.</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Space / Astrophysics &amp;middot; &lt;a href="https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"&gt;Phys.org (Universe Today)&lt;/a&gt; &amp;middot; published 2026-12-29&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Before this study, astronomers had seen comets passing in front of only two other stars: Beta Pictoris and RZ Psc. A preprint led by Aislyn Bell (Johns Hopkins University), reported by Universe Today on phys.org, adds two more using NASA&amp;#x27;s TESS satellite: WISE J045959.96-084136.7 and TYC 8830-410-1.&lt;/p&gt;
+&lt;p&gt;The trick is the shape of the dip in starlight. A planet blocks light symmetrically, but a comet&amp;#x27;s dust tail makes an asymmetric &amp;#x27;shark-fin&amp;#x27; dip—a fast drop and slow recovery. The team searched 25 stars with extreme debris disks: systems so full of colliding asteroids, comets and protoplanets that the disk glows in infrared. They removed stellar flares and checked reference stars for camera glitches (one candidate system was eliminated that way).&lt;/p&gt;
+&lt;p&gt;J045959, a cool star 100 to 400 million years old, showed 76 separate exocomets—about 0.71 per day—some as small as about 0.2 km across. Around TYC 8830 the team used Akaike&amp;#x27;s information criterion (a statistical way to choose between models) to separate three definite comet signals from 29 dips they labeled &amp;#x27;transiting debris.&amp;#x27; In total: 79 candidates across the two stars. The article notes the interstellar comet 3I/ATLAS, about 2.6 km across, falls in the same size range as these exocomets.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; This is an arXiv preprint (DOI 10.48550/arxiv.2612.25147), not yet peer-reviewed; the summary is from Universe Today&amp;#x27;s write-up on phys.org.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Explaining strange exocomet light curves—a brightening right before some dips around J045959 and &amp;#x27;reverse shark fins&amp;#x27; where the tail seems to lead—and learning what comets around other stars are made of.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Aislyn Bell and co-authors (Johns Hopkins University and collaborators), plus TESS and debris-disk researchers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The objects are under a kilometer wide and hundreds of light-years away, so the only signal is a tiny, brief dip that must be separated from flares, dust clumps and instrument glitches. Builder angle: TESS light curves are public (for example through the lightkurve Python package), so a student can download debris-disk stars and write a detector that fits symmetric vs. asymmetric dip models and compares them with an information criterion, the same logic the paper used.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"&gt;Phys.org (Universe Today) - Astronomers just doubled the number of known transiting exocomet systems&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -492,50 +536,6 @@
 &lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A single spacecraft in a distant retrograde orbit only sits directly upstream between the Sun and Earth for roughly three months per year, and miniature CubeSat propulsion, radiation-hardened onboard processing, and deep-space radio links have never been proven together at 12–24 million km. Builder angle: a student programmer can simulate Sun–Earth circular restricted three-body trajectories in Python to reproduce Hénon&amp;#x27;s distant retrograde orbit and calculate the minimum number of phased satellites needed to guarantee year-round upstream CME warning.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum - Guarding the Planet from Solar Storms&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>MIT physicists 'see' an atom's quantum state without shining light on it, using Rydberg polaritons</title>
-      <link>https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223</link>
-      <guid isPermaLink="false">frontier-feed-mit-rydberg-polariton-nondestructive-readout</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Physics / Quantum Computing</category>
-      <dc:creator>MIT News</dc:creator>
-      <description>Reading out a qubit is one of the biggest bottlenecks in building a neutral-atom quantum computer: normally you shine light directly on an atom and collect scattered photons, which is slow and collapses the atom's quantum state. In a Physical Review X study, MIT physicists Shai Tsesses, Tamara Šumerac, Vladan Vuletić, and collaborators at Harvard, ETH Zürich, Purdue, and the University of Vienna demonstrated a way to read a single atom's quantum state without ever illuminating it directly.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Physics / Quantum Computing &amp;middot; &lt;a href="https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"&gt;MIT News&lt;/a&gt; &amp;middot; published 2026-12-23&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Reading out a qubit is one of the biggest bottlenecks in building a neutral-atom quantum computer: normally you shine light directly on an atom and collect scattered photons, which is slow and collapses the atom&amp;#x27;s quantum state. In a Physical Review X study, MIT physicists Shai Tsesses, Tamara Šumerac, Vladan Vuletić, and collaborators at Harvard, ETH Zürich, Purdue, and the University of Vienna demonstrated a way to read a single atom&amp;#x27;s quantum state without ever illuminating it directly.&lt;/p&gt;
-&lt;p&gt;They sent single photons through a cloud of strongly interacting Rydberg atoms (atoms excited to very high energy states), turning the photons into &amp;#x27;polaritons&amp;#x27;—part-light, part-matter quasiparticles that travel near light speed but still feel strong atomic forces. By placing a separate Rydberg atom outside the beam and varying the distance, they mapped three interaction regimes: classical-like up close, quantum &amp;#x27;probabilistic hopping&amp;#x27; far away, and a strange intermediate transition where the outside atom hops back and forth toward the polaritons. When the polaritons exit the cloud and revert to ordinary photons, counting those exiting photons reveals the outside atom&amp;#x27;s state in tens of microseconds—over 100 times faster than standard readout—while leaving the atom&amp;#x27;s quantum state intact.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Scaling fast, nondestructive qubit readout to thousands of atoms so neutral-atom quantum computers can run continuous error correction.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Vladan Vuletić, Shai Tsesses, Soonwon Choi (MIT), Mikhail Lukin (Harvard), Wenchao Xu (ETH Zürich), QuEra Computing, and neutral-atom quantum computing teams.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Error correction requires measuring ancilla qubits repeatedly without disturbing nearby data qubits or waiting milliseconds for photon collection. Moving from a single outside atom to parallel, low-crosstalk polariton readout across a 10,000-atom processor is still an unsolved engineering problem.&lt;/p&gt;
-&lt;h3&gt;Physics aside&lt;/h3&gt;
-&lt;p&gt;Context: Rydberg atoms have an electron excited to a huge principal quantum number n, puffing the atom&amp;#x27;s radius up by n² (thousands of times wider than a ground-state atom). That giant electron cloud acts like an antenna, letting two Rydberg atoms interact across micrometers—an enormous distance on the atomic scale.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"&gt;MIT News - Physicists use light to “see” an atom, without actually illuminating it&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Reproducible superconductivity confirmed near 0 °C in high-pressure lanthanum–scandium hydrides</title>
-      <link>https://www.mpg.de/27158329/superconductivity-in-high-pressure-hydrides-confirmed-near-the-ice-point</link>
-      <guid isPermaLink="false">frontier-feed-mpg-hydride-superconductivity-270k-fib</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Materials / Physics</category>
-      <dc:creator>Max-Planck-Gesellschaft</dc:creator>
-      <description>Hydrogen-rich compounds squeezed to millions of times atmospheric pressure can conduct electricity with zero resistance near water's freezing point, but the field has been plagued by conflicting results because samples are microscopic and notoriously tricky to assemble by hand. In a Nature study, researchers from the Max Planck Institute for Chemistry (Feng Du, Alexander Drozdov) and the Max Planck Institute for the Structure and Dynamics of Matter (Chunyu Mark Guo, Philip Moll) replaced manual needle-picking with a computer-controlled focused ion beam (FIB) micromanipulator.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Materials / Physics &amp;middot; &lt;a href="https://www.mpg.de/27158329/superconductivity-in-high-pressure-hydrides-confirmed-near-the-ice-point"&gt;Max-Planck-Gesellschaft&lt;/a&gt; &amp;middot; published 2026-12-23&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;Hydrogen-rich compounds squeezed to millions of times atmospheric pressure can conduct electricity with zero resistance near water&amp;#x27;s freezing point, but the field has been plagued by conflicting results because samples are microscopic and notoriously tricky to assemble by hand. In a Nature study, researchers from the Max Planck Institute for Chemistry (Feng Du, Alexander Drozdov) and the Max Planck Institute for the Structure and Dynamics of Matter (Chunyu Mark Guo, Philip Moll) replaced manual needle-picking with a computer-controlled focused ion beam (FIB) micromanipulator.&lt;/p&gt;
-&lt;p&gt;Using FIB microfabrication, they extracted and placed tiny, precisely shaped pieces of LaSc2 precursor onto a 20-square-micrometer area of a diamond anvil tip and compressed them with hydrogen to around 250 GPa (above 2 million bar). Four prepared samples reproducibly became superconducting between -15 °C and -6 °C (close to 270 K), compared with below -23 °C for scandium-free reference samples—clarifying earlier conflicting reports on La–Sc–H and giving other labs a standardized, transferable way to test new hydride candidates.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Synthesizing pure, single-phase, structurally intact near-room-temperature superconductors—and ultimately finding materials that work at far lower, practical pressures.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Alexander Drozdov and Feng Du (Max Planck Institute for Chemistry), Philip Moll and Chunyu Mark Guo (Max Planck Institute for the Structure and Dynamics of Matter), and high-pressure superconductivity groups worldwide.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Laser-heating the precursor with hydrogen at 250 GPa causes it to expand, deform, and lose its engineered microstructure while risking shattering the diamond anvils. X-ray diffraction still reveals multiple mixed crystalline phases—so it is not yet clear which exact phase produces the ~270 K superconductivity—and 250 GPa is millions of times ambient pressure.&lt;/p&gt;
-&lt;h3&gt;Units &amp;amp; pressure aside&lt;/h3&gt;
-&lt;p&gt;Context: 250 gigapascals (GPa) is about 2.5 million atmospheres—roughly two-thirds of the pressure at Earth&amp;#x27;s inner core. Diamond anvils reach it because pressure equals force divided by area (P = F/A): squeezing a modest force onto a 20-square-micrometer tip multiplies the pressure enormously.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.mpg.de/27158329/superconductivity-in-high-pressure-hydrides-confirmed-near-the-ice-point"&gt;Max-Planck-Gesellschaft - Superconductivity in High-Pressure Hydrides confirmed near the ice point&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
