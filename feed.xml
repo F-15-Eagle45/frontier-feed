@@ -5,7 +5,7 @@
     <link>https://wordpress.com/read</link>
     <description>A daily-ish curated feed of frontier science and tech (AI and computing, biology and medicine, physics and space, materials and energy, neuroscience). Every item links to its real source and ends with 'The gap / what people are trying to solve'.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:18:09 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:25:52 -0800</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://f-15-eagle45.github.io/frontier-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -75,6 +75,51 @@
 &lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.26295"&gt;arXiv - Mapping the Limits of Sensor-Based Human Activity Recognition&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://phys.org/news/2026-12-blending-storm-motion-deep-short.html"&gt;phys.org (Science X Dialog) - Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.45225"&gt;arXiv - GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Accessible tech gap: how bad can wearable sensor data get before activity recognition breaks? Filtering to 6.25 Hz and losing 5% of packets barely mattered</title>
+      <link>https://arxiv.org/abs/2612.26295</link>
+      <guid isPermaLink="false">frontier-feed-accessible-gap-wearable-har-sufficiency-frontier-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Accessible tech gap / Public Health &amp; Wearables</category>
+      <dc:creator>arXiv</dc:creator>
+      <description>Human activity recognition (HAR) is how a smartwatch or fitness band figures out whether you're walking, climbing stairs or lying down from accelerometer and gyroscope signals. Every extra sensor, higher sampling rate and wireless packet costs battery, so designers want to know: how little data is actually enough?</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Accessible tech gap / Public Health &amp;amp; Wearables &amp;middot; &lt;a href="https://arxiv.org/abs/2612.26295"&gt;arXiv&lt;/a&gt; &amp;middot; published 2026-12-16&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Human activity recognition (HAR) is how a smartwatch or fitness band figures out whether you&amp;#x27;re walking, climbing stairs or lying down from accelerometer and gyroscope signals. Every extra sensor, higher sampling rate and wireless packet costs battery, so designers want to know: how little data is actually enough?&lt;/p&gt;
+&lt;p&gt;Elian Riveros (University of Campinas, Brazil) deliberately degraded three public datasets—DLA (wrist sensors, 100 Hz), MHealth (several body locations, 50 Hz) and PAMAP2 (hand, chest and ankle, 100 Hz)—and tested with three different classifiers: logistic regression, an RBF-kernel support vector machine and MiniRocket. Testing was &amp;#x27;leave-one-subject-out&amp;#x27; (train on everyone but one person, test on that person), the honest way to check that a model works on new people. A change counted as &amp;#x27;sufficient&amp;#x27; if the 95% confidence interval showed less than 2 percentage points of accuracy loss.&lt;/p&gt;
+&lt;p&gt;Results: low-pass filtering at 6.25 Hz and 5% packet loss were sufficient for every dataset and classifier, so most activity information lives at low frequencies. Removing the magnetometer was fine in DLA and PAMAP2. But using only one body location hurt MHealth and PAMAP2, 2-second windows failed on DLA, and dropping to 3.125 Hz caused disagreement between classifiers. Combined &amp;#x27;mild&amp;#x27; degradation profiles passed in 25 of 27 comparisons; stronger ones failed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; Preliminary results from an ongoing study (arXiv preprint, not peer-reviewed), on three small lab datasets (6–10 participants each).&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Knowing the minimum sensing (sensor locations, sample rate, window length, signal quality) that keeps activity recognition accurate for new people—and whether a failure comes from missing information, a poor representation, or the learning algorithm.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Elian Riveros (UNICAMP) and the wider wearable-HAR and low-power embedded-ML communities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The answer depends on the dataset, the degradation and the classifier, so there&amp;#x27;s no universal recipe; public datasets are small and recorded in labs, and real wear adds loose straps, missing data and different people. Builder angle: everything here runs on a laptop with public data—reproduce the degradation sweep in Python, then put the cheapest &amp;#x27;sufficient&amp;#x27; profile on real hardware (a Raspberry Pi Pico plus a cheap IMU sampling around 12.5 Hz) and measure how much battery life you gain and whether accuracy holds on your own recordings.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.26295"&gt;arXiv - Mapping the Limits of Sensor-Based Human Activity Recognition&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Accessible tech gap: an open ESP32-S3 backplane turns three retired server power supplies into an 1,800 W, 94.6%-efficient workstation supply for about 117 CAD</title>
+      <link>https://arxiv.org/abs/2612.32031</link>
+      <guid isPermaLink="false">frontier-feed-accessible-gap-powerraid-retired-server-psu-backplane-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Accessible tech gap / Energy, Manufacturing &amp; E-waste</category>
+      <dc:creator>arXiv</dc:creator>
+      <description>Server power supplies are built to run continuously for 5–10 years, but the servers they power are retired sooner, so many healthy supplies become e-waste. They can't simply go into a desktop: they use vendor-specific card-edge connectors and output only 12 V, while a PC expects 12 V, 5 V, 3.3 V and a standby rail. Meanwhile GPU research workstations can need 1,800 W or more, and new supplies that big are expensive (the paper lists commercial comparisons around 835–843 CAD).</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;Accessible tech gap / Energy, Manufacturing &amp;amp; E-waste &amp;middot; &lt;a href="https://arxiv.org/abs/2612.32031"&gt;arXiv&lt;/a&gt; &amp;middot; published 2026-12-19&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;What happened&lt;/h3&gt;
+&lt;p&gt;Server power supplies are built to run continuously for 5–10 years, but the servers they power are retired sooner, so many healthy supplies become e-waste. They can&amp;#x27;t simply go into a desktop: they use vendor-specific card-edge connectors and output only 12 V, while a PC expects 12 V, 5 V, 3.3 V and a standby rail. Meanwhile GPU research workstations can need 1,800 W or more, and new supplies that big are expensive (the paper lists commercial comparisons around 835–843 CAD).&lt;/p&gt;
+&lt;p&gt;Azalea Gui and Mehrdad Kazerani (University of Waterloo) built PowerRAID, a 4-layer circuit board that holds three recycled Lite-On PS-2122-3H supplies. Their 12 V outputs share one bus using &amp;#x27;droop sharing&amp;#x27; (each supply&amp;#x27;s voltage sags slightly as it carries more current, which naturally balances the load), and the board generates the other rails. An ESP32-S3 microcontroller reads each supply over a proprietary Lite-On I2C register interface (not standard PMBus), switches supplies on and off, serves a web dashboard, and can log to InfluxDB.&lt;/p&gt;
+&lt;p&gt;The clever part is an &amp;#x27;active-count&amp;#x27; policy: a power supply is most efficient within part of its load range, so the controller chooses how many supplies to run. The crossover points measured were 637.6 W and 954.3 W. The array delivered over 1,800 W DC, reached 94.6% efficiency at the load terminals, kept 12 V within ATX&amp;#x27;s ±5% when AC was pulled in redundant mode, and powered a dual-V100 GPU workstation for 34 straight days. The prototype bill of materials is 551.71 CNY (116.64 CAD), including 202.50 CNY for three used supplies. Designs are open (CERN-OHL-P-2.0 hardware, Apache-2.0 firmware) on GitHub (MaigoLabs/PowerRAID) and Zenodo.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; arXiv preprint submitted to HardwareX, not yet peer-reviewed. This is mains-connected, high-current hardware with no safety or EMC certification; building one is not a beginner project.&lt;/p&gt;
+&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Reusing healthy retired server hardware instead of shredding it—making vendor-locked parts usable in ordinary machines—while proving it is safe and reliable enough for long-term use.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Azalea Gui and Mehrdad Kazerani (University of Waterloo); the open-hardware and right-to-repair/e-waste reuse communities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; The authors list the remaining limits themselves: no safety or EMC certification, only one vendor&amp;#x27;s supply supported, efficiency profiles calibrated for one model at 120 V, no fault alerts by email or messaging, and unknown heat and lifetime effects from repeatedly switching modules. Each vendor speaks a different undocumented register dialect. Builder angle: the low-voltage software side is very accessible—write fault alerts for the open firmware, build a dashboard that logs efficiency vs. load, or (on a bench-safe, low-voltage setup) use a Pico or ESP32 to read a supply&amp;#x27;s PMBus/I2C telemetry and model its efficiency curve to compute your own best active-count thresholds.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.32031"&gt;arXiv - PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arxiv.org/pdf/2612.32031"&gt;arXiv PDF - PowerRAID full paper (BOM, limitations)&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
     <item>
@@ -491,51 +536,6 @@
 &lt;li&gt;&lt;a href="https://arxiv.org/abs/2509.18965"&gt;arXiv (University of Washington) - Benchmarking PDF Accessibility Evaluation: A Dataset and Framework for Assessing Automated and LLM-Based Approaches for Accessibility Testing (ASSETS &amp;#x27;25)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://github.com/Anukriti12/PDF-Accessibility-Benchmark"&gt;GitHub - PDF-Accessibility-Benchmark: annotations across seven WCAG and PDF/UA criteria&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://webaim.org/projects/million/"&gt;WebAIM - The WebAIM Million: the 2026 report on the accessibility of the top 1,000,000 home pages&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Engineered bacteria turn broken-down plastic waste into vitamins and cow proteins</title>
-      <link>https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224</link>
-      <guid isPermaLink="false">frontier-feed-mit-bio-plastic-waste-food-ingredients</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Biology / Synthetic Biology</category>
-      <dc:creator>MIT News</dc:creator>
-      <description>The United States generates more than 40 million metric tons of plastic waste each year. Plastics like polyethylene and PET are packed with carbon, but their tough crystalline chains make them completely inedible. In a study published in Nature Chemical Engineering, MIT engineers Daniel Yoo (now at Texas Tech) and Christopher Voigt built a two-stage process to upcycle mixed plastic waste into edible nutrients.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Biology / Synthetic Biology &amp;middot; &lt;a href="https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"&gt;MIT News&lt;/a&gt; &amp;middot; published 2026-12-24&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;The United States generates more than 40 million metric tons of plastic waste each year. Plastics like polyethylene and PET are packed with carbon, but their tough crystalline chains make them completely inedible. In a study published in Nature Chemical Engineering, MIT engineers Daniel Yoo (now at Texas Tech) and Christopher Voigt built a two-stage process to upcycle mixed plastic waste into edible nutrients.&lt;/p&gt;
-&lt;p&gt;First, mixed plastics (polyester, polystyrene, and PET) are broken down under strongly acidic conditions into shorter carbon chains called dicarboxylic acids (DCAs). Next, the team engineered a soil bacterium, Acinetobacter baylyi—which naturally eats 6-carbon and some even-numbered DCAs—so it can also digest 5- and 7-carbon chains through its citric acid cycle. By inserting 5 genes for riboflavin (vitamin B2), 14 genes for beta-carotene (which the body turns into vitamin A), or cow genes for casein and myoglobin, they got the bacteria to synthesize vitamins and essential amino acids, and even combined the biomass with oats and sugar into prototype protein bars.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; A. baylyi is not yet approved as a food ingredient and would need full food-safety review, and real-world mixed plastics contain dyes and heavy metals that must be purified out (for example, with a melt extruder) before feeding microbes.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Turning mixed plastic waste into safe, pure, and economically viable food ingredients, materials, or medicines at industrial scale.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Christopher Voigt (MIT), Daniel Yoo (Texas Tech University), and synthetic biology and chemical-upcycling groups.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; Chemically breaking plastics into DCAs is currently expensive—so higher-value outputs like pharmaceuticals or specialty chemicals may be more cost-effective than food right now—while removing dyes and heavy metals from mixed waste adds cost and any microbial food source faces strict safety approval.&lt;/p&gt;
-&lt;h3&gt;Chemistry aside&lt;/h3&gt;
-&lt;p&gt;Context: dicarboxylic acids have a carboxyl group (-COOH) at both ends of a carbon chain. Shorter chains are much more water-soluble than long plastic polymers, which lets bacterial enzymes pull them straight into the citric acid cycle—the same central energy hub your own cells use.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"&gt;MIT News - MIT engineers turn plastic waste into food ingredients&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Guarding power grids from solar storms: ESA's 30-kg HENON CubeSat will test a 6-hour early warning from a distant retrograde orbit</title>
-      <link>https://spectrum.ieee.org/guarding-from-solar-storms</link>
-      <guid isPermaLink="false">frontier-feed-ieee-spectrum-esa-henon-cubesat-solar-storm-grid-warning-2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 -0800</pubDate>
-      <category>Energy &amp; Grid / Space Weather</category>
-      <dc:creator>IEEE Spectrum</dc:creator>
-      <description>When the Sun blasts out a coronal mass ejection (CME)—a huge cloud of magnetized plasma that takes about three days to reach Earth—forecasters can see it leave, but they still cannot tell how dangerous it will be until it almost arrives. As IEEE Spectrum reported on December 23, 2026, a CME's damage to power grids, oil pipelines, GPS, and satellites depends heavily on the orientation of its magnetic field: whether the cloud slides harmlessly past Earth's magnetosphere or breaks through and induces destructive currents in Earth's crust and high-voltage transformers.</description>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Energy &amp;amp; Grid / Space Weather &amp;middot; &lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum&lt;/a&gt; &amp;middot; published 2026-12-23&lt;/em&gt;&lt;/p&gt;
-&lt;h3&gt;What happened&lt;/h3&gt;
-&lt;p&gt;When the Sun blasts out a coronal mass ejection (CME)—a huge cloud of magnetized plasma that takes about three days to reach Earth—forecasters can see it leave, but they still cannot tell how dangerous it will be until it almost arrives. As IEEE Spectrum reported on December 23, 2026, a CME&amp;#x27;s damage to power grids, oil pipelines, GPS, and satellites depends heavily on the orientation of its magnetic field: whether the cloud slides harmlessly past Earth&amp;#x27;s magnetosphere or breaks through and induces destructive currents in Earth&amp;#x27;s crust and high-voltage transformers.&lt;/p&gt;
-&lt;p&gt;You cannot read a CME&amp;#x27;s magnetic-field direction from a photograph of the Sun; a spacecraft has to fly through the plasma and measure it in situ. Today&amp;#x27;s sentinel satellites—like NOAA&amp;#x27;s SOLAR-1 and DSCOVR—sit at the Sun–Earth Lagrange point 1 (L1), about 1.5 million km from Earth, which gives grid operators at best one hour of warning. Imperial College London space physicist Jonathan Eastwood notes that power grid operators need at least 2 to 3 hours to take protective action.&lt;/p&gt;
-&lt;p&gt;To close that overlooked infrastructure gap without spending ~€250 million (~$280 million) on a conventional deep-space probe, the European Space Agency is preparing HENON—a 30-kilogram, 200-watt CubeSat built for about €25 million. Piggybacking on an Ariane 6 rocket alongside the Plato exoplanet mission, HENON will become the first CubeSat to leave the Earth–Moon system using only its own miniaturized xenon gridded ion thruster, spending just over a year spiraling into a &amp;#x27;distant retrograde orbit&amp;#x27; (first described by Michel Hénon in 1969) 12 to 24 million km from Earth. Carrying a magnetometer, energetic particle flux telescope, and Faraday Cup Analyzer, it will sample passing CMEs up to 6 hours before impact for about three months each year.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Heads-up:&lt;/strong&gt; HENON is a technology demonstrator scheduled to launch in 2027, and ESA&amp;#x27;s Roger Walker emphasizes its alerts will not be used for official space-weather forecasting; continuous year-round coverage would require a constellation of satellites in distant retrograde orbits.&lt;/p&gt;
-&lt;h3&gt;The gap / what people are trying to solve&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Open problem:&lt;/strong&gt; Providing continuous, reliable 2–6 hour in-situ magnetic-field warnings of Earth-directed CMEs so electric utilities can shield transformers and pipelines before geomagnetic currents hit.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who is working on it:&lt;/strong&gt; Roger Walker and the European Space Agency (ESA) In-Orbit Technology Demonstration &amp;amp; Validation Division, Jonathan Eastwood&amp;#x27;s instrument team at Imperial College London, and NOAA space-weather forecasters.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why it is hard:&lt;/strong&gt; A single spacecraft in a distant retrograde orbit only sits directly upstream between the Sun and Earth for roughly three months per year, and miniature CubeSat propulsion, radiation-hardened onboard processing, and deep-space radio links have never been proven together at 12–24 million km. Builder angle: a student programmer can simulate Sun–Earth circular restricted three-body trajectories in Python to reproduce Hénon&amp;#x27;s distant retrograde orbit and calculate the minimum number of phased satellites needed to guarantee year-round upstream CME warning.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/guarding-from-solar-storms"&gt;IEEE Spectrum - Guarding the Planet from Solar Storms&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content:encoded>
     </item>
   </channel>
